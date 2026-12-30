@@ -1,0 +1,1451 @@
+waste_code,category,quantity_kg,location,zone,location_type,collection_date,waste_status,recycling_status,moisture_pct,density_kg_m3,contamination_pct,calorific_value_mj,recyclable_potential_score,unit_weight_kg
+WST-2605-0539,Metal,39.14,Oakridge Heights,Zone-J,Residential,2026-05-13,Processed,Recycled,2.21,525.0,4.11,1.77,98.83,64.74
+WST-2512-0755,Electronic,32.18,Harbor Industrial Park,Zone-B,Industrial,2025-12-28,Pending,Under Sorting,2.17,366.21,20.07,8.57,69.02,36.69
+WST-2603-0050,Plastic,118.39,Riverside Estates,Zone-H,Residential,2026-03-15,In Transit,Under Sorting,4.38,120.25,0.5,30.46,61.14,11.39
+WST-2608-1381,Organic,258.69,Old Town Market,Zone-G,Commercial,2026-08-21,Processed,Composted,55.19,376.76,18.38,3.46,67.11,51.02
+WST-2602-0142,,407.34,Northgate Logistics,Zone-I,Industrial,2026-02-23,Collected,Recycled,11.42,153.24,10.7,13.87,75.83,13.54
+WST-2612-0615,Organic,261.53,Old Town Market,Zone-G,Commercial,2026-12-01,Collected,Disposed,67.1,408.48,5.73,5.21,72.11,51.64
+WST-2606-1051,Glass,243.73,Old Town Market,Zone-G,Commercial,2026-06-14,Pending,Pending,3.31,742.31,6.95,0.4,87.97,25.03
+WST-2605-0794,Organic,605.79,Tech Valley Hub,Zone-F,Commercial,2026-05-19,Processed,Composted,68.82,381.91,25.27,3.8,81.04,47.44
+WST-2605-1007,Plastic,467.52,Old Town Market,Zone-G,Commercial,2026-05-25,Collected,Recycled,4.63,85.97,11.39,33.71,62.26,13.69
+WST-2610-1324,Glass,99.1,Sunrise Suburbs,Zone-E,Residential,2026-10-13,Processed,Recycled,3.18,530.22,10.1,0.16,97.78,16.73
+WST-2608-0875,Paper,109.15,Metro Transit Plaza,Zone-L,Mixed,2026-08-11,Processed,Recycled,13.23,148.42,11.06,15.61,88.77,21.12
+WST-2601-0948,Organic,244.79,Riverside Estates,Zone-H,Residential,2026-01-25,Collected,Disposed,51.61,386.38,9.95,3.74,52.49,26.93
+WST-2606-0603,Electronic,111.29,Sunrise Suburbs,Zone-E,Residential,2026-06-12,Processed,Recycled,1.52,381.71,24.01,11.3,56.21,26.25
+WST-2606-0839,Organic,506.07,,Zone-H,Residential,2026-06-04,Pending,Under Sorting,63.47,403.39,15.75,4.75,52.96,29.43
+WST-2607-0169,Plastic,33.22,Metro Transit Plaza,Zone-L,Mixed,2026-07-21,Pending,Disposed,9.13,103.65,4.22,36.95,67.15,29.3
+WST-2512-0382,Organic,207.08,Metro Transit Plaza,Zone-L,Mixed,2025-12-23,Pending,Under Sorting,89.2,428.12,18.88,4.98,59.59,24.0
+WST-2606-1323,Plastic,58.87,Central Business District,Zone-A,Commercial,2026-06-29,Pending,Pending,4.92,109.26,15.96,38.52,81.71,11.09
+WST-2603-1151,Organic,403.61,Northgate Logistics,Zone-I,Industrial,2026-03-10,Processed,Composted,74.62,417.07,22.94,3.52,64.29,30.87
+WST-2605-0248,General Waste,560.13,Tech Valley Hub,Zone-F,Commercial,2026-05-10,Collected,Disposed,21.36,186.52,32.38,16.18,17.84,25.74
+WST-2608-0989,Plastic,90.77,Old Town Market,Zone-G,Commercial,2026-08-30,Pending,Pending,6.42,143.8,14.06,38.92,72.02,15.92
+WST-2603-0116,Organic,600.46,Old Town Market,Zone-G,Commercial,2026-03-24,Pending,Under Sorting,73.96,472.27,20.45,6.34,81.39,27.88
+WST-2605-0066,Paper,244.35,Tech Valley Hub,Zone-F,Commercial,2026-05-13,Processed,Recycled,11.95,186.05,4.82,15.48,83.31,11.06
+WST-2512-0644,Plastic,152.18,Northgate Logistics,Zone-I,Industrial,2025-12-30,Sorted,Recycled,7.56,133.74,17.66,42.84,87.01,3.55
+WST-2612-0652,General Waste,263.24,Central Business District,Zone-A,Commercial,2026-12-10,Pending,Disposed,42.43,199.5,58.91,10.37,18.04,42.09
+WST-2612-0810,Organic,188.25,University Quarter,Zone-D,Mixed,2026-12-10,Processed,Composted,66.4,476.8,6.72,5.35,71.0,45.96
+WST-2606-0271,General Waste,359.0,Greenwood Residential,Zone-C,Residential,2026-06-07,Processed,Disposed,27.9,359.98,46.92,15.64,20.24,28.59
+WST-2605-0579,Glass,151.33,Greenwood Residential,Zone-C,Residential,2026-05-06,Collected,Pending,3.57,530.15,15.28,0.41,86.53,25.87
+WST-2604-1047,Plastic,361.02,Tech Valley Hub,Zone-F,Commercial,2026-04-05,Processed,Recycled,7.14,82.68,23.33,36.61,69.08,33.06
+WST-2612-0788,Electronic,45.09,Greenwood Residential,Zone-C,Residential,2026-12-12,Pending,Pending,1.5,331.48,27.01,8.36,68.04,26.8
+WST-2607-0052,General Waste,455.13,University Quarter,Zone-D,Mixed,2026-07-23,Processed,Disposed,21.56,200.56,47.15,12.0,22.46,18.34
+WST-2605-0954,Electronic,27.88,Oakridge Heights,Zone-J,Residential,2026-05-25,Sorted,Under Sorting,1.22,321.94,28.01,11.31,73.05,41.11
+WST-2607-0665,Glass,28.9,,Zone-C,Residential,2026-07-17,Processed,Recycled,2.33,817.4,9.21,0.1,91.26,31.24
+WST-2608-0240,General Waste,288.38,Lakeside Eco Park,Zone-K,Mixed,2026-08-29,Collected,Disposed,33.12,196.53,36.52,15.34,20.59,42.4
+WST-2605-1332,Electronic,110.02,Oakridge Heights,Zone-J,Residential,2026-05-18,In Transit,Disposed,2.78,356.09,26.31,10.11,74.6,22.38
+WST-2607-0747,General Waste,249.94,University Quarter,Zone-D,Mixed,2026-07-21,Collected,Disposed,40.61,255.0,55.21,16.12,27.05,20.41
+WST-2606-0368,Glass,201.6,Oakridge Heights,Zone-J,Residential,2026-06-13,Processed,Recycled,3.24,921.87,,0.19,86.96,37.11
+WST-2606-1089,Organic,606.03,Sunrise Suburbs,Zone-E,Residential,2026-06-01,Processed,Composted,,448.37,15.03,5.5,52.8,16.63
+WST-2609-0311,Organic,402.19,Greenwood Residential,Zone-C,Residential,2026-09-20,In Transit,Under Sorting,83.04,462.07,15.7,1.87,39.73,33.42
+WST-2606-0354,Plastic,97.81,Metro Transit Plaza,Zone-L,Mixed,2026-06-29,Processed,Recycled,6.97,122.19,8.71,34.25,68.19,14.69
+WST-2602-0068,Organic,70.71,Greenwood Residential,Zone-C,Residential,2026-02-13,Collected,Pending,,448.08,17.19,5.43,73.68,14.18
+WST-2603-0241,General Waste,183.82,Central Business District,Zone-A,Commercial,2026-03-21,Collected,Disposed,35.63,309.33,38.08,10.94,16.73,28.68
+WST-2609-1336,Plastic,82.92,Sunrise Suburbs,Zone-E,Residential,2026-09-27,Collected,Under Sorting,7.26,125.73,13.28,40.64,81.73,21.05
+WST-2608-0765,Electronic,85.07,Metro Transit Plaza,Zone-L,Mixed,2026-08-18,Pending,Pending,0.76,371.43,18.53,7.82,76.49,14.28
+WST-2602-0623,Plastic,100.72,Metro Transit Plaza,Zone-L,Mixed,2026-02-05,In Transit,Under Sorting,4.15,92.17,6.96,44.56,88.59,20.18
+WST-2609-0625,Plastic,102.49,Sunrise Suburbs,Zone-E,Residential,2026-09-09,Collected,Pending,8.23,93.69,11.71,36.85,75.01,1.0
+WST-2603-0859,Organic,484.5,Riverside Estates,Zone-H,Residential,2026-03-27,Collected,Disposed,57.72,346.9,25.8,5.14,53.66,25.79
+WST-2611-0275,Organic,452.82,Oakridge Heights,Zone-J,Residential,2026-11-21,Processed,Composted,63.22,297.09,6.81,6.3,68.82,23.62
+WST-2608-0529,Metal,214.37,Riverside Estates,Zone-H,Residential,2026-08-17,Sorted,Recycled,3.34,626.19,6.6,0.9,87.19,39.9
+WST-2602-0124,Electronic,63.35,Metro Transit Plaza,Zone-L,Mixed,2026-02-15,Processed,Recycled,1.34,313.33,19.71,8.56,81.08,7.2
+WST-2602-0068,Organic,70.71,Greenwood Residential,Zone-C,Residential,2026-02-13,Collected,Pending,,448.08,17.19,5.43,73.68,14.18
+WST-2610-0716,Plastic,73.91,Greenwood Residential,Zone-C,Residential,2026-10-22,In Transit,Under Sorting,7.19,62.06,18.13,36.83,90.45,34.95
+WST-2602-0427,Paper,89.19,Greenwood Residential,Zone-C,Residential,2026-02-25,Sorted,Recycled,7.62,213.42,10.5,14.25,80.03,16.16
+WST-2512-1109,Organic,138.64,Metro Transit Plaza,Zone-L,Mixed,2025-12-22,Processed,Composted,69.16,390.36,15.08,2.04,62.33,27.6
+WST-2604-0317,Glass,190.95,University Quarter,Zone-D,Mixed,2026-04-06,Sorted,Pending,1.04,747.18,0.5,0.33,94.83,36.22
+WST-2604-0278,Plastic,139.06,Metro Transit Plaza,Zone-L,Mixed,2026-04-21,Sorted,Pending,10.27,116.91,7.46,29.93,77.24,14.39
+WST-2610-0030,Organic,366.43,Metro Transit Plaza,Zone-L,Mixed,2026-10-26,Pending,Disposed,75.45,410.72,16.5,3.66,75.88,19.04
+WST-2609-0678,General Waste,455.71,Tech Valley Hub,Zone-F,Commercial,2026-09-27,Pending,Disposed,38.93,228.46,46.0,14.14,15.53,39.51
+WST-2605-0850,Plastic,347.81,Northgate Logistics,Zone-I,Industrial,2026-05-02,Pending,Under Sorting,5.36,80.47,10.71,33.3,70.32,18.06
+WST-2608-0728,General Waste,429.69,Northgate Logistics,Zone-I,Industrial,2026-08-29,Processed,Disposed,38.89,191.57,50.57,11.02,14.32,29.58
+WST-2610-0713,Organic,458.04,Greenwood Residential,Zone-C,Residential,2026-10-14,Processed,Composted,43.25,472.17,8.23,5.06,80.71,32.18
+WST-2602-0272,Organic,152.89,,Zone-C,Residential,2026-02-14,Processed,Composted,70.0,519.94,20.81,6.45,63.29,58.29
+WST-2607-1339,Paper,119.43,Harbor Industrial Park,Zone-B,Industrial,2026-07-16,Sorted,Recycled,16.67,120.65,7.84,16.92,87.75,14.25
+WST-2610-0600,Organic,436.53,Oakridge Heights,Zone-J,Residential,2026-10-28,Pending,Pending,78.53,364.28,13.21,3.01,55.54,45.77
+WST-2610-0077,Organic,407.55,Old Town Market,Zone-G,Commercial,2026-10-02,Sorted,Pending,57.85,405.31,10.35,3.43,60.08,47.7
+WST-2604-0568,General Waste,255.65,University Quarter,Zone-D,Mixed,2026-04-06,Processed,Disposed,27.07,319.26,44.21,11.06,28.83,26.24
+WST-2605-0430,PAPER,342.12,Metro Transit Plaza,Zone-L,Mixed,2026-05-21,Pending,Pending,9.76,198.28,5.59,14.33,98.09,29.82
+WST-2610-0533,Organic,212.0,University Quarter,Zone-D,Mixed,2026-10-18,Processed,Composted,76.66,524.0,20.27,4.46,76.11,43.8
+WST-2601-0595,General Waste,213.95,Riverside Estates,Zone-H,Residential,2026-01-03,Pending,Disposed,38.13,238.11,24.87,6.63,11.67,17.17
+WST-2603-0631,Electronic,78.36,Lakeside Eco Park,Zone-K,Mixed,2026-03-06,In Transit,Disposed,1.85,491.31,27.67,8.02,78.54,53.66
+WST-2606-0371,Paper,143.52,Riverside Estates,Zone-H,Residential,2026-06-30,Processed,Recycled,8.7,162.76,9.53,11.07,83.24,20.58
+WST-2604-0416,Electronic,111.89,Metro Transit Plaza,Zone-L,Mixed,2026-04-24,Processed,Recycled,1.52,381.87,15.39,10.3,68.5,34.01
+WST-2611-0937,Paper,34.81,Greenwood Residential,Zone-C,Residential,2026-11-24,Processed,Recycled,11.35,145.38,8.7,17.75,76.96,14.43
+WST-2607-0515,Organic,640.3,Northgate Logistics,Zone-I,Industrial,2026-07-09,In Transit,Disposed,74.23,543.73,24.47,2.11,45.82,22.69
+WST-2604-0797,Glass,284.45,Tech Valley Hub,Zone-F,Commercial,2026-04-20,Processed,Recycled,1.83,444.71,16.04,0.51,87.82,9.72
+WST-2601-0577,Plastic,314.88,Central Business District,Zone-A,Commercial,2026-01-06,Sorted,Disposed,7.65,133.74,27.64,33.72,72.68,10.64
+WST-2611-0618,Organic,384.74,Central Business District,Zone-A,Commercial,2026-11-16,Processed,Composted,84.85,426.9,29.26,2.82,70.22,54.78
+WST-2606-0045,Metal,201.44,Metro Transit Plaza,Zone-L,Mixed,2026-06-26,Processed,Recycled,,575.17,7.74,1.06,88.1,48.02
+WST-2607-0060,Plastic,523.18,Harbor Industrial Park,Zone-B,Industrial,2026-07-18,Processed,Recycled,2.19,56.93,15.15,32.24,96.48,16.61
+WST-2601-1088,Organic,281.61,Lakeside Eco Park,Zone-K,Mixed,2026-01-27,Processed,Composted,64.4,413.05,18.29,2.95,50.71,28.69
+WST-2605-0193,General Waste,200.43,Metro Transit Plaza,Zone-L,Mixed,2026-05-25,Processed,Disposed,34.44,204.54,48.81,10.92,23.74,48.07
+WST-2610-1055,Organic,79.64,Old Town Market,Zone-G,Commercial,2026-10-08,Processed,Composted,68.6,435.29,,2.92,78.92,43.73
+WST-2607-1290,Organic,594.85,Harbor Industrial Park,Zone-B,Industrial,2026-07-01,Processed,Composted,66.89,446.43,27.99,2.58,74.52,4.37
+WST-2607-0999,Paper,514.13,Northgate Logistics,Zone-I,Industrial,2026-07-13,Processed,Recycled,9.47,173.12,13.36,15.93,77.95,17.83
+WST-2605-0620,Organic,784.69,Harbor Industrial Park,Zone-B,Industrial,2026-05-03,Processed,Composted,54.91,389.52,21.58,4.05,68.27,24.04
+WST-2608-1103,Electronic,59.19,University Quarter,Zone-D,Mixed,2026-08-12,Processed,Recycled,0.5,422.68,19.8,7.67,58.59,37.25
+WST-2605-0870,Paper,116.16,Riverside Estates,Zone-H,Residential,2026-05-07,Processed,Recycled,10.97,102.27,,16.77,83.02,30.3
+WST-2603-1034,,362.2,Oakridge Heights,Zone-J,Residential,2026-03-08,Processed,Composted,76.78,402.03,17.06,2.84,56.7,22.37
+WST-2611-0773,Electronic,31.36,University Quarter,Zone-D,Mixed,2026-11-01,Processed,Recycled,1.83,325.29,22.86,9.99,83.54,29.02
+WST-2608-0364,Organic,117.49,Central Business District,Zone-A,Commercial,2026-08-03,Processed,Composted,61.89,495.76,14.16,3.72,48.96,34.79
+WST-2609-0968,General Waste,299.98,University Quarter,Zone-D,Mixed,2026-09-06,Processed,Disposed,39.03,260.11,50.88,7.14,30.6,1.55
+WST-2602-0598,Organic,153.95,Tech Valley Hub,Zone-F,Commercial,2026-02-16,Collected,Under Sorting,77.49,401.83,15.7,4.46,84.26,1.0
+WST-2604-0673,Organic,238.44,Northgate Logistics,Zone-I,Industrial,2026-04-08,Pending,Pending,73.83,474.65,20.55,2.84,53.49,29.75
+WST-2605-0079,Metal,47.86,,Zone-E,Residential,2026-05-13,Collected,Recycled,2.9,560.37,0.5,1.73,87.09,21.81
+WST-2611-0904,Paper,85.64,Oakridge Heights,Zone-J,Residential,2026-11-09,Pending,Under Sorting,14.28,140.73,3.38,13.46,87.27,21.13
+WST-2601-0608,Glass,150.82,Tech Valley Hub,Zone-F,Commercial,2026-01-02,Processed,Recycled,2.4,656.29,14.36,0.1,99.0,65.33
+WST-2606-0452,Metal,143.13,Greenwood Residential,Zone-C,Residential,2026-06-04,Processed,Recycled,0.5,626.69,17.29,1.26,81.37,50.52
+WST-2608-0351,Metal,133.54,University Quarter,Zone-D,Mixed,2026-08-14,Pending,Pending,3.54,442.97,10.66,0.61,85.23,37.12
+WST-2605-0262,Paper,215.98,Northgate Logistics,Zone-I,Industrial,2026-05-22,Pending,Under Sorting,15.01,199.22,9.99,16.11,89.09,23.27
+WST-2603-0406,  organic ,438.42,Sunrise Suburbs,Zone-E,Residential,2026-03-22,Processed,Composted,65.78,342.62,19.05,5.21,93.63,25.16
+WST-2607-1053,Plastic,273.64,Greenwood Residential,Zone-C,Residential,2026-07-31,In Transit,Under Sorting,5.83,97.22,13.89,28.93,71.29,13.04
+WST-2512-0071,Metal,44.97,Sunrise Suburbs,Zone-E,Residential,2025-12-27,Processed,Recycled,0.96,679.77,15.78,2.29,93.28,60.91
+WST-2605-0016,Organic,665.01,,Zone-G,Commercial,2026-05-05,Pending,Pending,75.55,371.31,22.99,4.96,62.12,31.55
+WST-2605-1165,Organic,70.9,Lakeside Eco Park,Zone-K,Mixed,2026-05-17,Processed,Composted,57.42,461.89,17.31,2.56,75.91,30.06
+WST-2610-0939,Metal,156.52,Riverside Estates,Zone-H,Residential,2026-10-15,Processed,Recycled,2.19,599.58,8.63,0.74,88.46,47.74
+WST-2604-0352,General Waste,238.15,Lakeside Eco Park,Zone-K,Mixed,2026-04-07,Processed,Disposed,21.85,280.71,33.79,15.93,6.56,15.07
+WST-2607-0323,Organic,563.78,Sunrise Suburbs,Zone-E,Residential,2026-07-13,Processed,Composted,71.64,412.68,11.13,6.43,76.59,23.63
+WST-2601-0860,Metal,164.57,Old Town Market,Zone-G,Commercial,2026-01-29,Processed,Recycled,4.07,583.78,6.1,1.68,90.26,64.82
+WST-2606-0902,Organic,724.0,Central Business District,Zone-A,Commercial,2026-06-12,Processed,Composted,63.45,549.49,30.13,6.89,52.72,38.26
+WST-2601-0383,Plastic,193.25,Greenwood Residential,Zone-C,Residential,2026-01-17,Sorted,Recycled,3.47,101.23,2.52,24.82,81.18,11.53
+WST-2607-0434,Organic,353.85,Greenwood Residential,Zone-C,Residential,2026-07-22,Pending,Under Sorting,75.69,365.85,11.9,4.72,98.29,35.31
+WST-2605-0866,Glass,186.32,Tech Valley Hub,Zone-F,Commercial,2026-05-10,Collected,Recycled,2.14,639.35,11.32,0.59,86.61,47.39
+WST-2609-0786,General Waste,574.2,Central Business District,Zone-A,Commercial,2026-09-10,Processed,Disposed,32.12,285.81,34.78,13.3,16.85,14.15
+WST-2605-1042,Paper,388.08,Lakeside Eco Park,Zone-K,Mixed,2026-05-20,Processed,Recycled,11.05,177.0,11.4,15.75,99.0,30.2
+WST-2604-0185,Paper,55.81,Northgate Logistics,Zone-I,Industrial,2026-04-10,Processed,Recycled,12.45,187.11,7.69,17.49,77.05,24.65
+WST-2607-0783,Organic,494.9,Old Town Market,Zone-G,Commercial,2026-07-13,Processed,Composted,61.22,376.45,16.59,4.26,62.3,30.08
+WST-2601-0830,Plastic,245.68,Old Town Market,Zone-G,Commercial,2026-01-08,Processed,Recycled,0.5,93.46,8.25,35.79,58.29,12.82
+WST-2604-0911,Organic,543.03,Greenwood Residential,Zone-C,Residential,2026-04-11,Processed,Composted,71.76,429.43,11.91,6.0,57.53,28.79
+WST-2612-1048,Electronic,65.69,Old Town Market,Zone-G,Commercial,2026-12-07,Processed,Recycled,2.71,425.76,32.95,10.89,74.62,34.48
+WST-2609-0199,General Waste,423.76,Lakeside Eco Park,Zone-K,Mixed,2026-09-20,Processed,Disposed,32.78,221.58,72.13,12.65,28.53,16.69
+WST-2604-0221,Plastic,306.78,Greenwood Residential,Zone-C,Residential,2026-04-23,Collected,Disposed,6.31,89.66,,29.58,80.76,25.96
+WST-2609-0725,Plastic,160.8,Tech Valley Hub,Zone-F,Commercial,2026-09-27,Processed,Recycled,7.8,95.93,11.1,39.75,63.72,31.15
+WST-2603-0423,Plastic,196.03,Metro Transit Plaza,Zone-L,Mixed,2026-03-02,Collected,Recycled,2.4,35.0,6.69,31.88,71.95,30.16
+WST-2610-0528,Plastic,340.66,Old Town Market,Zone-G,Commercial,2026-10-16,Processed,Recycled,6.08,85.26,21.87,29.53,81.92,36.18
+WST-2608-0985,Organic,531.63,Lakeside Eco Park,Zone-K,Mixed,2026-08-01,Processed,Composted,70.76,443.19,25.62,5.75,92.77,31.19
+WST-2604-1056,Paper,301.1,Metro Transit Plaza,Zone-L,Mixed,2026-04-01,Sorted,Pending,4.53,144.88,8.22,12.62,86.42,32.47
+WST-2609-1075,Metal,29.93,University Quarter,Zone-D,Mixed,2026-09-09,Sorted,Recycled,0.86,492.85,8.7,2.06,87.9,62.32
+WST-2603-0507,,274.26,Riverside Estates,Zone-H,Residential,2026-03-02,Collected,Recycled,6.49,100.42,17.46,31.39,64.57,31.0
+WST-2610-1241,PLASTIC,289.42,Lakeside Eco Park,Zone-K,Mixed,2026-10-20,Collected,Under Sorting,4.46,79.34,14.7,33.26,90.0,23.92
+WST-2603-0429,Plastic,186.5,Greenwood Residential,Zone-C,Residential,2026-03-17,Processed,Recycled,8.38,84.22,1.31,35.21,85.25,22.6
+WST-2512-0916,Plastic,200.81,Central Business District,Zone-A,Commercial,2025-12-30,In Transit,Pending,2.63,39.76,26.11,40.87,81.93,19.08
+WST-2609-0825,Plastic,440.18,Northgate Logistics,Zone-I,Industrial,2026-09-23,Sorted,Disposed,8.68,123.11,17.0,38.73,71.35,25.34
+WST-2606-0907,Organic,220.43,Central Business District,Zone-A,Commercial,2026-06-25,In Transit,Under Sorting,66.67,380.73,15.03,3.69,63.75,20.57
+WST-2603-1031,Paper,-309.93,Riverside Estates,Zone-H,Residential,2026-03-18,In Transit,Pending,,130.36,13.27,16.92,80.92,11.04
+WST-2512-0549,Plastic,287.96,University Quarter,Zone-D,Mixed,2025-12-22,Processed,Recycled,3.06,117.57,3.42,38.79,76.35,17.23
+WST-2607-0044,Paper,345.87,Harbor Industrial Park,Zone-B,Industrial,2026-07-17,Sorted,Recycled,10.37,156.47,10.93,16.74,82.29,31.57
+WST-2612-1190,General Waste,252.14,Tech Valley Hub,Zone-F,Commercial,2026-12-06,Processed,Disposed,46.93,295.95,22.84,8.44,10.48,31.23
+WST-2601-1030,Metal,13.12,Oakridge Heights,Zone-J,Residential,2026-01-23,Processed,Recycled,0.85,529.49,9.67,1.46,87.48,37.21
+WST-2603-0964,Paper,223.44,University Quarter,Zone-D,Mixed,2026-03-06,Sorted,Recycled,10.71,180.18,13.39,13.01,77.61,35.92
+WST-2605-0846,Organic,199.48,Greenwood Residential,Zone-C,Residential,2026-05-29,Processed,Composted,77.44,370.2,20.31,4.36,52.68,36.24
+WST-2609-0102,Paper,315.14,Greenwood Residential,Zone-C,Residential,2026-09-20,Processed,Recycled,7.39,157.79,10.51,15.66,94.07,18.75
+WST-2611-0245,Electronic,76.84,Lakeside Eco Park,Zone-K,Mixed,2026-11-03,Collected,Recycled,2.25,349.47,25.54,7.35,80.43,14.66
+WST-2609-0550,Metal,293.64,Central Business District,Zone-A,Commercial,2026-09-01,Processed,Recycled,3.1,528.46,5.1,1.88,80.99,46.85
+WST-2605-1038,Electronic,104.95,Metro Transit Plaza,Zone-L,Mixed,2026-05-12,Sorted,Recycled,2.83,337.14,33.24,10.77,69.6,37.45
+WST-2603-1386,Organic,570.64,,Zone-G,Commercial,2026-03-13,Processed,Composted,,412.62,11.15,3.79,60.06,28.68
+WST-2605-0571,Organic,748.93,,Zone-G,Commercial,2026-05-28,Processed,Composted,62.86,444.26,22.95,3.11,64.15,19.74
+WST-2611-0463,Organic,678.15,Harbor Industrial Park,Zone-B,Industrial,2026-11-07,Processed,Composted,65.5,510.53,16.29,5.0,64.84,41.33
+WST-2603-0395,,44.49,Harbor Industrial Park,Zone-B,Industrial,2026-03-17,Pending,Pending,9.14,105.38,17.98,26.03,96.37,8.46
+WST-2606-0979,General Waste,266.61,Sunrise Suburbs,Zone-E,Residential,2026-06-28,Pending,Disposed,39.01,316.56,28.44,14.07,5.0,22.0
+WST-2610-0129,Paper,292.88,Old Town Market,Zone-G,Commercial,2026-10-09,In Transit,Pending,5.73,202.83,16.84,13.8,99.0,30.96
+WST-2612-0204,Paper,247.89,Greenwood Residential,Zone-C,Residential,2026-12-10,Sorted,Recycled,6.43,193.28,12.46,14.26,72.34,15.3
+WST-2607-0899,General Waste,353.55,,Zone-B,Industrial,2026-07-07,Processed,Disposed,28.28,316.74,35.45,8.75,22.12,28.83
+WST-2610-0209,Plastic,278.13,Metro Transit Plaza,Zone-L,Mixed,2026-10-31,Sorted,Recycled,4.48,88.27,10.57,29.99,50.37,14.52
+WST-2608-1113,Metal,,Metro Transit Plaza,Zone-L,Mixed,2026-08-07,Processed,Recycled,1.47,551.84,6.7,0.48,97.07,43.39
+WST-2607-0421,Paper,241.09,Central Business District,Zone-A,Commercial,2026-07-29,Processed,Recycled,9.34,148.48,18.29,9.88,76.98,46.58
+WST-2606-0424,Glass,229.61,Lakeside Eco Park,Zone-K,Mixed,2026-06-22,Sorted,Recycled,2.91,595.84,9.85,0.33,82.33,47.9
+WST-2611-0176,Glass,149.64,Riverside Estates,Zone-H,Residential,2026-11-30,In Transit,Pending,0.97,856.47,8.83,0.1,83.94,26.38
+WST-2602-0033,GENERAL WASTE,83.2,Lakeside Eco Park,Zone-K,Mixed,2026-02-02,Collected,Disposed,48.76,263.42,58.16,9.29,29.32,36.68
+WST-2602-0629,Metal,,Tech Valley Hub,Zone-F,Commercial,2026-02-21,Sorted,Recycled,2.35,422.1,7.84,2.0,86.74,36.76
+WST-2601-0886,Organic,684.6,Northgate Logistics,Zone-I,Industrial,2026-01-24,Processed,Composted,57.19,443.9,1.89,5.58,44.38,23.16
+WST-2609-1035,Metal,161.53,Greenwood Residential,Zone-C,Residential,2026-09-10,Processed,Recycled,1.38,537.36,3.37,2.06,91.43,37.43
+WST-2606-0858,Paper,,Central Business District,Zone-A,Commercial,2026-06-06,Processed,Recycled,8.12,152.57,5.11,16.89,78.74,13.96
+WST-2612-0781,Plastic,215.46,University Quarter,Zone-D,Mixed,2026-12-09,Processed,Recycled,6.09,73.73,8.99,29.21,82.55,2.26
+WST-2606-0498,Paper,346.92,Old Town Market,Zone-G,Commercial,2026-06-17,Collected,Pending,14.5,191.98,12.79,15.18,76.49,20.74
+WST-2612-0848,Organic,338.01,Tech Valley Hub,Zone-F,Commercial,2026-12-07,Collected,Disposed,73.72,274.21,21.98,2.25,47.02,26.34
+WST-2609-0372,General Waste,476.49,Greenwood Residential,Zone-C,Residential,2026-09-04,Collected,Disposed,29.19,225.22,41.88,14.32,29.75,26.78
+WST-2612-1156,Organic,400.72,Sunrise Suburbs,Zone-E,Residential,2026-12-06,Processed,Composted,53.9,513.45,26.51,3.41,60.02,22.04
+WST-2601-0307,Paper,177.35,Central Business District,Zone-A,Commercial,2026-01-04,Processed,Recycled,12.12,156.51,11.52,15.75,82.96,8.17
+WST-2608-0164,Plastic,137.32,Sunrise Suburbs,Zone-E,Residential,2026-08-06,Sorted,Disposed,5.09,85.99,14.65,25.36,82.77,18.0
+WST-2608-1349,General Waste,330.57,Riverside Estates,Zone-H,Residential,2026-08-24,Pending,Disposed,27.96,278.32,25.09,13.49,8.89,16.16
+WST-2604-0947,Organic,87.83,Old Town Market,Zone-G,Commercial,2026-04-07,Collected,Under Sorting,,496.83,7.65,3.28,54.81,33.25
+WST-2602-0431,Plastic,291.45,Oakridge Heights,Zone-J,Residential,2026-02-15,In Transit,Pending,4.93,100.44,21.91,32.55,67.42,20.6
+WST-2606-0719,Paper,426.62,Sunrise Suburbs,Zone-E,Residential,2026-06-02,Processed,Recycled,15.41,166.83,17.6,13.19,73.19,16.45
+WST-2608-0219,General Waste,101.66,Old Town Market,Zone-G,Commercial,2026-08-25,Processed,Disposed,49.76,159.86,30.7,14.33,34.21,18.55
+WST-2602-0553,Organic,149.34,Tech Valley Hub,Zone-F,Commercial,2026-02-26,Collected,Pending,58.53,414.8,24.26,3.88,53.55,33.71
+WST-2611-0232,Metal,177.84,University Quarter,Zone-D,Mixed,2026-11-09,Collected,Recycled,0.5,556.96,6.29,0.1,96.2,62.09
+WST-2608-0298,Glass,237.72,Tech Valley Hub,Zone-F,Commercial,2026-08-23,Processed,Recycled,4.62,644.11,8.11,0.29,76.5,22.42
+WST-2602-1167,Organic,265.86,Northgate Logistics,Zone-I,Industrial,2026-02-26,Processed,Composted,48.85,329.3,30.89,3.71,86.84,36.43
+WST-2607-0639,Glass,184.64,University Quarter,Zone-D,Mixed,2026-07-08,Processed,Recycled,2.53,565.14,9.38,0.54,79.24,25.31
+WST-2612-0454,METAL,166.24,Harbor Industrial Park,Zone-B,Industrial,2026-12-19,Sorted,Recycled,1.76,534.08,10.53,2.1,88.44,50.21
+WST-2608-0585,Glass,142.92,Metro Transit Plaza,Zone-L,Mixed,2026-08-29,Processed,Recycled,3.04,528.03,8.09,0.65,85.39,33.01
+WST-2602-0064,Electronic,82.79,Tech Valley Hub,Zone-F,Commercial,2026-02-26,Pending,Pending,3.15,310.18,18.18,10.29,68.3,39.42
+WST-2608-0650,Plastic,456.25,Old Town Market,Zone-G,Commercial,2026-08-13,Collected,Under Sorting,4.92,63.99,,34.75,61.54,20.81
+WST-2609-0913,Plastic,239.43,Harbor Industrial Park,Zone-B,Industrial,2026-09-18,Processed,Recycled,7.51,142.11,11.51,26.65,88.53,3.29
+WST-2604-0221,Plastic,306.78,Greenwood Residential,Zone-C,Residential,2026-04-23,Collected,Disposed,6.31,89.66,,29.58,80.76,25.96
+WST-2604-0611,Plastic,131.47,Central Business District,Zone-A,Commercial,2026-04-22,Processed,Recycled,2.74,127.85,26.74,32.88,82.39,8.14
+WST-2607-0426,General Waste,512.0,Greenwood Residential,Zone-C,Residential,2026-07-22,Pending,Disposed,52.53,205.65,17.27,9.66,27.02,27.52
+WST-2607-0779,Electronic,97.67,,Zone-J,Residential,2026-07-08,Processed,Recycled,1.11,308.57,41.63,9.74,91.06,30.48
+WST-2601-0721,General Waste,466.09,Tech Valley Hub,Zone-F,Commercial,2026-01-06,Collected,Disposed,44.82,218.93,39.08,13.22,27.17,11.89
+WST-2610-0808,Plastic,232.88,Sunrise Suburbs,Zone-E,Residential,2026-10-15,Processed,Recycled,4.44,83.72,24.12,40.58,59.23,22.4
+WST-2605-0758,General Waste,393.38,Old Town Market,Zone-G,Commercial,2026-05-13,Processed,Disposed,25.93,214.64,53.46,12.44,5.0,46.15
+WST-2605-0545,General Waste,515.53,Old Town Market,Zone-G,Commercial,2026-05-20,Processed,Disposed,32.0,242.47,63.66,11.01,18.45,20.35
+WST-2609-0803,Metal,197.77,Riverside Estates,Zone-H,Residential,2026-09-06,Sorted,Recycled,1.87,698.93,9.9,1.63,99.0,35.71
+WST-2601-0031,Organic,383.37,Riverside Estates,Zone-H,Residential,2026-01-24,Sorted,Under Sorting,74.58,327.82,15.5,3.09,57.78,48.62
+WST-2609-0057,Organic,452.78,Oakridge Heights,Zone-J,Residential,2026-09-07,Collected,Pending,60.74,346.63,21.35,4.79,56.63,47.96
+WST-2512-1170,Electronic,80.41,Harbor Industrial Park,Zone-B,Industrial,2025-12-21,Collected,Under Sorting,1.71,366.86,18.35,9.03,68.96,24.19
+WST-2607-0757,Plastic,270.95,Lakeside Eco Park,Zone-K,Mixed,2026-07-27,Processed,Recycled,7.7,101.92,4.22,36.34,63.86,23.02
+WST-2604-0910,Paper,148.54,Oakridge Heights,Zone-J,Residential,2026-04-23,Pending,Disposed,15.08,190.97,9.03,16.3,90.96,14.68
+WST-2607-0616,Organic,438.37,Greenwood Residential,Zone-C,Residential,2026-07-29,Collected,Pending,81.32,464.13,18.47,4.13,71.93,31.83
+WST-2603-1197,Electronic,124.04,Tech Valley Hub,Zone-F,Commercial,2026-03-30,Processed,Recycled,0.66,416.13,21.92,9.38,63.38,13.27
+WST-2611-0949,General Waste,319.26,Northgate Logistics,Zone-I,Industrial,2026-11-05,Pending,Disposed,26.09,283.29,45.54,8.83,28.45,35.56
+WST-2601-0799,Electronic,36.58,Lakeside Eco Park,Zone-K,Mixed,2026-01-10,In Transit,Under Sorting,2.05,368.26,23.18,8.24,70.98,22.69
+WST-2607-0486,Plastic,368.62,,Zone-A,Commercial,2026-07-18,Sorted,Recycled,3.56,106.58,17.91,35.74,81.99,20.43
+WST-2602-0276,Paper,472.06,Harbor Industrial Park,Zone-B,Industrial,2026-02-21,Processed,Recycled,6.57,139.77,11.36,15.3,89.57,10.93
+WST-2612-0894,Organic,560.92,Tech Valley Hub,Zone-F,Commercial,2026-12-10,Pending,Pending,55.19,404.79,13.4,5.51,58.6,29.9
+WST-2607-0909,Metal,256.24,Tech Valley Hub,Zone-F,Commercial,2026-07-01,Processed,Recycled,3.85,502.63,8.79,1.92,84.64,38.01
+WST-2611-0412,Paper,230.05,Riverside Estates,Zone-H,Residential,2026-11-28,Processed,Recycled,10.84,112.84,4.72,16.14,83.9,22.67
+WST-2605-0789,Paper,368.42,,Zone-J,Residential,2026-05-11,Processed,Recycled,5.75,184.07,13.42,14.76,87.35,23.69
+WST-2602-0100,Electronic,64.5,Old Town Market,Zone-G,Commercial,2026-02-23,Sorted,Recycled,1.26,340.55,29.15,9.95,63.78,42.72
+WST-2603-0931,Organic,380.75,Oakridge Heights,Zone-J,Residential,2026-03-26,Sorted,Pending,67.54,505.92,,4.54,63.05,16.91
+WST-2604-1080,General Waste,244.69,Metro Transit Plaza,Zone-L,Mixed,2026-04-21,Collected,Disposed,31.39,219.9,48.84,14.31,14.76,36.9
+WST-2604-0666,  electronic ,62.63,Sunrise Suburbs,Zone-E,Residential,2026-04-29,Collected,Recycled,1.63,365.26,14.28,10.18,68.53,25.06
+WST-2604-1348,Organic,226.27,University Quarter,Zone-D,Mixed,2026-04-14,Processed,Composted,70.9,419.73,14.59,4.37,64.37,31.38
+WST-2601-0876,Plastic,60.53,Tech Valley Hub,Zone-F,Commercial,2026-01-28,Collected,Recycled,8.2,132.07,15.18,34.01,83.29,17.97
+WST-2602-1228,Metal,167.2,Old Town Market,Zone-G,Commercial,2026-02-26,Processed,Recycled,2.89,612.26,7.61,3.3,89.41,56.04
+WST-2610-0290,Plastic,52.76,University Quarter,Zone-D,Mixed,2026-10-10,Processed,Recycled,3.86,107.43,18.83,27.84,68.19,12.21
+WST-2604-1372,Organic,336.13,Harbor Industrial Park,Zone-B,Industrial,2026-04-10,In Transit,Disposed,73.84,520.87,6.69,3.69,53.41,27.01
+WST-2601-0701,Paper,198.97,Lakeside Eco Park,Zone-K,Mixed,2026-01-20,Processed,Recycled,5.92,172.32,12.52,16.01,78.7,24.22
+WST-2605-0775,Glass,66.65,Harbor Industrial Park,Zone-B,Industrial,2026-05-23,Processed,Recycled,3.31,597.11,1.76,0.1,88.3,32.5
+WST-2609-1028,General Waste,132.66,Riverside Estates,Zone-H,Residential,2026-09-30,Processed,Disposed,15.99,182.82,50.6,16.31,23.82,33.02
+WST-2607-1146,Organic,480.84,Old Town Market,Zone-G,Commercial,2026-07-10,In Transit,Pending,84.81,372.33,31.89,4.96,58.8,22.17
+WST-2611-0923,Organic,313.76,Lakeside Eco Park,Zone-K,Mixed,2026-11-26,Pending,Disposed,74.91,443.97,,6.03,67.4,30.74
+WST-2603-0559,Glass,173.21,Central Business District,Zone-A,Commercial,2026-03-11,Collected,Pending,2.6,648.51,1.74,0.63,90.95,51.43
+WST-2608-0681,Organic,262.94,Northgate Logistics,Zone-I,Industrial,2026-08-31,Processed,Composted,71.16,419.97,23.87,3.54,65.44,36.9
+WST-2608-1331,Glass,145.61,Greenwood Residential,Zone-C,Residential,2026-08-19,Collected,Pending,3.23,580.82,4.04,0.12,97.13,35.14
+WST-2601-0967,Plastic,67.98,Metro Transit Plaza,Zone-L,Mixed,2026-01-28,Sorted,Recycled,4.12,96.41,2.27,23.56,86.31,15.0
+WST-2604-0343,,238.15,Central Business District,Zone-A,Commercial,2026-04-03,Sorted,Recycled,13.21,182.71,9.67,17.84,92.4,26.02
+WST-2609-1356,Organic,102.58,Tech Valley Hub,Zone-F,Commercial,2026-09-14,Pending,Pending,58.28,351.28,9.03,3.16,57.35,25.43
+WST-2605-0567,General Waste,251.5,Lakeside Eco Park,Zone-K,Mixed,2026-05-01,Processed,Disposed,44.26,213.93,40.49,14.64,30.94,28.09
+WST-2601-0908,Plastic,225.02,University Quarter,Zone-D,Mixed,2026-01-11,Pending,Pending,8.38,101.66,19.07,40.18,82.25,3.3
+WST-2605-0888,Metal,50.07,Riverside Estates,Zone-H,Residential,2026-05-04,Sorted,Recycled,3.82,607.83,2.51,0.97,79.32,47.78
+WST-2608-0260,Plastic,61.34,Harbor Industrial Park,Zone-B,Industrial,2026-08-24,Processed,Recycled,1.59,108.92,8.52,46.0,67.14,7.94
+WST-2611-0906,Plastic,49.61,Sunrise Suburbs,Zone-E,Residential,2026-11-22,Sorted,Recycled,9.22,93.08,12.32,36.35,75.44,15.28
+WST-2601-0702,Organic,289.25,Harbor Industrial Park,Zone-B,Industrial,2026-01-11,Processed,Composted,62.52,506.66,12.3,5.28,57.87,29.54
+WST-2610-0209,Plastic,278.13,Metro Transit Plaza,Zone-L,Mixed,2026-10-31,Sorted,Recycled,4.48,88.27,10.57,29.99,50.37,14.52
+WST-2608-0472,General Waste,395.89,Sunrise Suburbs,Zone-E,Residential,2026-08-21,Collected,Disposed,29.68,197.18,72.72,10.43,41.04,39.94
+WST-2609-1328,Metal,211.02,Greenwood Residential,Zone-C,Residential,2026-09-28,Sorted,Recycled,3.22,428.24,11.68,1.73,99.0,66.7
+WST-2602-0483,General Waste,226.62,Tech Valley Hub,Zone-F,Commercial,2026-02-12,Pending,Disposed,35.02,318.09,39.12,10.87,27.58,29.97
+WST-2606-0238,Organic,331.54,Greenwood Residential,Zone-C,Residential,2026-06-21,In Transit,Pending,61.06,537.73,10.87,3.68,82.45,34.33
+WST-2605-0059,Organic,,Tech Valley Hub,Zone-F,Commercial,2026-05-14,Collected,Pending,66.29,357.63,20.35,5.13,46.07,39.69
+WST-2610-0576,Organic,169.48,Sunrise Suburbs,Zone-E,Residential,2026-10-29,Processed,Composted,53.44,566.34,2.79,4.08,79.18,16.08
+WST-2602-0584,Plastic,138.58,Oakridge Heights,Zone-J,Residential,2026-02-17,Collected,Recycled,1.8,103.48,13.93,42.61,75.47,27.34
+WST-2610-0362,Plastic,-146.72,Harbor Industrial Park,Zone-B,Industrial,2026-10-05,Processed,Recycled,11.1,80.3,16.07,35.41,75.46,23.95
+WST-2607-0757,Plastic,270.95,Lakeside Eco Park,Zone-K,Mixed,2026-07-27,Processed,Recycled,7.7,101.92,4.22,36.34,63.86,23.02
+WST-2609-0024,Paper,320.58,Metro Transit Plaza,Zone-L,Mixed,2026-09-19,Collected,Recycled,23.62,129.85,8.16,16.18,98.83,13.12
+WST-2603-0108,Metal,131.44,Oakridge Heights,Zone-J,Residential,2026-03-29,Pending,Under Sorting,0.92,601.2,4.4,1.71,91.95,22.73
+WST-2610-0863,General Waste,392.52,Northgate Logistics,Zone-I,Industrial,2026-10-05,Processed,Disposed,24.42,263.51,,13.19,21.87,7.72
+WST-2605-0586,  organic ,490.59,,Zone-C,Residential,2026-05-31,Processed,Composted,58.98,409.54,,3.28,80.32,30.43
+WST-2611-0753,General Waste,292.45,University Quarter,Zone-D,Mixed,2026-11-11,Processed,Disposed,39.74,207.96,50.32,11.82,8.01,28.53
+WST-2603-0883,Paper,378.7,Central Business District,Zone-A,Commercial,2026-03-30,Sorted,Recycled,9.19,154.95,1.58,17.18,75.12,20.04
+WST-2607-0680,General Waste,97.33,Riverside Estates,Zone-H,Residential,2026-07-19,Processed,Disposed,34.08,128.16,34.73,13.29,8.05,22.73
+WST-2601-1169,Paper,49.25,Oakridge Heights,Zone-J,Residential,2026-01-24,Collected,Pending,12.21,178.89,5.69,14.23,79.29,34.75
+WST-2606-1001,Organic,126.95,Tech Valley Hub,Zone-F,Commercial,2026-06-22,Pending,Pending,85.33,485.66,12.58,6.21,57.57,47.52
+WST-2607-0597,Organic,237.74,Old Town Market,Zone-G,Commercial,2026-07-12,Processed,Composted,,335.74,26.58,3.09,50.31,29.42
+WST-2608-0304,Plastic,70.76,Oakridge Heights,Zone-J,Residential,2026-08-18,Collected,Recycled,5.16,89.57,17.42,29.14,61.72,15.21
+WST-2611-0975,Paper,220.59,Sunrise Suburbs,Zone-E,Residential,2026-11-13,Sorted,Under Sorting,19.19,135.65,10.75,12.57,74.5,11.22
+WST-2610-0561,Electronic,74.9,University Quarter,Zone-D,Mixed,2026-10-10,Pending,Disposed,,206.07,33.58,7.9,62.18,13.84
+WST-2606-1116,,262.77,Tech Valley Hub,Zone-F,Commercial,2026-06-10,Collected,Disposed,7.1,97.93,29.34,32.06,94.05,19.07
+WST-2606-1252,Organic,404.38,Riverside Estates,Zone-H,Residential,2026-06-14,In Transit,Under Sorting,48.23,429.52,19.78,4.41,72.44,29.03
+WST-2604-0666,  electronic ,62.63,Sunrise Suburbs,Zone-E,Residential,2026-04-29,Collected,Recycled,1.63,365.26,14.28,10.18,68.53,25.06
+WST-2611-0234,Glass,130.78,Oakridge Heights,Zone-J,Residential,2026-11-10,Sorted,Recycled,3.57,590.26,4.18,0.78,96.23,24.11
+WST-2609-1058,Metal,219.05,Tech Valley Hub,Zone-F,Commercial,2026-09-20,Collected,Recycled,2.01,460.42,4.59,1.41,92.21,44.83
+WST-2611-0197,Glass,103.97,University Quarter,Zone-D,Mixed,2026-11-04,Processed,Recycled,3.91,817.19,23.06,0.1,83.57,28.61
+WST-2607-1218,Organic,558.15,Lakeside Eco Park,Zone-K,Mixed,2026-07-10,Pending,Pending,56.19,510.82,22.56,5.47,80.32,27.3
+WST-2607-0082,Paper,68.88,Greenwood Residential,Zone-C,Residential,2026-07-10,In Transit,Under Sorting,5.18,140.01,,14.68,85.31,19.19
+WST-2606-1360,Electronic,92.36,Oakridge Heights,Zone-J,Residential,2026-06-13,Collected,Recycled,1.7,407.93,21.3,10.99,79.58,21.25
+WST-2603-1118,Organic,116.35,Metro Transit Plaza,Zone-L,Mixed,2026-03-02,In Transit,Under Sorting,73.84,466.25,9.82,4.94,87.14,34.77
+WST-2601-0112,General Waste,239.7,Tech Valley Hub,Zone-F,Commercial,2026-01-06,Processed,Disposed,41.29,216.17,54.71,12.7,17.05,14.77
+WST-2609-1235,Glass,127.99,Old Town Market,Zone-G,Commercial,2026-09-25,Processed,Recycled,4.4,785.02,16.83,0.46,87.36,6.48
+WST-2605-0737,Paper,197.81,Riverside Estates,Zone-H,Residential,2026-05-05,Processed,Recycled,21.92,143.01,5.05,17.95,75.43,20.23
+WST-2601-1139,Electronic,85.9,Old Town Market,Zone-G,Commercial,2026-01-05,Collected,Under Sorting,2.54,412.97,18.6,9.76,75.69,20.09
+WST-2605-0340,Glass,115.9,University Quarter,Zone-D,Mixed,2026-05-12,Sorted,Recycled,1.9,757.15,23.23,0.29,88.43,30.65
+WST-2601-1224,  general waste ,389.03,,Zone-F,Commercial,2026-01-23,Pending,Disposed,46.24,261.35,46.12,12.07,21.77,31.45
+WST-2609-0619,,,Lakeside Eco Park,Zone-K,Mixed,2026-09-11,Pending,Under Sorting,1.11,333.84,10.89,13.39,83.7,27.62
+WST-2609-0942,General Waste,127.08,Metro Transit Plaza,Zone-L,Mixed,2026-09-27,Pending,Disposed,50.82,247.18,46.52,15.78,21.86,30.0
+WST-2601-0345,Paper,85.97,Harbor Industrial Park,Zone-B,Industrial,2026-01-30,Collected,Recycled,7.14,155.12,10.21,19.06,81.06,17.71
+WST-2605-0670,Organic,-67.16,Lakeside Eco Park,Zone-K,Mixed,2026-05-02,Collected,Under Sorting,80.02,540.28,8.33,3.92,51.6,18.47
+WST-2611-1076,Plastic,171.62,Riverside Estates,Zone-H,Residential,2026-11-04,In Transit,Disposed,3.79,121.39,9.24,29.95,80.34,12.51
+WST-2605-0310,Organic,720.44,,Zone-I,Industrial,2026-05-27,Processed,Composted,63.55,455.93,22.19,3.64,76.62,15.33
+WST-2606-1010,Paper,306.62,Tech Valley Hub,Zone-F,Commercial,2026-06-06,Processed,Recycled,9.11,166.6,11.96,13.8,83.06,26.21
+WST-2606-0980,GENERAL WASTE,224.09,Riverside Estates,Zone-H,Residential,2026-06-02,Processed,Disposed,34.72,248.21,70.35,7.29,18.57,16.72
+WST-2601-0671,Paper,71.66,Northgate Logistics,Zone-I,Industrial,2026-01-30,Processed,Recycled,10.6,180.97,13.1,18.24,84.16,2.89
+WST-2606-0943,Electronic,63.64,Lakeside Eco Park,Zone-K,Mixed,2026-06-16,Pending,Under Sorting,2.05,276.54,30.2,6.11,53.76,21.29
+WST-2612-0944,Paper,224.6,Oakridge Heights,Zone-J,Residential,2026-12-17,Sorted,Recycled,12.65,188.69,14.55,15.11,89.45,15.69
+WST-2612-0381,Organic,329.26,Old Town Market,Zone-G,Commercial,2026-12-20,Processed,Composted,61.28,360.39,12.17,4.99,68.04,8.9
+WST-2605-1226,Plastic,328.27,Metro Transit Plaza,Zone-L,Mixed,2026-05-25,Sorted,Recycled,8.18,82.19,10.71,31.67,78.63,7.99
+WST-2610-0574,Electronic,30.72,Oakridge Heights,Zone-J,Residential,2026-10-13,Processed,Recycled,2.05,256.76,33.1,7.11,71.82,17.71
+WST-2607-1266,,503.44,Harbor Industrial Park,Zone-B,Industrial,2026-07-13,Collected,Pending,7.94,95.2,12.32,30.12,73.36,16.58
+WST-2604-1293,Paper,228.1,Lakeside Eco Park,Zone-K,Mixed,2026-04-01,Collected,Pending,4.85,218.83,17.3,13.9,76.02,24.05
+WST-2609-0715,Metal,230.66,Lakeside Eco Park,Zone-K,Mixed,2026-09-13,Collected,Pending,1.08,395.36,13.65,1.42,90.87,42.16
+WST-2611-0255,Organic,62.21,University Quarter,Zone-D,Mixed,2026-11-25,Processed,Composted,83.54,305.49,18.09,2.85,56.39,27.99
+WST-2606-1302,,76.61,Metro Transit Plaza,Zone-L,Mixed,2026-06-07,Processed,Recycled,2.46,319.63,17.15,9.31,79.93,22.0
+WST-2601-1287,Paper,212.13,University Quarter,Zone-D,Mixed,2026-01-25,Sorted,Under Sorting,13.37,144.77,17.96,17.13,80.0,15.5
+WST-2604-1036,Paper,388.82,Sunrise Suburbs,Zone-E,Residential,2026-04-08,Pending,Disposed,12.34,114.55,11.76,14.38,78.0,11.7
+WST-2601-0417,Plastic,375.79,Northgate Logistics,Zone-I,Industrial,2026-01-18,Collected,Under Sorting,3.31,104.81,13.28,41.39,81.11,21.5
+WST-2611-1166,Organic,424.86,University Quarter,Zone-D,Mixed,2026-11-17,Pending,Pending,65.36,497.24,16.92,5.11,68.84,45.65
+WST-2606-0087,Organic,362.26,Central Business District,Zone-A,Commercial,2026-06-08,Processed,Composted,64.8,451.83,0.5,4.96,20.22,13.04
+WST-2608-1377,,370.6,Metro Transit Plaza,Zone-L,Mixed,2026-08-26,Collected,Disposed,46.56,355.67,23.11,5.93,80.87,36.85
+WST-2607-0266,Plastic,310.53,Greenwood Residential,Zone-C,Residential,2026-07-31,Collected,Recycled,3.97,114.77,19.61,35.25,64.5,15.51
+WST-2608-0495,Paper,363.57,Greenwood Residential,Zone-C,Residential,2026-08-19,Processed,Recycled,14.86,146.2,6.58,15.7,93.05,42.59
+WST-2603-0423,Plastic,196.03,Metro Transit Plaza,Zone-L,Mixed,2026-03-02,Collected,Recycled,2.4,35.0,6.69,31.88,71.95,30.16
+WST-2609-0366,Organic,657.98,Central Business District,Zone-A,Commercial,2026-09-12,Processed,Composted,66.98,528.07,23.26,4.11,64.06,34.15
+WST-2605-1093,Glass,43.49,Sunrise Suburbs,Zone-E,Residential,2026-05-21,Processed,Recycled,0.5,708.22,6.18,0.57,89.9,40.39
+WST-2608-0614,ORGANIC,495.68,Tech Valley Hub,Zone-F,Commercial,2026-08-07,Processed,Composted,78.1,391.96,5.52,5.05,36.19,44.21
+WST-2607-1111,Paper,223.96,Old Town Market,Zone-G,Commercial,2026-07-13,Processed,Recycled,8.58,158.11,16.16,14.65,92.6,16.37
+WST-2603-0222,Organic,476.55,Riverside Estates,Zone-H,Residential,2026-03-08,Processed,Composted,,405.55,12.56,5.42,73.83,26.11
+WST-2605-0114,Metal,215.97,Tech Valley Hub,Zone-F,Commercial,2026-05-27,Sorted,Recycled,2.01,348.27,7.23,0.1,96.84,63.24
+WST-2610-0544,Electronic,52.25,University Quarter,Zone-D,Mixed,2026-10-21,Processed,Recycled,0.54,443.67,21.39,14.27,84.43,18.42
+WST-2606-0555,Plastic,139.74,Lakeside Eco Park,Zone-K,Mixed,2026-06-16,Processed,Recycled,12.16,63.12,8.31,24.09,81.62,9.19
+WST-2610-0175,Organic,278.42,Greenwood Residential,Zone-C,Residential,2026-10-26,Processed,Composted,67.5,352.49,11.63,3.28,74.39,40.06
+WST-2603-1389,Paper,376.85,Lakeside Eco Park,Zone-K,Mixed,2026-03-24,Collected,Pending,17.7,176.25,,14.96,86.06,21.39
+WST-2609-0325,Plastic,186.58,Northgate Logistics,Zone-I,Industrial,2026-09-22,Processed,Recycled,5.49,125.39,,37.23,66.1,21.92
+WST-2611-1272,Electronic,123.6,Central Business District,Zone-A,Commercial,2026-11-05,Processed,Recycled,2.24,359.59,21.18,11.99,63.58,57.75
+WST-2611-1390,Plastic,294.34,Sunrise Suburbs,Zone-E,Residential,2026-11-18,Processed,Recycled,4.91,122.2,13.67,40.11,89.52,26.41
+WST-2605-0927,General Waste,188.82,Metro Transit Plaza,Zone-L,Mixed,2026-05-23,Processed,Recycled,33.45,200.24,34.27,14.11,17.01,1.86
+WST-2609-0286,Metal,192.01,Greenwood Residential,Zone-C,Residential,2026-09-02,Sorted,Recycled,4.87,502.02,21.64,1.02,93.28,36.43
+WST-2604-0818,Glass,178.13,Harbor Industrial Park,Zone-B,Industrial,2026-04-06,Processed,Recycled,3.29,443.06,10.04,0.51,95.7,28.14
+WST-2607-1192,Metal,65.99,University Quarter,Zone-D,Mixed,2026-07-04,Processed,Recycled,3.07,532.01,10.24,0.19,99.0,51.95
+WST-2604-1157,Metal,72.79,Riverside Estates,Zone-H,Residential,2026-04-02,Collected,Recycled,1.8,586.83,7.06,0.94,87.35,33.46
+WST-2607-0032,Paper,92.55,Northgate Logistics,Zone-I,Industrial,2026-07-24,Collected,Under Sorting,13.25,199.66,13.04,10.92,87.43,22.65
+WST-2607-0621,Paper,318.99,Old Town Market,Zone-G,Commercial,2026-07-27,In Transit,Pending,13.54,118.03,17.6,14.55,93.4,20.89
+WST-2605-0211,Metal,181.23,Central Business District,Zone-A,Commercial,2026-05-03,Pending,Under Sorting,3.0,639.49,13.13,1.21,80.08,49.23
+WST-2605-0950,Organic,137.48,Oakridge Heights,Zone-J,Residential,2026-05-18,Collected,Disposed,63.39,490.12,17.87,5.74,80.04,37.05
+WST-2606-0399,PLASTIC,265.2,Metro Transit Plaza,Zone-L,Mixed,2026-06-19,Sorted,Pending,2.59,133.97,20.13,24.09,62.86,16.94
+WST-2605-0763,Electronic,157.42,Old Town Market,Zone-G,Commercial,2026-05-16,Processed,Recycled,2.21,309.35,23.15,12.96,69.15,39.04
+WST-2609-0375,Organic,149.39,Lakeside Eco Park,Zone-K,Mixed,2026-09-21,Processed,Composted,73.03,388.22,20.1,3.53,56.69,44.4
+WST-2609-0333,Paper,391.41,Tech Valley Hub,Zone-F,Commercial,2026-09-11,Processed,Recycled,15.41,186.57,13.12,16.2,83.14,39.24
+WST-2604-0189,Plastic,91.18,Sunrise Suburbs,Zone-E,Residential,2026-04-01,Sorted,Recycled,5.9,96.18,0.5,29.88,82.07,21.1
+WST-2609-1098,Metal,108.26,Central Business District,Zone-A,Commercial,2026-09-30,Processed,Recycled,1.56,528.45,12.31,0.58,91.92,41.47
+WST-2604-0959,Paper,116.38,Sunrise Suburbs,Zone-E,Residential,2026-04-06,Sorted,Recycled,9.79,170.6,2.25,14.36,93.08,15.55
+WST-2612-0414,Paper,392.83,Old Town Market,Zone-G,Commercial,2026-12-19,Processed,Recycled,16.23,173.17,0.74,13.57,89.52,22.19
+WST-2608-0708,General Waste,326.39,Metro Transit Plaza,Zone-L,Mixed,2026-08-17,Collected,Recycled,35.33,197.35,41.06,12.44,34.76,25.62
+WST-2602-0084,Electronic,50.55,Riverside Estates,Zone-H,Residential,2026-02-24,Processed,Recycled,2.3,299.56,30.89,12.39,86.8,34.35
+WST-2602-0049,General Waste,220.66,Riverside Estates,Zone-H,Residential,2026-02-10,Pending,Disposed,29.57,317.75,49.58,11.77,36.08,22.38
+WST-2607-0156,Metal,50.33,Metro Transit Plaza,Zone-L,Mixed,2026-07-20,Processed,Recycled,1.28,532.03,5.37,0.78,95.03,23.26
+WST-2606-0359,Organic,583.65,Riverside Estates,Zone-H,Residential,2026-06-14,In Transit,Pending,68.61,526.23,16.86,4.13,53.95,39.73
+WST-2608-1104,Electronic,114.85,Old Town Market,Zone-G,Commercial,2026-08-30,Processed,Recycled,1.24,340.57,24.12,7.54,70.0,38.66
+WST-2603-0355,Organic,244.01,Greenwood Residential,Zone-C,Residential,2026-03-16,Processed,Composted,58.49,470.79,4.01,2.86,85.49,25.0
+WST-2601-1025,Organic,373.03,Lakeside Eco Park,Zone-K,Mixed,2026-01-30,Processed,Composted,72.89,522.92,3.78,6.78,45.13,18.82
+WST-2604-1350,Electronic,76.99,Lakeside Eco Park,Zone-K,Mixed,2026-04-07,Processed,Recycled,0.96,336.48,18.59,11.55,80.33,5.98
+WST-2607-1188,Paper,76.5,University Quarter,Zone-D,Mixed,2026-07-30,Collected,Recycled,16.18,175.92,16.8,16.58,81.32,11.7
+WST-2605-0079,Metal,47.86,,Zone-E,Residential,2026-05-13,Collected,Recycled,2.9,560.37,0.5,1.73,87.09,21.81
+WST-2512-0180,Plastic,91.6,Sunrise Suburbs,Zone-E,Residential,2025-12-26,Processed,Recycled,7.47,98.75,10.08,34.14,75.48,11.71
+WST-2603-0355,Organic,244.01,Greenwood Residential,Zone-C,Residential,2026-03-16,Processed,Composted,58.49,470.79,4.01,2.86,85.49,25.0
+WST-2608-1205,Metal,202.83,Old Town Market,Zone-G,Commercial,2026-08-04,Pending,Pending,3.44,468.34,,0.28,94.22,40.75
+WST-2609-1079,Paper,52.86,Oakridge Heights,Zone-J,Residential,2026-09-09,Collected,Pending,20.62,203.43,15.43,15.95,78.26,22.65
+WST-2610-0809,Paper,203.56,Riverside Estates,Zone-H,Residential,2026-10-16,Processed,Recycled,8.81,150.01,9.64,13.47,97.59,26.44
+WST-2605-1315,Paper,128.24,Metro Transit Plaza,Zone-L,Mixed,2026-05-30,Sorted,Recycled,13.28,102.8,17.96,17.44,81.57,13.32
+WST-2604-1138,General Waste,273.6,Riverside Estates,Zone-H,Residential,2026-04-05,Processed,Disposed,4.56,328.91,44.43,8.53,11.88,22.64
+WST-2512-1158,Metal,208.89,Central Business District,Zone-A,Commercial,2025-12-21,Processed,Recycled,1.62,486.58,7.97,0.78,93.66,48.4
+WST-2608-0347,General Waste,184.62,Metro Transit Plaza,Zone-L,Mixed,2026-08-04,Processed,Disposed,35.59,240.06,52.84,11.8,19.26,20.73
+WST-2604-1040,Organic,79.51,Greenwood Residential,Zone-C,Residential,2026-04-12,Processed,Composted,62.37,521.88,20.35,3.4,49.32,44.74
+WST-2609-1126,Organic,516.55,Tech Valley Hub,Zone-F,Commercial,2026-09-09,Processed,Composted,58.73,425.99,7.52,2.43,59.87,47.93
+WST-2604-1067,Glass,161.56,Old Town Market,Zone-G,Commercial,2026-04-25,Processed,Recycled,1.33,679.22,9.69,0.45,82.58,46.78
+WST-2608-1303,Organic,152.45,Riverside Estates,Zone-H,Residential,2026-08-29,Pending,Pending,87.62,502.47,10.57,5.06,57.31,27.0
+WST-2605-0599,Metal,149.18,Central Business District,Zone-A,Commercial,2026-05-08,Sorted,Recycled,2.58,579.67,6.94,0.84,91.17,41.9
+WST-2610-0244,Metal,70.85,,Zone-F,Commercial,2026-10-02,Collected,Recycled,2.67,353.13,6.92,2.23,82.45,24.09
+WST-2607-1232,Metal,122.78,Tech Valley Hub,Zone-F,Commercial,2026-07-13,Processed,Recycled,0.78,475.63,7.51,0.76,93.76,34.04
+WST-2604-0514,Metal,161.88,Metro Transit Plaza,Zone-L,Mixed,2026-04-30,Processed,Recycled,4.32,256.66,,1.19,80.25,48.25
+WST-2512-0722,Organic,204.3,Tech Valley Hub,Zone-F,Commercial,2025-12-30,Sorted,Pending,52.78,358.62,12.42,3.69,65.41,38.42
+WST-2611-0234,Glass,130.78,Oakridge Heights,Zone-J,Residential,2026-11-10,Sorted,Recycled,3.57,590.26,4.18,0.78,96.23,24.11
+WST-2610-1201,Plastic,40.26,University Quarter,Zone-D,Mixed,2026-10-04,Pending,Pending,7.74,107.1,8.46,35.32,62.94,30.5
+WST-2607-1376,Paper,348.36,Sunrise Suburbs,Zone-E,Residential,2026-07-06,Processed,Recycled,5.04,185.32,19.9,12.26,77.4,28.76
+WST-2610-1353,General Waste,122.73,University Quarter,Zone-D,Mixed,2026-10-14,Sorted,Recycled,44.12,261.57,40.65,9.63,24.56,12.88
+WST-2601-0487,Plastic,296.45,Central Business District,Zone-A,Commercial,2026-01-28,Sorted,Pending,6.94,119.89,15.32,34.9,79.21,1.85
+WST-2608-0940,Glass,150.1,University Quarter,Zone-D,Mixed,2026-08-27,Sorted,Recycled,0.9,660.12,5.5,0.11,85.08,57.25
+WST-2612-0055,Organic,618.62,Tech Valley Hub,Zone-F,Commercial,2026-12-09,Sorted,Under Sorting,70.24,548.38,3.61,2.96,58.92,26.27
+WST-2608-0530,Metal,97.54,Oakridge Heights,Zone-J,Residential,2026-08-15,Sorted,Recycled,3.56,593.25,6.14,1.42,90.65,48.14
+WST-2601-0692,Organic,110.61,Tech Valley Hub,Zone-F,Commercial,2026-01-09,Processed,Composted,78.05,400.24,21.37,3.33,49.78,53.74
+WST-2612-0313,Paper,309.5,Old Town Market,Zone-G,Commercial,2026-12-06,Sorted,Recycled,5.58,207.1,8.3,15.71,74.77,26.74
+WST-2604-1319,General Waste,149.11,Tech Valley Hub,Zone-F,Commercial,2026-04-30,Processed,Disposed,42.47,280.52,71.04,8.1,27.02,19.19
+WST-2605-0110,Paper,136.19,Harbor Industrial Park,Zone-B,Industrial,2026-05-24,Sorted,Recycled,11.59,145.48,6.63,14.08,77.96,42.53
+WST-2606-1206,General Waste,345.06,Greenwood Residential,Zone-C,Residential,2026-06-16,Collected,Disposed,21.66,226.78,60.95,16.64,20.52,19.88
+WST-2604-0101,General Waste,254.9,University Quarter,Zone-D,Mixed,2026-04-16,Processed,Disposed,40.14,274.92,54.24,7.71,28.31,12.44
+WST-2606-0661,General Waste,120.86,Northgate Logistics,Zone-I,Industrial,2026-06-07,Processed,Disposed,44.99,197.89,53.04,3.97,11.91,30.67
+WST-2609-1367,General Waste,209.65,Harbor Industrial Park,Zone-B,Industrial,2026-09-02,Collected,Disposed,29.74,332.09,46.02,6.94,31.07,27.44
+WST-2610-0267,Plastic,204.01,Riverside Estates,Zone-H,Residential,2026-10-19,Sorted,Recycled,0.5,56.13,23.95,32.19,70.49,31.14
+WST-2604-1325,General Waste,202.43,Northgate Logistics,Zone-I,Industrial,2026-04-03,Collected,Disposed,33.39,283.06,40.05,11.74,31.02,29.32
+WST-2603-0297,Plastic,178.45,Central Business District,Zone-A,Commercial,2026-03-19,Pending,Pending,3.37,87.58,14.75,29.09,81.31,30.9
+WST-2610-1086,Glass,180.97,Lakeside Eco Park,Zone-K,Mixed,2026-10-17,Sorted,Recycled,4.96,641.5,5.04,0.5,91.9,43.61
+WST-2612-0893,Metal,152.07,Metro Transit Plaza,Zone-L,Mixed,2026-12-07,Processed,Recycled,2.49,494.03,3.17,0.85,85.39,30.17
+WST-2611-0662,,433.11,Metro Transit Plaza,Zone-L,Mixed,2026-11-25,Processed,Composted,63.73,367.22,15.24,4.62,60.33,50.42
+WST-2611-0378,Metal,120.83,Oakridge Heights,Zone-J,Residential,2026-11-02,Collected,Recycled,2.84,483.84,14.39,0.1,92.47,69.92
+WST-2608-0287,Organic,,University Quarter,Zone-D,Mixed,2026-08-31,Processed,Composted,70.43,370.92,19.14,4.34,56.7,23.46
+WST-2610-1392,Plastic,342.97,Harbor Industrial Park,Zone-B,Industrial,2026-10-30,Processed,Recycled,3.31,114.02,7.77,35.22,66.53,38.79
+WST-2611-1384,Plastic,301.81,Tech Valley Hub,Zone-F,Commercial,2026-11-07,Processed,Recycled,,111.29,22.54,30.6,76.28,14.62
+WST-2601-0127,Plastic,338.11,Northgate Logistics,Zone-I,Industrial,2026-01-18,Collected,Pending,3.25,80.22,24.34,31.56,82.62,3.03
+WST-2604-1342,Electronic,62.36,Central Business District,Zone-A,Commercial,2026-04-16,Sorted,Recycled,1.75,331.13,16.35,3.6,71.78,19.48
+WST-2601-0293,Metal,124.87,Central Business District,Zone-A,Commercial,2026-01-22,Processed,Recycled,3.06,394.89,13.44,2.99,97.01,61.98
+WST-2602-0523,Organic,194.18,Harbor Industrial Park,Zone-B,Industrial,2026-02-05,In Transit,Pending,68.38,408.15,2.06,5.04,71.94,12.4
+WST-2602-1180,Electronic,47.75,Tech Valley Hub,Zone-F,Commercial,2026-02-22,In Transit,Disposed,2.71,384.04,23.21,11.28,61.17,30.38
+WST-2605-0428,Organic,496.39,Central Business District,Zone-A,Commercial,2026-05-19,Processed,Composted,77.96,449.05,17.99,3.61,62.55,35.97
+WST-2604-0356,Plastic,106.68,Lakeside Eco Park,Zone-K,Mixed,2026-04-18,Collected,Recycled,5.31,59.4,31.12,26.82,67.52,9.68
+WST-2605-0171,Glass,70.45,Oakridge Heights,Zone-J,Residential,2026-05-01,Sorted,Recycled,4.09,836.43,6.72,0.43,75.95,39.2
+WST-2605-0793,Electronic,37.2,Lakeside Eco Park,Zone-K,Mixed,2026-05-31,Sorted,Pending,0.71,340.6,32.82,7.99,65.76,25.41
+WST-2604-0987,Paper,154.9,Harbor Industrial Park,Zone-B,Industrial,2026-04-29,Sorted,Disposed,4.52,149.25,3.43,15.07,91.71,5.28
+WST-2607-0842,Organic,,Metro Transit Plaza,Zone-L,Mixed,2026-07-12,Processed,Composted,59.67,348.05,15.53,5.47,44.66,24.07
+WST-2606-0210,Glass,306.03,Central Business District,Zone-A,Commercial,2026-06-21,Processed,Recycled,3.39,770.9,10.4,0.81,88.34,41.95
+WST-2607-0479,Plastic,259.82,Riverside Estates,Zone-H,Residential,2026-07-27,Pending,Under Sorting,3.37,92.86,23.98,41.69,92.78,24.28
+WST-2604-0141,General Waste,374.67,Tech Valley Hub,Zone-F,Commercial,2026-04-25,Collected,Disposed,39.51,264.78,29.2,8.83,16.76,22.35
+WST-2605-1050,Organic,284.01,Harbor Industrial Park,Zone-B,Industrial,2026-05-31,Collected,Under Sorting,57.38,407.45,20.28,4.73,65.31,34.33
+WST-2608-0934,Plastic,230.21,Sunrise Suburbs,Zone-E,Residential,2026-08-16,Pending,Under Sorting,11.35,78.75,0.5,38.7,74.58,11.07
+WST-2601-1005,Organic,539.91,Tech Valley Hub,Zone-F,Commercial,2026-01-06,Processed,Composted,86.93,499.34,18.59,4.03,60.27,48.97
+WST-2611-1309,Paper,26.52,University Quarter,Zone-D,Mixed,2026-11-21,Collected,Disposed,9.28,101.1,2.94,14.01,77.86,24.6
+WST-2601-0651,Glass,199.04,Central Business District,Zone-A,Commercial,2026-01-16,Processed,Recycled,3.03,696.28,8.05,0.27,85.89,66.09
+WST-2601-0440,General Waste,268.51,Sunrise Suburbs,Zone-E,Residential,2026-01-09,Processed,Disposed,48.7,215.71,57.1,9.05,17.93,23.54
+WST-2610-1129,General Waste,559.14,Central Business District,Zone-A,Commercial,2026-10-01,Collected,Disposed,40.86,178.45,32.62,8.75,23.42,28.26
+WST-2603-0200,Metal,72.83,Greenwood Residential,Zone-C,Residential,2026-03-02,Collected,Recycled,2.52,499.56,4.34,0.77,91.12,43.27
+WST-2605-1011,Organic,555.71,Oakridge Heights,Zone-J,Residential,2026-05-26,Processed,Composted,64.87,538.22,5.66,4.16,89.59,36.49
+WST-2608-1043,Organic,582.29,Oakridge Heights,Zone-J,Residential,2026-08-22,Processed,Composted,58.03,452.35,23.48,5.1,74.25,36.11
+WST-2612-0669,Organic,432.55,Sunrise Suburbs,Zone-E,Residential,2026-12-08,Sorted,Under Sorting,75.47,515.74,26.41,5.31,58.57,20.59
+WST-2608-0572,Organic,658.94,Northgate Logistics,Zone-I,Industrial,2026-08-22,Processed,Composted,62.16,433.35,7.4,5.01,77.58,31.13
+WST-2603-1291,Glass,203.34,Harbor Industrial Park,Zone-B,Industrial,2026-03-12,Sorted,Recycled,4.94,799.26,6.82,0.29,82.98,45.45
+WST-2603-0011,Glass,109.14,Northgate Logistics,Zone-I,Industrial,2026-03-04,Processed,Recycled,3.36,614.64,1.77,0.42,84.82,38.79
+WST-2611-0148,,298.34,Sunrise Suburbs,Zone-E,Residential,2026-11-20,In Transit,Pending,2.62,212.71,11.88,17.66,75.24,14.52
+WST-2607-1100,Organic,218.19,Old Town Market,Zone-G,Commercial,2026-07-01,Sorted,Disposed,70.59,456.19,17.62,4.99,70.35,28.98
+WST-2512-0283,Metal,153.2,Northgate Logistics,Zone-I,Industrial,2025-12-22,Collected,Recycled,3.41,532.52,2.18,0.55,93.18,59.02
+WST-2607-0299,Metal,168.53,Old Town Market,Zone-G,Commercial,2026-07-13,Processed,Recycled,3.42,467.07,13.87,0.61,97.05,22.98
+WST-2606-0583,General Waste,229.94,Northgate Logistics,Zone-I,Industrial,2026-06-28,Pending,Disposed,30.1,200.26,56.73,7.49,26.61,46.74
+WST-2607-0292,Glass,92.67,Sunrise Suburbs,Zone-E,Residential,2026-07-03,Sorted,Recycled,3.64,642.29,11.4,0.5,94.13,29.42
+WST-2605-0756,General Waste,473.33,Lakeside Eco Park,Zone-K,Mixed,2026-05-17,Sorted,Recycled,49.66,224.1,50.14,12.82,14.13,25.27
+WST-2610-0926,Plastic,152.36,Riverside Estates,Zone-H,Residential,2026-10-03,Sorted,Pending,2.4,93.27,13.94,32.26,99.0,14.7
+WST-2606-1006,Paper,293.66,Old Town Market,Zone-G,Commercial,2026-06-13,Sorted,Recycled,13.37,197.6,12.33,16.99,81.61,10.93
+WST-2610-0527,Organic,427.3,Riverside Estates,Zone-H,Residential,2026-10-08,Processed,Composted,54.16,353.05,12.12,4.43,85.23,37.9
+WST-2609-0589,Plastic,133.51,Tech Valley Hub,Zone-F,Commercial,2026-09-08,Processed,Recycled,6.1,132.87,25.35,33.96,73.46,29.71
+WST-2602-0130,Organic,255.35,Tech Valley Hub,Zone-F,Commercial,2026-02-25,Pending,Pending,69.63,370.76,22.18,5.61,71.86,40.2
+WST-2604-0723,Organic,272.46,Oakridge Heights,Zone-J,Residential,2026-04-21,Processed,Composted,53.62,430.95,10.15,2.15,84.83,26.09
+WST-2612-0332,Electronic,31.06,Lakeside Eco Park,Zone-K,Mixed,2026-12-07,Collected,Recycled,3.3,334.13,16.17,8.82,54.75,45.08
+WST-2601-0324,Organic,428.27,University Quarter,Zone-D,Mixed,2026-01-12,Processed,Composted,52.66,490.25,14.1,4.25,68.92,38.39
+WST-2601-1112,Organic,374.39,Central Business District,Zone-A,Commercial,2026-01-20,Processed,Composted,60.14,425.36,11.88,4.92,86.65,27.92
+WST-2603-0433,General Waste,379.12,University Quarter,Zone-D,Mixed,2026-03-30,Processed,Disposed,41.53,183.49,35.39,5.75,29.8,28.5
+WST-2607-0535,Plastic,81.79,Riverside Estates,Zone-H,Residential,2026-07-16,Pending,Under Sorting,4.18,58.72,11.99,39.96,82.61,34.14
+WST-2604-0136,Paper,77.66,Greenwood Residential,Zone-C,Residential,2026-04-12,In Transit,Pending,9.51,132.85,8.23,13.29,87.58,11.65
+WST-2611-1179,General Waste,378.24,Harbor Industrial Park,Zone-B,Industrial,2026-11-11,Processed,Disposed,40.22,299.22,40.68,10.38,20.18,31.46
+WST-2607-0515,Organic,640.3,Northgate Logistics,Zone-I,Industrial,2026-07-09,In Transit,Disposed,74.23,543.73,24.47,2.11,45.82,22.69
+WST-2608-1134,Paper,85.58,Greenwood Residential,Zone-C,Residential,2026-08-16,Collected,Recycled,5.35,164.27,14.5,15.61,93.72,27.22
+WST-2606-0436,Paper,388.08,Metro Transit Plaza,Zone-L,Mixed,2026-06-23,Collected,Recycled,10.61,201.82,5.75,16.13,85.54,7.99
+WST-2612-0711,General Waste,330.96,Sunrise Suburbs,Zone-E,Residential,2026-12-11,Processed,Disposed,29.93,303.58,33.64,9.27,13.91,40.43
+WST-2612-0622,Organic,486.21,Riverside Estates,Zone-H,Residential,2026-12-09,Processed,Composted,64.49,452.72,12.54,4.56,51.1,34.72
+WST-2607-0591,General Waste,426.95,Riverside Estates,Zone-H,Residential,2026-07-20,Processed,Disposed,35.46,374.68,65.49,13.13,24.24,27.64
+WST-2603-0630,Organic,208.4,Oakridge Heights,Zone-J,Residential,2026-03-10,In Transit,Disposed,64.6,351.77,8.25,2.75,51.2,46.93
+WST-2601-0159,General Waste,,Lakeside Eco Park,Zone-K,Mixed,2026-01-18,Collected,Disposed,29.08,289.64,38.71,9.14,16.09,20.34
+WST-2612-1054,Organic,235.42,Old Town Market,Zone-G,Commercial,2026-12-02,Processed,Composted,65.33,550.64,8.64,5.01,65.27,44.02
+WST-2611-1251,Organic,250.09,Tech Valley Hub,Zone-F,Commercial,2026-11-29,Processed,Composted,53.08,450.21,19.99,5.38,70.61,49.3
+WST-2610-0778,Metal,185.59,Central Business District,Zone-A,Commercial,2026-10-03,Collected,Recycled,2.62,465.28,9.46,2.82,98.05,46.25
+WST-2601-0491,Organic,369.44,Tech Valley Hub,Zone-F,Commercial,2026-01-26,Processed,Composted,71.41,529.29,24.59,3.0,60.83,21.76
+WST-2611-1278,Electronic,-15.07,Harbor Industrial Park,Zone-B,Industrial,2026-11-06,Pending,Pending,1.92,312.92,32.84,14.19,86.95,2.18
+WST-2609-1254,General Waste,568.79,Tech Valley Hub,Zone-F,Commercial,2026-09-16,Collected,Disposed,48.87,125.89,60.91,8.43,30.78,16.39
+WST-2611-1114,ORGANIC,208.54,Greenwood Residential,Zone-C,Residential,2026-11-29,Pending,Under Sorting,69.9,391.78,9.08,6.08,86.27,29.57
+WST-2602-0536,Organic,95.29,Old Town Market,Zone-G,Commercial,2026-02-02,Processed,Composted,63.48,387.94,25.61,5.89,77.58,28.02
+WST-2602-0562,Organic,460.9,Lakeside Eco Park,Zone-K,Mixed,2026-02-16,Processed,Composted,76.9,448.63,11.23,4.59,58.27,49.76
+WST-2602-0606,Organic,246.55,Metro Transit Plaza,Zone-L,Mixed,2026-02-16,In Transit,Pending,63.92,343.16,16.58,4.28,60.14,34.19
+WST-2611-1097,Paper,86.19,University Quarter,Zone-D,Mixed,2026-11-14,In Transit,Pending,10.14,158.01,13.65,14.72,74.86,7.57
+WST-2610-1199,Organic,114.17,Harbor Industrial Park,Zone-B,Industrial,2026-10-03,Processed,Composted,75.75,443.46,27.84,5.75,76.73,27.47
+WST-2605-1240,Metal,76.08,Metro Transit Plaza,Zone-L,Mixed,2026-05-09,Processed,Recycled,2.98,483.6,0.5,2.5,86.75,61.36
+WST-2608-0439,Organic,487.57,Lakeside Eco Park,Zone-K,Mixed,2026-08-07,Processed,Composted,67.84,427.42,17.31,1.67,86.57,30.38
+WST-2602-0482,Metal,82.83,Harbor Industrial Park,Zone-B,Industrial,2026-02-18,Processed,Recycled,3.59,548.35,9.71,0.44,88.17,54.98
+WST-2606-0097,Glass,75.06,Riverside Estates,Zone-H,Residential,2026-06-05,Pending,Disposed,3.22,725.23,9.59,0.53,87.08,53.45
+WST-2601-1099,Organic,78.83,Greenwood Residential,Zone-C,Residential,2026-01-09,Sorted,Pending,68.09,519.81,31.58,6.04,49.88,36.96
+WST-2611-1174,Paper,334.45,Riverside Estates,Zone-H,Residential,2026-11-22,Sorted,Recycled,5.79,166.74,8.66,15.33,83.31,16.06
+WST-2605-0465,Glass,28.77,Greenwood Residential,Zone-C,Residential,2026-05-06,Processed,Recycled,2.62,798.33,20.56,0.12,81.87,25.47
+WST-2605-0995,General Waste,295.75,Metro Transit Plaza,Zone-L,Mixed,2026-05-07,Processed,Disposed,34.69,113.49,45.77,6.91,36.64,41.86
+WST-2611-0411,General Waste,208.06,Harbor Industrial Park,Zone-B,Industrial,2026-11-01,Collected,Disposed,23.92,199.15,55.27,10.21,20.48,38.72
+WST-2611-1383,Paper,155.54,University Quarter,Zone-D,Mixed,2026-11-11,Processed,Recycled,11.16,103.33,12.82,17.28,96.53,15.42
+WST-2602-0707,ORGANIC,224.79,Metro Transit Plaza,Zone-L,Mixed,2026-02-20,Processed,Composted,79.73,442.1,0.76,4.48,67.74,28.89
+WST-2612-0157,Plastic,51.91,Central Business District,Zone-A,Commercial,2026-12-17,In Transit,Under Sorting,6.29,74.31,10.3,34.33,78.38,17.27
+WST-2603-0590,ELECTRONIC,7.68,,Zone-E,Residential,2026-03-30,Pending,Under Sorting,1.2,348.39,24.39,8.56,80.94,43.47
+WST-2602-1095,Plastic,380.77,Tech Valley Hub,Zone-F,Commercial,2026-02-15,Collected,Recycled,2.55,121.15,13.61,29.79,89.24,5.64
+WST-2512-0448,Organic,59.92,Old Town Market,Zone-G,Commercial,2025-12-30,Processed,Composted,61.02,462.53,18.68,3.19,78.36,33.13
+WST-2604-1270,Metal,134.28,Tech Valley Hub,Zone-F,Commercial,2026-04-24,Processed,Recycled,2.62,502.74,12.82,2.98,92.9,41.91
+WST-2605-1107,Paper,379.26,Riverside Estates,Zone-H,Residential,2026-05-29,Collected,Under Sorting,5.97,164.98,10.22,19.1,70.64,19.47
+WST-2607-0494,Organic,277.87,Central Business District,Zone-A,Commercial,2026-07-09,Processed,Composted,80.25,323.19,20.59,5.65,60.9,18.68
+WST-2610-0391,Glass,260.1,Harbor Industrial Park,Zone-B,Industrial,2026-10-24,Sorted,Recycled,2.3,634.86,17.46,0.19,83.92,34.44
+WST-2604-1049,Electronic,126.41,Central Business District,Zone-A,Commercial,2026-04-18,Processed,Recycled,1.52,370.98,16.15,6.21,83.62,22.59
+WST-2604-0840,Organic,352.65,Sunrise Suburbs,Zone-E,Residential,2026-04-03,Pending,Under Sorting,69.09,558.33,0.5,5.06,64.08,40.97
+WST-2606-1248,Plastic,94.71,Sunrise Suburbs,Zone-E,Residential,2026-06-20,Pending,Under Sorting,0.5,104.68,,33.84,84.1,20.08
+WST-2602-0478,Plastic,297.98,Lakeside Eco Park,Zone-K,Mixed,2026-02-10,Collected,Recycled,5.44,113.68,9.11,37.55,86.22,26.44
+WST-2609-1244,Electronic,141.59,Northgate Logistics,Zone-I,Industrial,2026-09-10,Sorted,Recycled,1.16,359.65,39.36,7.6,65.57,33.03
+WST-2602-0552,Electronic,27.47,Greenwood Residential,Zone-C,Residential,2026-02-08,Collected,Under Sorting,1.32,393.99,20.58,7.67,66.59,13.64
+WST-2610-0480,Paper,68.69,,Zone-A,Commercial,2026-10-01,Processed,Recycled,15.61,179.91,12.66,13.53,84.16,8.44
+WST-2607-1033,  metal ,162.09,Greenwood Residential,Zone-C,Residential,2026-07-31,Processed,Recycled,3.6,447.67,14.74,0.51,94.52,56.51
+WST-2610-0309,Organic,476.04,Harbor Industrial Park,Zone-B,Industrial,2026-10-06,Processed,Composted,63.4,360.21,3.05,3.55,51.43,38.42
+WST-2601-0462,Organic,448.79,Sunrise Suburbs,Zone-E,Residential,2026-01-09,Processed,Composted,66.04,410.81,18.69,1.96,74.69,24.55
+WST-2609-0679,Paper,65.81,University Quarter,Zone-D,Mixed,2026-09-17,In Transit,Under Sorting,12.45,142.64,15.87,13.78,81.61,26.72
+WST-2610-1282,Metal,135.51,Central Business District,Zone-A,Commercial,2026-10-07,Processed,Recycled,3.2,471.81,5.33,1.05,89.24,63.35
+WST-2601-1008,Paper,290.07,Oakridge Heights,Zone-J,Residential,2026-01-29,In Transit,Under Sorting,15.66,160.54,6.88,15.54,89.68,29.4
+WST-2603-1304,General Waste,356.02,Lakeside Eco Park,Zone-K,Mixed,2026-03-13,Collected,Disposed,55.12,261.26,38.11,12.39,41.7,32.2
+WST-2609-0694,Paper,207.2,Sunrise Suburbs,Zone-E,Residential,2026-09-07,Processed,Recycled,9.83,187.4,9.16,13.17,99.0,21.84
+WST-2605-1162,Plastic,60.57,Oakridge Heights,Zone-J,Residential,2026-05-21,Sorted,Recycled,4.23,124.18,19.89,29.63,74.85,23.99
+WST-2604-1125,Organic,370.55,Greenwood Residential,Zone-C,Residential,2026-04-09,Processed,Composted,53.4,469.52,16.84,4.38,63.73,34.25
+WST-2606-0744,Paper,,Old Town Market,Zone-G,Commercial,2026-06-30,Processed,Recycled,11.23,112.7,10.18,15.1,80.4,36.26
+WST-2604-0353,Metal,45.62,Sunrise Suburbs,Zone-E,Residential,2026-04-15,Collected,Recycled,1.27,473.44,2.55,0.18,94.01,26.28
+WST-2602-1380,Paper,368.69,Old Town Market,Zone-G,Commercial,2026-02-09,Processed,Recycled,9.5,163.96,7.09,20.37,83.08,18.64
+WST-2612-0125,Paper,54.06,Greenwood Residential,Zone-C,Residential,2026-12-07,Sorted,Recycled,16.98,193.79,2.43,17.16,88.24,7.55
+WST-2601-0179,Organic,242.98,Harbor Industrial Park,Zone-B,Industrial,2026-01-07,In Transit,Pending,67.2,402.02,21.97,4.22,60.32,33.15
+WST-2601-0288,Glass,46.28,Sunrise Suburbs,Zone-E,Residential,2026-01-26,Collected,Recycled,2.92,740.13,11.77,0.6,84.13,40.09
+WST-2607-1399,Organic,301.97,Riverside Estates,Zone-H,Residential,2026-07-15,Processed,Composted,78.58,558.25,8.55,3.61,68.57,25.64
+WST-2601-1200,General Waste,570.45,Harbor Industrial Park,Zone-B,Industrial,2026-01-29,Processed,Disposed,41.45,227.75,63.66,9.11,5.46,36.07
+WST-2607-0295,General Waste,426.54,Old Town Market,Zone-G,Commercial,2026-07-08,Processed,Recycled,41.41,290.46,34.18,14.34,14.33,28.6
+WST-2601-0328,Paper,261.96,Lakeside Eco Park,Zone-K,Mixed,2026-01-09,Collected,Under Sorting,10.29,147.87,1.13,18.29,92.75,43.76
+WST-2601-1091,General Waste,113.03,Metro Transit Plaza,Zone-L,Mixed,2026-01-04,Processed,Disposed,32.74,263.24,26.52,10.84,11.9,28.35
+WST-2601-0821,ORGANIC,429.97,Sunrise Suburbs,Zone-E,Residential,2026-01-07,Pending,Disposed,81.34,417.03,12.96,4.59,56.47,25.69
+WST-2608-0847,General Waste,53.89,Lakeside Eco Park,Zone-K,Mixed,2026-08-07,Collected,Disposed,32.46,224.37,32.34,11.22,14.78,15.8
+WST-2606-1010,Paper,306.62,Tech Valley Hub,Zone-F,Commercial,2026-06-06,Processed,Recycled,9.11,166.6,11.96,13.8,83.06,26.21
+WST-2606-0237,Paper,354.73,Greenwood Residential,Zone-C,Residential,2026-06-18,Processed,Recycled,11.21,189.82,3.35,12.16,91.59,16.57
+WST-2512-0089,Organic,498.92,Oakridge Heights,Zone-J,Residential,2025-12-21,Processed,Composted,65.7,381.76,22.93,4.54,60.61,30.83
+WST-2608-1193,Paper,58.45,University Quarter,Zone-D,Mixed,2026-08-25,Processed,Recycled,7.59,232.84,6.93,18.94,83.52,36.23
+WST-2607-0963,Metal,265.66,Harbor Industrial Park,Zone-B,Industrial,2026-07-30,Sorted,Recycled,2.77,485.47,7.56,1.89,96.87,61.58
+WST-2601-1312,Plastic,152.72,Greenwood Residential,Zone-C,Residential,2026-01-25,Collected,Recycled,6.38,78.26,,26.71,84.9,9.52
+WST-2603-0632,ORGANIC,374.4,Central Business District,Zone-A,Commercial,2026-03-27,Processed,Composted,80.64,337.53,14.5,5.75,63.64,21.23
+WST-2606-1344,Paper,353.33,University Quarter,Zone-D,Mixed,2026-06-06,Processed,Recycled,9.86,177.27,16.29,17.78,80.48,8.6
+WST-2611-0890,Plastic,50.8,Sunrise Suburbs,Zone-E,Residential,2026-11-27,Collected,Recycled,,100.12,15.38,38.51,83.76,21.54
+WST-2605-0856,Paper,508.08,Central Business District,Zone-A,Commercial,2026-05-01,Processed,Recycled,13.65,147.41,2.41,19.58,76.99,20.23
+WST-2607-1314,Metal,121.07,Central Business District,Zone-A,Commercial,2026-07-25,Processed,Recycled,1.79,449.34,3.93,1.86,87.35,53.45
+WST-2602-0291,Paper,354.28,Tech Valley Hub,Zone-F,Commercial,2026-02-27,Sorted,Recycled,7.28,161.53,15.29,12.9,83.35,31.22
+WST-2608-1374,Plastic,214.69,Old Town Market,Zone-G,Commercial,2026-08-05,Collected,Recycled,5.88,92.71,9.55,37.31,81.63,19.13
+WST-2612-0812,Organic,443.48,Greenwood Residential,Zone-C,Residential,2026-12-06,In Transit,Pending,56.5,463.41,23.96,4.31,70.84,37.92
+WST-2606-0349,Paper,249.86,Sunrise Suburbs,Zone-E,Residential,2026-06-28,Processed,Recycled,12.92,172.06,4.37,13.57,99.0,20.4
+WST-2602-1334,Organic,293.36,Oakridge Heights,Zone-J,Residential,2026-02-23,Collected,Pending,,327.84,21.13,4.75,52.93,28.42
+WST-2601-1368,General Waste,116.03,University Quarter,Zone-D,Mixed,2026-01-31,Collected,Disposed,,215.73,37.35,4.41,29.86,20.43
+WST-2601-0655,Plastic,83.43,Central Business District,Zone-A,Commercial,2026-01-03,Sorted,Recycled,10.63,125.49,17.11,33.52,84.19,18.59
+WST-2603-1102,Glass,238.84,Central Business District,Zone-A,Commercial,2026-03-25,Processed,Recycled,4.16,526.17,14.23,0.38,74.39,38.14
+WST-2608-0459,Paper,78.39,Central Business District,Zone-A,Commercial,2026-08-18,Processed,Recycled,16.65,189.62,16.26,15.39,93.11,8.76
+WST-2601-1375,General Waste,553.46,Harbor Industrial Park,Zone-B,Industrial,2026-01-24,Collected,Disposed,,223.27,50.81,12.03,31.74,15.54
+WST-2604-0334,General Waste,132.75,Oakridge Heights,Zone-J,Residential,2026-04-12,Processed,Disposed,37.15,236.56,29.02,11.03,12.09,8.66
+WST-2601-1074,Organic,234.21,Central Business District,Zone-A,Commercial,2026-01-27,Processed,Composted,71.01,484.69,19.56,1.86,72.34,30.89
+WST-2608-1281,,125.62,Metro Transit Plaza,Zone-L,Mixed,2026-08-20,Processed,Composted,62.75,455.94,6.09,5.19,67.73,29.76
+WST-2606-1396,General Waste,397.27,Metro Transit Plaza,Zone-L,Mixed,2026-06-11,Collected,Recycled,47.75,245.42,56.28,14.01,31.17,35.16
+WST-2608-1346,Metal,201.12,Lakeside Eco Park,Zone-K,Mixed,2026-08-05,Processed,Recycled,4.17,480.89,6.22,0.46,87.45,41.99
+WST-2607-0329,PLASTIC,58.65,Greenwood Residential,Zone-C,Residential,2026-07-28,Collected,Recycled,8.36,94.14,18.52,30.56,72.21,14.29
+WST-2603-0319,Electronic,113.76,Tech Valley Hub,Zone-F,Commercial,2026-03-24,Collected,Pending,,324.96,27.35,8.89,85.54,35.63
+WST-2605-1115,ORGANIC,372.76,Tech Valley Hub,Zone-F,Commercial,2026-05-16,Pending,Under Sorting,46.8,406.57,29.86,3.71,73.49,45.19
+WST-2602-0900,General Waste,263.1,,Zone-I,Industrial,2026-02-04,Collected,Disposed,33.59,321.37,41.41,7.03,24.25,36.76
+WST-2607-0013,General Waste,209.72,Metro Transit Plaza,Zone-L,Mixed,2026-07-21,Processed,Disposed,40.35,233.89,30.35,7.95,24.82,34.38
+WST-2609-0172,Electronic,18.9,Greenwood Residential,Zone-C,Residential,2026-09-06,Processed,Recycled,1.1,266.1,2.6,8.83,64.6,9.39
+WST-2608-0261,General Waste,259.85,Metro Transit Plaza,Zone-L,Mixed,2026-08-21,Processed,Disposed,27.22,191.32,25.26,11.35,5.0,12.78
+WST-2603-0771,Metal,76.6,University Quarter,Zone-D,Mixed,2026-03-30,Collected,Recycled,3.39,466.19,2.98,1.51,89.33,44.05
+WST-2605-0811,Electronic,130.08,Lakeside Eco Park,Zone-K,Mixed,2026-05-09,Sorted,Under Sorting,3.7,240.76,9.16,10.91,88.87,30.27
+WST-2607-0974,Paper,324.38,Tech Valley Hub,Zone-F,Commercial,2026-07-02,Collected,Recycled,8.75,151.95,10.95,15.26,76.01,11.83
+WST-2610-0139,General Waste,282.41,Old Town Market,Zone-G,Commercial,2026-10-05,Pending,Disposed,45.99,236.48,22.38,12.85,27.0,29.09
+WST-2609-0582,General Waste,59.17,University Quarter,Zone-D,Mixed,2026-09-04,Processed,Disposed,50.11,276.23,73.44,9.65,23.14,19.39
+WST-2604-0946,Plastic,117.2,Riverside Estates,Zone-H,Residential,2026-04-22,Pending,Under Sorting,4.39,97.94,19.11,39.37,76.68,4.82
+WST-2601-0734,Metal,205.85,Lakeside Eco Park,Zone-K,Mixed,2026-01-11,Processed,Recycled,0.5,427.2,12.95,2.0,93.87,54.35
+WST-2603-0140,Plastic,383.15,Northgate Logistics,Zone-I,Industrial,2026-03-13,Sorted,Recycled,0.94,74.53,24.61,32.83,86.4,19.9
+WST-2610-0480,Paper,68.69,,Zone-A,Commercial,2026-10-01,Processed,Recycled,15.61,179.91,12.66,13.53,84.16,8.44
+WST-2611-0255,Organic,62.21,University Quarter,Zone-D,Mixed,2026-11-25,Processed,Composted,83.54,305.49,18.09,2.85,56.39,27.99
+WST-2608-0225,Organic,507.29,Old Town Market,Zone-G,Commercial,2026-08-04,Processed,Composted,74.86,411.8,29.62,3.44,66.61,31.61
+WST-2607-0779,Electronic,97.67,,Zone-J,Residential,2026-07-08,Processed,Recycled,1.11,308.57,41.63,9.74,91.06,30.48
+WST-2605-0410,  metal ,212.84,Central Business District,Zone-A,Commercial,2026-05-15,Processed,Recycled,1.93,315.53,9.08,0.8,84.56,57.2
+WST-2602-0326,Plastic,187.07,Old Town Market,Zone-G,Commercial,2026-02-16,Processed,Recycled,5.86,81.62,0.71,35.53,79.86,22.46
+WST-2608-0300,Organic,128.05,University Quarter,Zone-D,Mixed,2026-08-14,Processed,Composted,63.55,466.01,11.63,5.24,69.31,31.33
+WST-2606-0835,Glass,301.1,Northgate Logistics,Zone-I,Industrial,2026-06-26,Sorted,Recycled,2.24,939.36,10.17,0.38,95.15,31.62
+WST-2601-1027,  electronic ,40.2,Oakridge Heights,Zone-J,Residential,2026-01-14,Collected,Recycled,2.65,369.65,26.51,7.92,72.94,11.95
+WST-2606-0635,PAPER,373.0,Oakridge Heights,Zone-J,Residential,2026-06-06,Processed,Recycled,15.8,186.19,8.97,15.42,82.3,27.59
+WST-2608-1347,Organic,256.05,Central Business District,Zone-A,Commercial,2026-08-24,Collected,Under Sorting,62.36,412.64,13.32,4.5,63.82,40.85
+WST-2611-0895,Organic,237.91,Old Town Market,Zone-G,Commercial,2026-11-17,Pending,Under Sorting,65.89,413.61,3.09,5.15,55.65,40.22
+WST-2601-1191,Electronic,46.66,Greenwood Residential,Zone-C,Residential,2026-01-28,Sorted,Recycled,1.93,316.28,12.47,9.46,71.57,35.38
+WST-2603-0504,Paper,354.78,Metro Transit Plaza,Zone-L,Mixed,2026-03-05,Processed,Recycled,15.4,160.19,2.95,16.41,86.74,19.95
+WST-2612-0945,Electronic,69.38,Riverside Estates,Zone-H,Residential,2026-12-12,Sorted,Recycled,2.52,237.92,12.42,8.82,55.12,23.12
+WST-2606-0004,Metal,79.11,Central Business District,Zone-A,Commercial,2026-06-10,Sorted,Recycled,2.36,440.19,4.29,1.72,95.72,49.6
+WST-2608-0706,Plastic,126.87,Greenwood Residential,Zone-C,Residential,2026-08-30,Processed,Recycled,7.7,49.98,17.08,22.89,75.73,24.83
+WST-2606-0468,Electronic,21.81,Harbor Industrial Park,Zone-B,Industrial,2026-06-13,Processed,Recycled,1.87,279.12,22.11,9.53,55.96,21.53
+WST-2607-0322,General Waste,379.2,Lakeside Eco Park,Zone-K,Mixed,2026-07-28,Pending,Disposed,47.07,262.6,53.66,6.99,30.44,22.65
+WST-2602-0006,Organic,129.41,Central Business District,Zone-A,Commercial,2026-02-10,Processed,Composted,60.21,492.94,3.38,4.1,65.95,38.45
+WST-2605-0919,General Waste,561.42,Central Business District,Zone-A,Commercial,2026-05-12,Collected,Disposed,30.19,275.23,75.65,7.77,20.65,18.76
+WST-2605-1247,Glass,109.8,Harbor Industrial Park,Zone-B,Industrial,2026-05-14,Processed,Recycled,,630.15,15.2,0.51,87.9,52.46
+WST-2608-0708,General Waste,326.39,Metro Transit Plaza,Zone-L,Mixed,2026-08-17,Collected,Recycled,35.33,197.35,41.06,12.44,34.76,25.62
+WST-2609-0040,Paper,515.35,Harbor Industrial Park,Zone-B,Industrial,2026-09-06,Processed,Recycled,6.47,176.78,4.8,16.45,83.95,5.52
+WST-2602-0543,Plastic,263.52,Central Business District,Zone-A,Commercial,2026-02-01,Processed,Recycled,0.5,110.3,1.34,35.92,75.93,19.04
+WST-2604-0243,Organic,254.41,Central Business District,Zone-A,Commercial,2026-04-21,In Transit,Pending,72.37,414.42,18.74,6.38,70.1,12.49
+WST-2605-0137,Paper,100.32,Sunrise Suburbs,Zone-E,Residential,2026-05-01,Processed,Recycled,11.15,179.96,0.5,15.41,99.0,23.19
+WST-2607-0637,Organic,376.33,University Quarter,Zone-D,Mixed,2026-07-28,Pending,Pending,81.0,308.64,20.2,5.14,87.63,14.59
+WST-2512-1259,Organic,240.08,Metro Transit Plaza,Zone-L,Mixed,2025-12-25,Processed,Composted,80.75,521.01,20.35,4.14,46.84,34.27
+WST-2601-1182,Metal,187.42,Metro Transit Plaza,Zone-L,Mixed,2026-01-31,Sorted,Recycled,1.09,426.49,13.16,0.87,85.18,53.95
+WST-2607-1037,Paper,290.36,University Quarter,Zone-D,Mixed,2026-07-26,In Transit,Under Sorting,8.62,210.88,3.22,16.03,88.9,14.07
+WST-2608-1322,,233.84,Central Business District,Zone-A,Commercial,2026-08-23,Collected,Recycled,8.65,125.61,16.76,35.9,65.35,26.44
+WST-2608-1094,Organic,219.64,Sunrise Suburbs,Zone-E,Residential,2026-08-30,Collected,Disposed,69.35,347.05,16.81,7.63,83.75,1.0
+WST-2602-0745,General Waste,348.8,Lakeside Eco Park,Zone-K,Mixed,2026-02-02,Collected,Disposed,22.66,176.9,43.06,8.94,15.52,22.74
+WST-2604-1345,Plastic,137.29,University Quarter,Zone-D,Mixed,2026-04-19,Processed,Recycled,4.15,83.3,13.92,28.24,88.84,16.84
+WST-2611-0377,Paper,273.34,Old Town Market,Zone-G,Commercial,2026-11-04,Pending,Pending,8.93,175.49,9.64,13.39,80.13,34.45
+WST-2512-0315,Plastic,156.32,Metro Transit Plaza,Zone-L,Mixed,2025-12-27,Collected,Recycled,8.11,137.7,19.05,40.58,69.54,19.89
+WST-2607-0443,General Waste,241.46,Metro Transit Plaza,Zone-L,Mixed,2026-07-21,Processed,Disposed,46.12,171.71,40.28,9.41,19.99,10.04
+WST-2604-0320,Electronic,103.44,Sunrise Suburbs,Zone-E,Residential,2026-04-06,Processed,Recycled,0.87,373.2,9.46,7.94,82.83,32.28
+WST-2601-0760,General Waste,183.02,Northgate Logistics,Zone-I,Industrial,2026-01-30,Collected,Disposed,45.67,240.19,29.36,15.51,32.16,25.69
+WST-2602-1305,Paper,275.97,Metro Transit Plaza,Zone-L,Mixed,2026-02-09,Processed,Recycled,9.04,173.53,0.5,15.32,94.18,14.41
+WST-2512-0425,Metal,100.72,Riverside Estates,Zone-H,Residential,2025-12-22,Collected,Recycled,2.58,461.0,3.75,0.1,90.21,49.94
+WST-2602-0554,Paper,205.84,University Quarter,Zone-D,Mixed,2026-02-15,Processed,Recycled,14.88,130.41,5.18,13.33,74.34,29.16
+WST-2605-0844,General Waste,502.22,Riverside Estates,Zone-H,Residential,2026-05-14,Processed,Disposed,32.2,196.77,27.75,10.48,10.58,12.5
+WST-2601-1212,  organic ,127.88,Oakridge Heights,Zone-J,Residential,2026-01-13,Processed,Composted,69.67,413.98,32.66,2.45,65.94,33.91
+WST-2607-1177,Paper,153.67,Sunrise Suburbs,Zone-E,Residential,2026-07-14,Sorted,Under Sorting,11.85,95.54,2.3,17.88,87.95,18.82
+WST-2608-0592,Metal,52.32,Northgate Logistics,Zone-I,Industrial,2026-08-07,Processed,Recycled,1.85,496.48,7.03,0.67,90.29,66.13
+WST-2605-0228,Organic,79.53,University Quarter,Zone-D,Mixed,2026-05-14,Collected,Under Sorting,83.36,444.05,,4.65,56.96,32.12
+WST-2612-0675,Plastic,279.69,Metro Transit Plaza,Zone-L,Mixed,2026-12-14,Processed,Recycled,3.76,103.4,4.6,34.07,83.72,25.26
+WST-2608-1120,Plastic,34.6,Old Town Market,Zone-G,Commercial,2026-08-21,Processed,Recycled,7.42,85.27,4.31,28.66,75.28,7.82
+WST-2607-0924,Glass,67.22,Metro Transit Plaza,Zone-L,Mixed,2026-07-22,Processed,Recycled,,628.14,7.93,0.41,85.94,35.19
+WST-2607-1152,Electronic,75.96,Northgate Logistics,Zone-I,Industrial,2026-07-07,Sorted,Recycled,1.12,318.55,5.03,8.57,82.26,36.46
+WST-2610-0067,Electronic,42.98,Tech Valley Hub,Zone-F,Commercial,2026-10-24,Collected,Pending,2.82,191.75,8.53,7.19,87.07,31.39
+WST-2609-0990,Paper,117.3,Greenwood Residential,Zone-C,Residential,2026-09-09,In Transit,Pending,14.83,140.27,15.48,15.65,83.68,3.93
+WST-2610-0580,Organic,120.1,Oakridge Heights,Zone-J,Residential,2026-10-04,Processed,Composted,73.77,430.58,18.87,3.52,88.84,25.62
+WST-2601-0933,Organic,53.39,Lakeside Eco Park,Zone-K,Mixed,2026-01-20,Processed,Composted,72.78,458.71,11.44,5.26,58.03,27.24
+WST-2610-0212,Organic,163.63,Metro Transit Plaza,Zone-L,Mixed,2026-10-26,Collected,Pending,70.35,427.82,12.31,4.6,97.21,41.18
+WST-2612-0971,General Waste,405.75,University Quarter,Zone-D,Mixed,2026-12-06,Pending,Disposed,27.88,280.91,66.21,10.92,30.94,31.31
+WST-2605-0738,Plastic,482.69,Harbor Industrial Park,Zone-B,Industrial,2026-05-16,Pending,Pending,9.65,183.57,18.84,34.45,65.02,12.9
+WST-2610-0537,,538.29,Harbor Industrial Park,Zone-B,Industrial,2026-10-23,Processed,Disposed,37.68,343.74,58.77,10.3,29.46,43.06
+WST-2601-0742,Organic,317.63,Metro Transit Plaza,Zone-L,Mixed,2026-01-19,Processed,Composted,73.8,472.21,8.13,5.31,69.45,48.61
+WST-2601-0627,,389.34,Greenwood Residential,Zone-C,Residential,2026-01-27,Pending,Pending,68.69,411.2,19.61,3.8,65.76,16.13
+WST-2606-0086,General Waste,696.55,Harbor Industrial Park,Zone-B,Industrial,2026-06-14,Processed,Disposed,37.1,274.48,34.19,10.74,30.46,34.66
+WST-2607-1306,Electronic,124.41,University Quarter,Zone-D,Mixed,2026-07-07,Processed,Recycled,2.27,378.69,12.41,7.18,72.5,16.42
+WST-2612-0965,Paper,202.14,Riverside Estates,Zone-H,Residential,2026-12-19,Collected,Pending,6.14,214.03,14.83,15.2,75.47,31.49
+WST-2604-0865,  general waste ,292.62,Northgate Logistics,Zone-I,Industrial,2026-04-08,Collected,Disposed,45.07,260.58,35.31,15.87,19.36,21.44
+WST-2604-1000,Paper,393.77,Oakridge Heights,Zone-J,Residential,2026-04-16,Processed,Recycled,8.57,147.68,17.77,15.17,85.24,20.42
+WST-2611-1307,General Waste,-350.47,Sunrise Suburbs,Zone-E,Residential,2026-11-24,Processed,Disposed,32.22,237.49,53.7,13.07,22.32,25.39
+WST-2605-0986,  plastic ,,Oakridge Heights,Zone-J,Residential,2026-05-25,Sorted,Pending,7.95,69.94,16.46,34.92,79.39,12.53
+WST-2605-1355,Organic,669.09,Old Town Market,Zone-G,Commercial,2026-05-15,Processed,Composted,66.24,415.35,23.16,3.43,32.6,14.35
+WST-2608-0940,Glass,150.1,University Quarter,Zone-D,Mixed,2026-08-27,Sorted,Recycled,0.9,660.12,5.5,0.11,85.08,57.25
+WST-2603-0274,Organic,165.97,Oakridge Heights,Zone-J,Residential,2026-03-28,Processed,Composted,89.24,407.04,12.84,4.64,75.85,25.77
+WST-2605-0683,Electronic,108.12,Tech Valley Hub,Zone-F,Commercial,2026-05-04,Sorted,Pending,1.91,143.94,18.47,10.35,76.12,39.55
+WST-2608-0363,Metal,189.71,Tech Valley Hub,Zone-F,Commercial,2026-08-14,Collected,Recycled,1.53,460.91,2.94,1.55,97.98,29.29
+WST-2611-0003,General Waste,426.23,Tech Valley Hub,Zone-F,Commercial,2026-11-11,Processed,Disposed,30.48,271.62,,12.24,25.88,47.42
+WST-2601-0007,Paper,165.14,Riverside Estates,Zone-H,Residential,2026-01-01,Sorted,Recycled,15.43,159.26,3.62,13.23,77.64,26.47
+WST-2610-0312,Metal,100.69,Sunrise Suburbs,Zone-E,Residential,2026-10-28,Sorted,Recycled,3.97,520.76,7.48,2.05,87.11,81.4
+WST-2605-1202,Electronic,113.68,Tech Valley Hub,Zone-F,Commercial,2026-05-07,Collected,Recycled,2.83,354.75,17.83,9.17,84.42,38.91
+WST-2512-0887,Paper,456.02,Northgate Logistics,Zone-I,Industrial,2025-12-25,Processed,Recycled,14.89,184.34,3.85,18.9,78.58,37.64
+WST-2608-0706,Plastic,126.87,Greenwood Residential,Zone-C,Residential,2026-08-30,Processed,Recycled,7.7,49.98,17.08,22.89,75.73,24.83
+WST-2601-0216,Organic,499.44,Harbor Industrial Park,Zone-B,Industrial,2026-01-15,Collected,Disposed,68.38,424.36,13.95,5.45,45.61,26.31
+WST-2607-1357,Plastic,121.17,University Quarter,Zone-D,Mixed,2026-07-19,Processed,Recycled,9.15,69.65,13.65,31.41,65.74,17.46
+WST-2607-0028,Plastic,210.79,Oakridge Heights,Zone-J,Residential,2026-07-04,Processed,Recycled,10.41,38.53,12.34,34.79,80.96,15.02
+WST-2604-1049,Electronic,126.41,Central Business District,Zone-A,Commercial,2026-04-18,Processed,Recycled,1.52,370.98,16.15,6.21,83.62,22.59
+WST-2601-0817,Electronic,49.54,Sunrise Suburbs,Zone-E,Residential,2026-01-03,In Transit,Under Sorting,0.78,360.97,10.02,9.32,58.15,14.58
+WST-2609-1227,,140.5,Old Town Market,Zone-G,Commercial,2026-09-19,Processed,Composted,66.52,514.47,15.82,6.42,58.53,5.99
+WST-2612-1284,Organic,156.05,Greenwood Residential,Zone-C,Residential,2026-12-20,In Transit,Under Sorting,59.22,448.35,0.5,3.49,40.93,29.33
+WST-2606-1396,General Waste,397.27,Metro Transit Plaza,Zone-L,Mixed,2026-06-11,Collected,Recycled,47.75,245.42,56.28,14.01,31.17,35.16
+WST-2609-0625,Plastic,102.49,Sunrise Suburbs,Zone-E,Residential,2026-09-09,Collected,Pending,8.23,93.69,11.71,36.85,75.01,1.0
+WST-2609-0800,Organic,196.65,Metro Transit Plaza,Zone-L,Mixed,2026-09-20,Processed,Composted,57.64,449.51,17.02,4.42,69.26,33.74
+WST-2612-0257,Plastic,197.76,Lakeside Eco Park,Zone-K,Mixed,2026-12-14,Processed,Recycled,1.01,149.87,7.59,38.41,87.7,10.03
+WST-2611-0026,Glass,232.14,Northgate Logistics,Zone-I,Industrial,2026-11-05,Processed,Recycled,3.47,669.3,19.47,0.87,90.32,26.84
+WST-2611-0337,Electronic,29.34,,Zone-D,Mixed,2026-11-26,Processed,Recycled,1.65,270.97,10.96,9.37,61.19,19.11
+WST-2601-0573,Glass,182.74,University Quarter,Zone-D,Mixed,2026-01-29,Collected,Recycled,7.65,666.51,8.4,0.62,97.87,47.7
+WST-2605-0048,Organic,423.61,Oakridge Heights,Zone-J,Residential,2026-05-11,In Transit,Under Sorting,67.23,481.4,18.58,5.3,55.74,41.88
+WST-2610-0107,Organic,394.74,Sunrise Suburbs,Zone-E,Residential,2026-10-19,Collected,Disposed,64.29,406.37,7.38,2.21,62.6,21.02
+WST-2610-0350,  organic ,156.8,Northgate Logistics,Zone-I,Industrial,2026-10-19,Processed,Composted,65.13,418.98,5.63,4.39,67.55,52.36
+WST-2610-0056,Metal,38.68,Central Business District,Zone-A,Commercial,2026-10-06,Processed,Recycled,1.75,459.52,10.44,1.81,94.24,18.4
+WST-2602-1041,General Waste,477.26,Old Town Market,Zone-G,Commercial,2026-02-02,Pending,Disposed,37.21,189.2,33.13,4.86,12.1,16.81
+WST-2610-0214,General Waste,137.23,Sunrise Suburbs,Zone-E,Residential,2026-10-11,Collected,Disposed,35.5,261.2,62.51,15.71,36.13,16.02
+WST-2608-0121,Metal,24.21,Oakridge Heights,Zone-J,Residential,2026-08-03,Collected,Recycled,3.66,547.83,0.85,1.1,95.71,15.71
+WST-2601-0820,,28.09,Tech Valley Hub,Zone-F,Commercial,2026-01-29,Processed,Recycled,2.56,121.11,33.09,36.18,71.65,1.0
+WST-2609-0696,Organic,245.79,Northgate Logistics,Zone-I,Industrial,2026-09-03,Pending,Under Sorting,70.78,320.35,14.58,4.14,76.34,11.71
+WST-2603-0073,Organic,76.86,Greenwood Residential,Zone-C,Residential,2026-03-30,Processed,Composted,56.75,463.23,18.93,2.36,62.53,42.95
+WST-2610-0527,Organic,427.3,Riverside Estates,Zone-H,Residential,2026-10-08,Processed,Composted,54.16,353.05,12.12,4.43,85.23,37.9
+WST-2608-0681,Organic,262.94,Northgate Logistics,Zone-I,Industrial,2026-08-31,Processed,Composted,71.16,419.97,23.87,3.54,65.44,36.9
+WST-2601-0046,Plastic,333.78,Central Business District,Zone-A,Commercial,2026-01-16,Sorted,Recycled,7.1,88.7,17.18,32.61,87.36,3.35
+WST-2602-1222,Paper,237.89,Greenwood Residential,Zone-C,Residential,2026-02-13,Processed,Recycled,14.81,147.68,10.65,15.15,73.31,23.15
+WST-2604-0524,Paper,114.26,Greenwood Residential,Zone-C,Residential,2026-04-13,Sorted,Pending,15.47,110.44,2.49,14.03,83.96,25.49
+WST-2606-0819,General Waste,292.73,Northgate Logistics,Zone-I,Industrial,2026-06-02,Processed,Disposed,29.52,316.29,48.09,13.69,7.22,9.98
+WST-2610-0746,Organic,247.47,Greenwood Residential,Zone-C,Residential,2026-10-22,Processed,Composted,66.24,549.37,17.74,2.56,69.02,38.0
+WST-2609-0814,Plastic,,Metro Transit Plaza,Zone-L,Mixed,2026-09-09,Sorted,Under Sorting,1.08,124.73,23.45,28.72,52.79,17.42
+WST-2606-1175,Plastic,280.62,Sunrise Suburbs,Zone-E,Residential,2026-06-08,Processed,Recycled,4.66,85.78,8.62,36.42,70.0,9.23
+WST-2612-0534,Organic,624.79,Northgate Logistics,Zone-I,Industrial,2026-12-07,Processed,Composted,75.02,428.61,24.53,6.08,78.39,45.26
+WST-2604-0604,Organic,451.95,Greenwood Residential,Zone-C,Residential,2026-04-29,Processed,Composted,67.45,434.15,,5.2,64.98,31.64
+WST-2512-0466,Plastic,,Central Business District,Zone-A,Commercial,2025-12-22,Pending,Pending,8.67,86.64,12.18,36.74,76.12,16.12
+WST-2605-0768,General Waste,462.14,University Quarter,Zone-D,Mixed,2026-05-20,Processed,Disposed,33.46,271.56,,11.37,37.51,38.02
+WST-2610-1236,Plastic,337.1,Tech Valley Hub,Zone-F,Commercial,2026-10-05,Collected,Disposed,4.5,84.84,22.43,31.26,82.52,19.57
+WST-2607-1194,Glass,121.7,University Quarter,Zone-D,Mixed,2026-07-25,Processed,Recycled,2.27,689.33,15.24,0.19,91.44,33.37
+WST-2606-1032,Organic,237.09,Central Business District,Zone-A,Commercial,2026-06-26,Pending,Under Sorting,65.9,355.44,,3.9,49.72,24.75
+WST-2512-0061,Paper,209.26,Old Town Market,Zone-G,Commercial,2025-12-27,Collected,Recycled,12.71,201.38,8.38,12.12,84.86,13.88
+WST-2608-0093,Organic,569.15,Harbor Industrial Park,Zone-B,Industrial,2026-08-17,Pending,Pending,71.41,349.74,26.82,3.9,44.14,20.5
+WST-2609-0667,Organic,203.21,Greenwood Residential,Zone-C,Residential,2026-09-27,Pending,Under Sorting,63.0,422.29,15.66,3.97,67.89,12.04
+WST-2602-0195,General Waste,268.65,Metro Transit Plaza,Zone-L,Mixed,2026-02-01,Collected,Disposed,26.81,210.29,36.69,13.81,18.72,27.27
+WST-2604-0281,Paper,69.96,Tech Valley Hub,Zone-F,Commercial,2026-04-21,Sorted,Recycled,9.91,150.88,13.7,13.18,77.76,23.39
+WST-2609-0360,Glass,57.23,Old Town Market,Zone-G,Commercial,2026-09-22,Collected,Under Sorting,1.91,942.22,8.67,0.28,88.16,11.97
+WST-2601-0520,Organic,452.43,Greenwood Residential,Zone-C,Residential,2026-01-25,Processed,Composted,65.49,504.4,20.49,4.52,52.06,34.5
+WST-2603-0766,Organic,135.0,Riverside Estates,Zone-H,Residential,2026-03-26,Processed,Composted,69.62,478.35,16.82,2.5,76.11,31.04
+WST-2609-0725,Plastic,160.8,Tech Valley Hub,Zone-F,Commercial,2026-09-27,Processed,Recycled,7.8,95.93,11.1,39.75,63.72,31.15
+WST-2606-0183,Paper,529.93,Central Business District,Zone-A,Commercial,2026-06-14,Collected,Recycled,14.64,164.69,17.95,15.82,84.78,16.06
+WST-2603-1143,Organic,443.16,Tech Valley Hub,Zone-F,Commercial,2026-03-29,Processed,Composted,66.04,620.04,28.88,2.77,70.67,40.79
+WST-2611-0111,Paper,323.63,Oakridge Heights,Zone-J,Residential,2026-11-10,Collected,Disposed,1.39,123.66,0.95,11.0,75.44,33.92
+WST-2608-0043,  metal ,166.26,Oakridge Heights,Zone-J,Residential,2026-08-01,Processed,Recycled,2.88,440.83,0.85,0.1,86.41,35.58
+WST-2608-1233,Metal,17.95,Sunrise Suburbs,Zone-E,Residential,2026-08-24,Processed,Recycled,0.5,379.92,5.35,2.11,88.11,30.57
+WST-2609-0205,General Waste,245.08,University Quarter,Zone-D,Mixed,2026-09-23,Pending,Disposed,10.19,296.69,33.81,12.0,24.22,36.85
+WST-2604-0772,Plastic,456.94,Central Business District,Zone-A,Commercial,2026-04-27,Collected,Pending,2.5,95.35,17.93,35.82,72.88,20.38
+WST-2611-0053,Plastic,151.78,Riverside Estates,Zone-H,Residential,2026-11-24,Collected,Under Sorting,6.56,63.14,13.52,35.18,69.0,19.52
+WST-2604-0546,Plastic,109.19,Greenwood Residential,Zone-C,Residential,2026-04-16,Processed,Recycled,5.77,110.5,0.5,36.56,76.39,14.15
+WST-2603-1082,Plastic,,Northgate Logistics,Zone-I,Industrial,2026-03-24,Pending,Pending,5.74,77.75,14.08,34.26,69.0,20.14
+WST-2608-0845,Organic,-545.37,Northgate Logistics,Zone-I,Industrial,2026-08-10,Processed,Composted,58.69,479.68,15.98,3.68,66.4,13.49
+WST-2603-0807,Electronic,75.06,University Quarter,Zone-D,Mixed,2026-03-02,In Transit,Under Sorting,0.77,401.27,18.12,6.55,87.81,33.53
+WST-2602-0712,Metal,114.49,Sunrise Suburbs,Zone-E,Residential,2026-02-08,Sorted,Recycled,0.86,601.68,2.33,1.51,92.57,47.28
+WST-2612-0184,Glass,62.29,Metro Transit Plaza,Zone-L,Mixed,2026-12-10,Collected,Recycled,2.9,533.32,1.64,0.57,72.39,38.46
+WST-2605-0138,Paper,123.94,Lakeside Eco Park,Zone-K,Mixed,2026-05-04,Collected,Recycled,,143.55,16.56,14.87,69.52,10.59
+WST-2603-0917,Organic,352.3,Lakeside Eco Park,Zone-K,Mixed,2026-03-12,Processed,Composted,,425.44,2.82,3.39,48.67,30.55
+WST-2603-0081,Plastic,119.27,Greenwood Residential,Zone-C,Residential,2026-03-23,Processed,Recycled,5.69,94.38,15.58,38.26,66.89,8.62
+WST-2612-1234,  metal ,196.36,Northgate Logistics,Zone-I,Industrial,2026-12-19,Processed,Recycled,2.64,481.83,9.98,2.19,99.0,31.33
+WST-2605-0106,Glass,215.84,Metro Transit Plaza,Zone-L,Mixed,2026-05-13,Processed,Recycled,5.21,410.4,1.91,0.1,85.82,32.94
+WST-2603-0542,General Waste,64.25,Central Business District,Zone-A,Commercial,2026-03-01,Collected,Disposed,40.11,153.02,30.2,12.99,5.0,38.25
+WST-2604-1145,Electronic,83.22,Lakeside Eco Park,Zone-K,Mixed,2026-04-03,Pending,Pending,1.48,378.22,14.97,14.32,52.4,48.59
+WST-2604-0481,Metal,92.44,University Quarter,Zone-D,Mixed,2026-04-13,Sorted,Recycled,1.76,576.08,5.02,0.1,92.62,35.41
+WST-2610-0166,Organic,265.91,Northgate Logistics,Zone-I,Industrial,2026-10-20,Processed,Composted,75.74,531.32,9.43,4.23,72.97,32.63
+WST-2612-0249,Electronic,55.12,Sunrise Suburbs,Zone-E,Residential,2026-12-20,Processed,Recycled,1.03,382.09,14.52,5.06,82.21,41.92
+WST-2601-0308,Plastic,388.24,Central Business District,Zone-A,Commercial,2026-01-02,Pending,Pending,5.16,73.77,12.05,35.02,81.25,33.03
+WST-2607-0447,Glass,147.57,Tech Valley Hub,Zone-F,Commercial,2026-07-28,Processed,Recycled,2.33,450.95,,0.41,89.1,61.27
+WST-2611-0705,Plastic,145.92,Oakridge Heights,Zone-J,Residential,2026-11-25,Processed,Recycled,5.12,92.17,7.33,29.64,93.07,10.18
+WST-2602-0335,General Waste,444.79,Greenwood Residential,Zone-C,Residential,2026-02-19,Collected,Disposed,,343.68,35.43,12.83,15.82,26.8
+WST-2604-0098,Plastic,375.59,Central Business District,Zone-A,Commercial,2026-04-22,Processed,Recycled,10.34,93.3,12.62,28.98,75.71,5.26
+WST-2605-0731,Metal,133.97,Northgate Logistics,Zone-I,Industrial,2026-05-15,Processed,Recycled,2.68,403.48,4.18,2.12,94.94,58.09
+WST-2604-0932,General Waste,364.81,University Quarter,Zone-D,Mixed,2026-04-25,Collected,Disposed,37.81,236.77,71.99,13.41,15.25,12.0
+WST-2512-0103,PLASTIC,-145.64,Greenwood Residential,Zone-C,Residential,2025-12-21,Collected,Disposed,5.29,90.95,12.11,41.97,77.02,16.05
+WST-2610-0435,General Waste,108.51,Harbor Industrial Park,Zone-B,Industrial,2026-10-25,Processed,Disposed,50.01,255.0,16.2,9.98,27.89,23.63
+WST-2607-0998,Paper,213.66,Metro Transit Plaza,Zone-L,Mixed,2026-07-01,Processed,Recycled,14.57,217.79,2.35,16.43,89.31,26.75
+WST-2609-1297,Organic,157.51,Tech Valley Hub,Zone-F,Commercial,2026-09-10,Processed,Composted,60.83,395.62,3.56,4.34,67.73,22.14
+WST-2605-0827,Plastic,77.43,Old Town Market,Zone-G,Commercial,2026-05-13,Processed,Recycled,4.82,102.57,9.96,31.35,60.96,5.43
+WST-2603-1316,Paper,197.94,Oakridge Heights,Zone-J,Residential,2026-03-19,Processed,Recycled,5.45,135.55,14.97,16.43,81.91,22.16
+WST-2601-0303,Organic,434.0,Lakeside Eco Park,Zone-K,Mixed,2026-01-15,Processed,Composted,70.56,468.04,16.48,3.69,60.86,32.21
+WST-2610-1221,Glass,59.9,Old Town Market,Zone-G,Commercial,2026-10-24,Processed,Recycled,0.78,659.29,6.27,0.57,88.55,23.74
+WST-2610-1183,Electronic,71.77,University Quarter,Zone-D,Mixed,2026-10-02,Pending,Pending,0.5,286.83,19.7,15.15,90.78,43.46
+WST-2612-0389,Organic,385.17,Lakeside Eco Park,Zone-K,Mixed,2026-12-13,Processed,Composted,59.89,486.41,10.97,3.93,54.41,35.77
+WST-2609-0236,Electronic,58.19,Sunrise Suburbs,Zone-E,Residential,2026-09-18,Processed,Recycled,2.91,358.65,4.78,12.1,65.02,44.94
+WST-2606-1204,General Waste,536.05,Tech Valley Hub,Zone-F,Commercial,2026-06-11,Pending,Disposed,36.86,250.28,51.25,9.14,23.66,51.39
+WST-2611-0268,PAPER,269.75,University Quarter,Zone-D,Mixed,2026-11-10,Processed,Recycled,18.4,177.67,13.63,17.84,75.64,28.79
+WST-2612-0306,Organic,157.92,Lakeside Eco Park,Zone-K,Mixed,2026-12-15,Processed,Composted,79.34,395.91,8.35,4.7,63.33,7.15
+WST-2607-0118,Metal,82.5,Lakeside Eco Park,Zone-K,Mixed,2026-07-15,Collected,Pending,1.97,482.52,0.5,1.41,96.23,19.94
+WST-2605-1171,Glass,205.44,Riverside Estates,Zone-H,Residential,2026-05-12,Sorted,Recycled,4.09,602.11,4.43,0.1,86.52,44.39
+WST-2604-0674,Glass,284.15,Harbor Industrial Park,Zone-B,Industrial,2026-04-07,Processed,Recycled,1.81,688.68,6.83,0.73,87.03,44.36
+WST-2611-0250,Plastic,223.57,Greenwood Residential,Zone-C,Residential,2026-11-04,In Transit,Pending,7.17,86.34,2.67,34.51,88.79,8.42
+WST-2605-1059,General Waste,491.53,Tech Valley Hub,Zone-F,Commercial,2026-05-01,Processed,Disposed,26.7,225.27,72.78,6.95,18.23,26.98
+WST-2605-1176,Organic,300.9,Oakridge Heights,Zone-J,Residential,2026-05-28,Sorted,Under Sorting,63.79,449.87,4.44,4.77,54.93,41.41
+WST-2602-0072,Organic,369.29,Central Business District,Zone-A,Commercial,2026-02-22,Collected,Disposed,56.28,426.67,15.4,6.66,74.73,32.13
+WST-2612-0095,Paper,204.46,Northgate Logistics,Zone-I,Industrial,2026-12-12,Pending,Disposed,10.0,179.55,7.36,15.5,92.89,16.98
+WST-2605-0966,,21.21,Harbor Industrial Park,Zone-B,Industrial,2026-05-07,Sorted,Recycled,0.89,455.19,29.63,13.02,73.73,43.05
+WST-2605-0034,Paper,155.01,Oakridge Heights,Zone-J,Residential,2026-05-02,Collected,Recycled,11.39,176.5,15.0,13.38,84.0,35.33
+WST-2612-1066,  plastic ,283.04,University Quarter,Zone-D,Mixed,2026-12-20,Sorted,Under Sorting,9.26,132.76,15.74,41.07,85.92,19.15
+WST-2609-0449,General Waste,143.11,Metro Transit Plaza,Zone-L,Mixed,2026-09-25,Processed,Disposed,30.63,286.4,50.25,7.05,9.26,37.23
+WST-2608-0446,Electronic,124.06,Northgate Logistics,Zone-I,Industrial,2026-08-15,Processed,Recycled,1.65,416.66,27.03,5.83,58.88,18.0
+WST-2609-0717,Metal,218.66,Sunrise Suburbs,Zone-E,Residential,2026-09-21,Pending,Under Sorting,3.73,415.37,3.31,0.38,90.2,24.8
+WST-2609-0837,Plastic,233.98,Sunrise Suburbs,Zone-E,Residential,2026-09-03,Collected,Recycled,1.82,131.08,29.16,29.24,80.57,10.32
+WST-2608-1106,Organic,413.7,Sunrise Suburbs,Zone-E,Residential,2026-08-29,In Transit,Under Sorting,58.8,461.94,6.43,6.07,69.07,22.93
+WST-2603-0941,Glass,114.03,Lakeside Eco Park,Zone-K,Mixed,2026-03-14,Collected,Recycled,2.05,655.35,0.5,0.37,94.17,55.47
+WST-2606-0988,General Waste,125.56,Sunrise Suburbs,Zone-E,Residential,2026-06-13,Processed,Disposed,49.56,280.72,36.98,10.2,19.88,20.62
+WST-2609-0078,Metal,213.86,Oakridge Heights,Zone-J,Residential,2026-09-09,Pending,Under Sorting,2.66,554.72,22.3,1.88,88.46,55.57
+WST-2611-0085,Plastic,350.61,Central Business District,Zone-A,Commercial,2026-11-29,Processed,Recycled,4.29,91.34,27.18,33.24,82.14,16.14
+WST-2601-1128,Paper,32.82,Greenwood Residential,Zone-C,Residential,2026-01-24,Processed,Recycled,15.42,128.21,,14.14,86.94,16.92
+WST-2605-0083,Paper,190.83,Lakeside Eco Park,Zone-K,Mixed,2026-05-05,Processed,Recycled,12.41,160.58,17.94,14.26,99.0,19.97
+WST-2610-0458,Paper,235.55,Sunrise Suburbs,Zone-E,Residential,2026-10-24,Collected,Recycled,15.53,141.7,15.47,14.7,76.65,18.16
+WST-2606-0868,Paper,244.3,Metro Transit Plaza,Zone-L,Mixed,2026-06-04,In Transit,Under Sorting,12.0,146.01,7.21,17.47,93.21,7.18
+WST-2607-0677,Metal,263.6,Sunrise Suburbs,Zone-E,Residential,2026-07-27,Processed,Recycled,,498.33,4.61,0.96,85.68,45.0
+WST-2608-1231,General Waste,110.97,Sunrise Suburbs,Zone-E,Residential,2026-08-31,Processed,Disposed,37.7,241.14,46.52,14.2,24.71,26.41
+WST-2601-1044,,333.13,,Zone-G,Commercial,2026-01-14,Processed,Disposed,33.37,239.15,67.1,10.94,22.68,30.84
+WST-2608-0437,Plastic,99.4,Greenwood Residential,Zone-C,Residential,2026-08-27,Sorted,Under Sorting,0.5,111.13,13.33,39.14,69.19,20.8
+WST-2608-0645,Metal,162.25,Old Town Market,Zone-G,Commercial,2026-08-06,Pending,Disposed,1.67,579.45,6.86,2.46,94.19,55.1
+WST-2611-0773,Electronic,31.36,University Quarter,Zone-D,Mixed,2026-11-01,Processed,Recycled,1.83,325.29,22.86,9.99,83.54,29.02
+WST-2609-1264,Metal,168.89,Lakeside Eco Park,Zone-K,Mixed,2026-09-08,Processed,Recycled,3.3,507.82,14.98,1.91,98.94,62.32
+WST-2601-1261,Plastic,260.49,Greenwood Residential,Zone-C,Residential,2026-01-14,Sorted,Recycled,9.74,110.92,2.13,27.99,79.66,17.73
+WST-2606-0405,General Waste,294.91,Northgate Logistics,Zone-I,Industrial,2026-06-19,Processed,Disposed,37.33,137.09,47.55,7.94,22.91,15.22
+WST-2609-1262,Paper,33.04,Metro Transit Plaza,Zone-L,Mixed,2026-09-05,Sorted,Recycled,14.17,194.64,10.27,20.68,77.48,16.55
+WST-2608-0882,General Waste,74.35,Northgate Logistics,Zone-I,Industrial,2026-08-20,Processed,Disposed,43.57,241.92,68.63,9.41,34.66,31.93
+WST-2608-0935,Glass,45.56,Harbor Industrial Park,Zone-B,Industrial,2026-08-31,Collected,Recycled,2.54,637.06,11.81,0.65,93.98,32.86
+WST-2609-0105,Paper,70.27,Riverside Estates,Zone-H,Residential,2026-09-21,Sorted,Recycled,13.89,153.47,15.1,17.56,86.47,30.66
+WST-2601-0610,Organic,148.6,Oakridge Heights,Zone-J,Residential,2026-01-19,Processed,Composted,64.42,465.63,29.3,5.2,45.78,16.77
+WST-2612-0782,Plastic,115.91,,Zone-G,Commercial,2026-12-05,Pending,Disposed,10.92,131.82,1.36,35.34,68.11,8.45
+WST-2605-0984,Organic,80.58,Metro Transit Plaza,Zone-L,Mixed,2026-05-06,Processed,Composted,75.11,457.49,10.69,3.95,61.18,48.35
+WST-2611-1327,Organic,344.38,University Quarter,Zone-D,Mixed,2026-11-25,Pending,Pending,76.85,390.4,32.0,2.21,44.98,51.28
+WST-2604-0063,General Waste,377.3,Central Business District,Zone-A,Commercial,2026-04-03,Pending,Disposed,37.88,236.65,57.8,12.88,33.27,20.79
+WST-2601-0282,Organic,133.17,,Zone-C,Residential,2026-01-25,Sorted,Pending,84.44,356.3,,3.71,88.16,38.5
+WST-2606-1178,Organic,437.96,Riverside Estates,Zone-H,Residential,2026-06-30,Sorted,Under Sorting,81.92,417.99,16.44,2.83,59.67,33.95
+WST-2608-0239,Paper,171.59,Northgate Logistics,Zone-I,Industrial,2026-08-23,Processed,Recycled,12.36,135.41,9.72,15.51,94.12,32.87
+WST-2607-0224,Paper,115.68,Lakeside Eco Park,Zone-K,Mixed,2026-07-09,In Transit,Disposed,10.24,204.68,13.31,15.53,81.31,18.1
+WST-2601-0146,  organic ,263.43,Metro Transit Plaza,Zone-L,Mixed,2026-01-25,Pending,Pending,55.2,409.7,26.19,5.11,66.34,29.61
+WST-2611-1354,Glass,63.32,Central Business District,Zone-A,Commercial,2026-11-14,Processed,Recycled,5.93,851.27,0.5,0.31,91.0,30.07
+WST-2610-0374,Organic,184.28,Riverside Estates,Zone-H,Residential,2026-10-22,Collected,Pending,66.02,466.72,17.28,3.57,86.2,28.13
+WST-2605-0119,General Waste,112.39,Old Town Market,Zone-G,Commercial,2026-05-06,Processed,Disposed,40.14,282.69,44.99,3.56,13.03,38.33
+WST-2603-1090,Organic,455.4,Harbor Industrial Park,Zone-B,Industrial,2026-03-04,In Transit,Under Sorting,69.64,380.74,5.11,5.66,56.42,44.65
+WST-2612-0251,Plastic,302.12,Lakeside Eco Park,Zone-K,Mixed,2026-12-04,Processed,Recycled,4.4,114.56,10.21,30.88,59.79,32.02
+WST-2609-1398,Electronic,133.86,Central Business District,Zone-A,Commercial,2026-09-07,Collected,Recycled,1.17,302.68,23.55,11.5,62.0,16.11
+WST-2611-0010,General Waste,,Sunrise Suburbs,Zone-E,Residential,2026-11-17,Collected,Recycled,30.22,309.96,43.72,13.21,13.6,23.95
+WST-2603-0450,General Waste,223.02,Oakridge Heights,Zone-J,Residential,2026-03-13,Processed,Disposed,24.89,331.57,54.44,9.84,15.99,28.57
+WST-2603-0709,Plastic,248.72,University Quarter,Zone-D,Mixed,2026-03-25,Sorted,Recycled,4.38,89.68,21.41,33.59,66.91,38.41
+WST-2512-0256,Organic,148.21,Old Town Market,Zone-G,Commercial,2025-12-21,Pending,Pending,54.84,480.69,21.65,5.51,45.51,35.29
+WST-2606-0594,Electronic,,Metro Transit Plaza,Zone-L,Mixed,2026-06-13,Processed,Recycled,3.1,522.01,28.82,9.91,81.71,21.29
+WST-2602-0390,Glass,176.15,,Zone-B,Industrial,2026-02-19,Processed,Recycled,3.59,882.85,10.97,0.28,92.6,33.13
+WST-2601-0905,Plastic,46.6,Sunrise Suburbs,Zone-E,Residential,2026-01-06,Processed,Recycled,,117.48,0.5,41.8,84.36,37.69
+WST-2602-1160,Metal,244.63,Central Business District,Zone-A,Commercial,2026-02-06,Processed,Recycled,2.06,367.32,1.63,2.38,91.62,44.23
+WST-2603-0558,Glass,268.35,Northgate Logistics,Zone-I,Industrial,2026-03-20,Pending,Pending,2.68,696.05,5.49,0.53,96.71,20.24
+WST-2605-1246,Metal,205.16,Old Town Market,Zone-G,Commercial,2026-05-29,Processed,Recycled,,527.42,8.93,0.2,87.48,56.87
+WST-2611-1062,Paper,128.05,Riverside Estates,Zone-H,Residential,2026-11-29,Processed,Recycled,19.43,143.04,6.01,16.84,84.97,23.98
+WST-2601-0461,Electronic,24.13,Metro Transit Plaza,Zone-L,Mixed,2026-01-07,Processed,Recycled,2.79,292.5,22.28,9.46,68.0,23.32
+WST-2609-0724,Metal,151.02,Oakridge Heights,Zone-J,Residential,2026-09-01,Processed,Recycled,1.62,468.61,9.55,1.67,95.84,40.74
+WST-2603-0050,Plastic,118.39,Riverside Estates,Zone-H,Residential,2026-03-15,In Transit,Under Sorting,4.38,120.25,0.5,30.46,61.14,11.39
+WST-2606-0145,Metal,291.27,Tech Valley Hub,Zone-F,Commercial,2026-06-13,Sorted,Recycled,2.29,450.69,9.7,1.56,93.6,45.34
+WST-2601-0502,Metal,,Harbor Industrial Park,Zone-B,Industrial,2026-01-15,Sorted,Recycled,1.61,527.05,3.75,0.79,85.87,44.4
+WST-2602-1064,Metal,,Greenwood Residential,Zone-C,Residential,2026-02-11,Collected,Recycled,1.85,458.0,16.61,0.1,93.39,25.04
+WST-2604-0740,General Waste,53.56,University Quarter,Zone-D,Mixed,2026-04-15,Processed,Disposed,25.68,281.36,42.38,12.63,12.0,12.48
+WST-2601-1341,Metal,204.4,Greenwood Residential,Zone-C,Residential,2026-01-28,Processed,Recycled,1.69,448.88,12.41,1.98,99.0,31.31
+WST-2607-0732,General Waste,329.68,Harbor Industrial Park,Zone-B,Industrial,2026-07-18,Collected,Disposed,29.07,198.48,55.37,13.83,30.24,28.15
+WST-2607-0540,Plastic,316.77,Riverside Estates,Zone-H,Residential,2026-07-17,Pending,Under Sorting,6.17,98.03,17.16,32.68,75.58,31.66
+WST-2610-0178,Organic,265.68,,Zone-D,Mixed,2026-10-24,Processed,Composted,57.18,411.39,11.6,4.7,56.31,29.02
+WST-2608-1400,Organic,291.0,Central Business District,Zone-A,Commercial,2026-08-05,Pending,Under Sorting,81.49,392.64,18.59,6.41,67.9,28.73
+WST-2604-0698,Organic,246.62,Tech Valley Hub,Zone-F,Commercial,2026-04-23,Pending,Pending,51.05,234.89,4.53,4.48,63.21,38.97
+WST-2601-0889,Paper,153.01,Tech Valley Hub,Zone-F,Commercial,2026-01-03,Processed,Recycled,11.13,172.26,4.26,16.74,71.87,5.53
+WST-2601-1071,Metal,124.79,Lakeside Eco Park,Zone-K,Mixed,2026-01-05,In Transit,Pending,0.91,593.79,13.75,1.18,90.47,48.09
+WST-2606-1002,Organic,551.53,Metro Transit Plaza,Zone-L,Mixed,2026-06-17,In Transit,Disposed,80.89,431.13,6.69,4.36,64.03,20.35
+WST-2610-1014,Organic,125.18,University Quarter,Zone-D,Mixed,2026-10-21,Processed,Composted,55.87,446.72,16.42,4.13,77.1,25.76
+WST-2610-0863,General Waste,392.52,Northgate Logistics,Zone-I,Industrial,2026-10-05,Processed,Disposed,24.42,263.51,,13.19,21.87,7.72
+WST-2610-0008,Organic,465.19,Old Town Market,Zone-G,Commercial,2026-10-03,Processed,Composted,65.22,459.69,11.04,4.06,59.42,18.85
+WST-2607-0813,Metal,29.44,Harbor Industrial Park,Zone-B,Industrial,2026-07-23,In Transit,Pending,1.1,585.58,7.99,0.81,90.53,32.34
+WST-2609-0668,,249.35,Northgate Logistics,Zone-I,Industrial,2026-09-18,Collected,Disposed,34.19,253.84,42.2,10.95,11.06,24.3
+WST-2609-1122,Paper,499.78,Harbor Industrial Park,Zone-B,Industrial,2026-09-13,Processed,Recycled,14.98,122.85,5.36,16.57,79.97,13.64
+WST-2603-0358,Organic,285.95,Riverside Estates,Zone-H,Residential,2026-03-22,In Transit,Disposed,75.11,337.59,5.24,3.59,51.32,40.31
+WST-2610-0784,Paper,211.39,Sunrise Suburbs,Zone-E,Residential,2026-10-02,Collected,Recycled,13.61,189.78,7.22,15.38,94.3,12.08
+WST-2606-0368,Glass,201.6,Oakridge Heights,Zone-J,Residential,2026-06-13,Processed,Recycled,3.24,921.87,,0.19,86.96,37.11
+WST-2607-0330,Paper,376.89,Tech Valley Hub,Zone-F,Commercial,2026-07-18,Sorted,Under Sorting,9.19,175.45,8.67,16.16,79.98,14.05
+WST-2609-1023,Organic,363.68,Lakeside Eco Park,Zone-K,Mixed,2026-09-28,In Transit,Disposed,66.8,483.81,3.21,2.56,36.6,40.65
+WST-2603-0116,Organic,600.46,Old Town Market,Zone-G,Commercial,2026-03-24,Pending,Under Sorting,73.96,472.27,20.45,6.34,81.39,27.88
+WST-2512-1081,Metal,63.38,Harbor Industrial Park,Zone-B,Industrial,2025-12-25,Processed,Recycled,2.1,349.45,6.92,0.99,84.04,40.98
+WST-2608-0259,ORGANIC,414.43,Harbor Industrial Park,Zone-B,Industrial,2026-08-23,Processed,Composted,66.6,523.01,26.26,4.79,54.14,49.33
+WST-2607-1198,Metal,166.99,Metro Transit Plaza,Zone-L,Mixed,2026-07-18,Sorted,Recycled,1.41,483.44,6.45,1.1,97.16,59.49
+WST-2609-0373,Plastic,181.18,Lakeside Eco Park,Zone-K,Mixed,2026-09-02,Sorted,Recycled,4.68,111.6,29.94,34.28,70.35,8.52
+WST-2609-1069,Organic,391.03,Old Town Market,Zone-G,Commercial,2026-09-03,Collected,Pending,66.02,498.58,11.41,3.81,53.85,19.49
+WST-2609-0874,Organic,492.2,,Zone-L,Mixed,2026-09-06,Processed,Composted,66.47,343.74,20.98,5.44,82.84,46.09
+WST-2605-0143,Paper,252.23,Central Business District,Zone-A,Commercial,2026-05-26,Processed,Recycled,12.1,158.4,11.71,15.47,73.37,10.64
+WST-2606-0526,Electronic,119.04,Oakridge Heights,Zone-J,Residential,2026-06-08,Pending,Pending,1.93,418.25,27.27,9.36,83.21,58.46
+WST-2608-1101,,,Lakeside Eco Park,Zone-K,Mixed,2026-08-10,Sorted,Disposed,4.69,99.59,10.46,33.35,70.09,18.86
+WST-2602-0951,Glass,134.24,Oakridge Heights,Zone-J,Residential,2026-02-23,Processed,Recycled,3.44,669.1,7.71,0.49,91.13,49.85
+WST-2602-1085,General Waste,65.56,Riverside Estates,Zone-H,Residential,2026-02-21,Processed,Disposed,39.33,265.69,45.73,12.7,8.61,27.63
+WST-2601-1379,,,Greenwood Residential,Zone-C,Residential,2026-01-07,Processed,Disposed,47.71,162.95,67.65,5.27,16.74,35.72
+WST-2603-0441,Organic,560.34,Riverside Estates,Zone-H,Residential,2026-03-17,Processed,Composted,60.7,325.06,10.49,2.08,51.78,45.2
+WST-2601-0532,Metal,120.51,Sunrise Suburbs,Zone-E,Residential,2026-01-07,Processed,Recycled,0.5,608.01,4.53,1.17,84.87,33.85
+WST-2610-1161,Paper,193.29,Old Town Market,Zone-G,Commercial,2026-10-02,In Transit,Pending,13.74,175.18,7.87,12.58,72.63,49.24
+WST-2612-0227,Organic,174.99,Oakridge Heights,Zone-J,Residential,2026-12-02,Collected,Under Sorting,79.09,465.95,17.87,5.71,69.81,45.39
+WST-2612-0991,Electronic,63.81,Lakeside Eco Park,Zone-K,Mixed,2026-12-05,Sorted,Recycled,1.69,419.35,14.01,11.91,79.07,31.3
+WST-2610-0229,Organic,107.32,Oakridge Heights,Zone-J,Residential,2026-10-30,Processed,Composted,72.89,416.1,2.5,6.77,72.19,31.23
+WST-2610-1238,Paper,302.48,Greenwood Residential,Zone-C,Residential,2026-10-09,Sorted,Disposed,12.74,159.78,7.55,14.77,78.65,20.38
+WST-2610-1256,Glass,171.17,Northgate Logistics,Zone-I,Industrial,2026-10-22,Sorted,Under Sorting,4.4,768.55,7.5,0.24,92.3,22.45
+WST-2605-0213,Organic,62.13,Lakeside Eco Park,Zone-K,Mixed,2026-05-01,In Transit,Under Sorting,75.31,366.96,,3.67,82.02,40.24
+WST-2603-0080,Paper,,Tech Valley Hub,Zone-F,Commercial,2026-03-04,Processed,Recycled,10.37,147.45,9.77,16.06,76.94,28.52
+WST-2609-0149,General Waste,314.73,Harbor Industrial Park,Zone-B,Industrial,2026-09-12,Collected,Disposed,,234.81,30.35,12.51,5.0,32.48
+WST-2601-0815,Glass,79.12,Harbor Industrial Park,Zone-B,Industrial,2026-01-29,Sorted,Recycled,2.37,806.76,15.49,0.69,79.9,46.35
+WST-2609-0853,Plastic,54.84,Oakridge Heights,Zone-J,Residential,2026-09-11,Processed,Recycled,3.97,91.17,27.87,35.13,86.69,22.32
+WST-2605-0862,Glass,54.53,Greenwood Residential,Zone-C,Residential,2026-05-25,Sorted,Recycled,1.04,637.28,21.87,0.63,86.41,28.66
+WST-2605-0672,General Waste,356.72,Riverside Estates,Zone-H,Residential,2026-05-09,Collected,Recycled,20.57,278.57,41.24,9.78,17.84,38.35
+WST-2605-1117,Organic,479.24,Lakeside Eco Park,Zone-K,Mixed,2026-05-13,In Transit,Pending,71.41,509.32,10.97,3.51,64.19,31.57
+WST-2608-0556,Metal,214.89,Oakridge Heights,Zone-J,Residential,2026-08-22,Collected,Recycled,1.68,540.79,2.2,0.93,89.41,48.5
+WST-2610-0030,Organic,366.43,Metro Transit Plaza,Zone-L,Mixed,2026-10-26,Pending,Disposed,75.45,410.72,16.5,3.66,75.88,19.04
+WST-2603-0134,Glass,211.54,Old Town Market,Zone-G,Commercial,2026-03-09,Collected,Recycled,3.16,803.75,8.93,0.1,86.86,34.05
+WST-2604-1213,Metal,21.17,Harbor Industrial Park,Zone-B,Industrial,2026-04-15,Processed,Recycled,4.16,313.12,4.21,2.38,96.56,49.57
+WST-2605-0824,Metal,260.28,Riverside Estates,Zone-H,Residential,2026-05-26,Sorted,Disposed,3.0,450.16,2.17,0.94,87.3,48.55
+WST-2611-0409,Glass,166.55,Tech Valley Hub,Zone-F,Commercial,2026-11-19,Pending,Pending,3.09,609.49,17.47,0.1,90.57,32.16
+WST-2608-1285,Plastic,344.24,Riverside Estates,Zone-H,Residential,2026-08-07,Processed,Recycled,8.78,105.38,16.02,33.38,74.54,25.34
+WST-2601-0508,General Waste,358.91,Riverside Estates,Zone-H,Residential,2026-01-09,Processed,Disposed,47.41,184.36,46.51,11.59,29.78,22.56
+WST-2610-1142,,210.5,Central Business District,Zone-A,Commercial,2026-10-26,Sorted,Recycled,47.4,229.0,58.13,15.28,12.21,24.37
+WST-2603-0505,Organic,514.2,Metro Transit Plaza,Zone-L,Mixed,2026-03-24,Processed,Composted,,354.95,9.29,1.85,70.78,18.67
+WST-2604-0977,Organic,590.86,Oakridge Heights,Zone-J,Residential,2026-04-05,In Transit,Disposed,59.41,434.94,20.15,4.64,68.33,17.37
+WST-2610-0348,Organic,649.65,Harbor Industrial Park,Zone-B,Industrial,2026-10-13,Processed,Composted,69.65,531.42,13.75,5.65,78.78,31.3
+WST-2606-0387,  plastic ,322.64,Oakridge Heights,Zone-J,Residential,2026-06-25,Sorted,Recycled,6.09,76.33,6.66,30.62,80.22,17.78
+WST-2605-0001,Electronic,114.51,Riverside Estates,Zone-H,Residential,2026-05-30,Processed,Recycled,2.65,213.18,,9.82,67.52,27.8
+WST-2610-0361,Glass,178.95,Riverside Estates,Zone-H,Residential,2026-10-19,Processed,Recycled,3.78,629.94,7.8,0.16,82.03,23.47
+WST-2604-0829,General Waste,402.56,Oakridge Heights,Zone-J,Residential,2026-04-22,Collected,Disposed,39.15,176.64,50.1,10.65,26.9,34.31
+WST-2602-1371,Electronic,,,Zone-D,Mixed,2026-02-02,Sorted,Recycled,2.93,361.81,8.1,11.31,72.86,32.57
+WST-2604-0476,Electronic,48.22,Greenwood Residential,Zone-C,Residential,2026-04-01,Pending,Under Sorting,1.1,417.77,29.96,11.0,81.18,4.27
+WST-2602-1095,Plastic,380.77,Tech Valley Hub,Zone-F,Commercial,2026-02-15,Collected,Recycled,2.55,121.15,13.61,29.79,89.24,5.64
+WST-2512-0058,Organic,285.15,Old Town Market,Zone-G,Commercial,2025-12-31,Processed,Composted,64.3,518.57,8.2,1.6,83.33,60.04
+WST-2606-0638,Organic,388.93,Sunrise Suburbs,Zone-E,Residential,2026-06-02,Processed,Composted,57.99,478.12,11.03,3.04,57.67,35.7
+WST-2604-1311,Organic,91.8,Riverside Estates,Zone-H,Residential,2026-04-03,Sorted,Pending,85.06,521.74,15.1,4.66,56.25,33.48
+WST-2605-1220,Organic,,Harbor Industrial Park,Zone-B,Industrial,2026-05-07,Processed,Composted,,489.48,17.55,5.02,67.07,32.2
+WST-2601-0901,Metal,13.95,Metro Transit Plaza,Zone-L,Mixed,2026-01-06,Processed,Recycled,3.98,402.76,6.9,0.89,88.51,45.47
+WST-2611-0173,Electronic,33.56,,Zone-G,Commercial,2026-11-23,Sorted,Disposed,2.34,331.55,27.57,6.6,71.36,29.77
+WST-2602-0451,Plastic,155.37,Northgate Logistics,Zone-I,Industrial,2026-02-17,Processed,Recycled,5.21,78.35,12.87,42.5,91.85,20.84
+WST-2607-0126,Organic,571.68,Sunrise Suburbs,Zone-E,Residential,2026-07-07,Processed,Composted,81.26,509.69,0.5,4.12,62.02,12.73
+WST-2606-0925,General Waste,82.55,Metro Transit Plaza,Zone-L,Mixed,2026-06-11,Processed,Disposed,31.94,221.56,53.03,6.64,17.5,24.98
+WST-2512-0531,Paper,73.42,Lakeside Eco Park,Zone-K,Mixed,2025-12-26,Sorted,Recycled,4.44,180.23,14.83,20.56,81.87,17.15
+WST-2606-0858,Paper,,Central Business District,Zone-A,Commercial,2026-06-06,Processed,Recycled,8.12,152.57,5.11,16.89,78.74,13.96
+WST-2609-0714,Organic,222.67,Greenwood Residential,Zone-C,Residential,2026-09-06,Processed,Composted,67.93,473.76,14.57,5.88,58.82,54.76
+WST-2601-0091,Electronic,51.82,Riverside Estates,Zone-H,Residential,2026-01-04,Collected,Pending,2.1,320.33,17.65,11.68,87.27,49.53
+WST-2607-0479,Plastic,259.82,Riverside Estates,Zone-H,Residential,2026-07-27,Pending,Under Sorting,3.37,92.86,23.98,41.69,92.78,24.28
+WST-2612-0182,General Waste,,Metro Transit Plaza,Zone-L,Mixed,2026-12-14,Pending,Disposed,27.34,266.7,51.02,6.79,32.1,25.06
+WST-2609-1271,General Waste,100.96,Riverside Estates,Zone-H,Residential,2026-09-30,Processed,Disposed,43.02,245.95,36.36,12.05,24.13,35.6
+WST-2609-0787,Organic,141.14,University Quarter,Zone-D,Mixed,2026-09-13,Collected,Disposed,77.43,387.61,17.69,4.76,71.94,34.76
+WST-2611-0415,General Waste,75.46,Sunrise Suburbs,Zone-E,Residential,2026-11-07,Processed,Disposed,43.95,211.12,39.74,12.08,38.03,42.24
+WST-2608-0252,Electronic,84.32,Oakridge Heights,Zone-J,Residential,2026-08-27,Processed,Recycled,1.65,312.21,45.71,10.89,65.9,33.59
+WST-2605-0070,General Waste,546.29,Central Business District,Zone-A,Commercial,2026-05-01,Processed,Recycled,42.55,276.98,53.31,14.75,27.72,33.4
+WST-2601-0804,Plastic,119.08,Riverside Estates,Zone-H,Residential,2026-01-18,Processed,Recycled,7.26,88.9,13.3,37.43,66.64,19.63
+WST-2601-0132,Organic,502.45,Riverside Estates,Zone-H,Residential,2026-01-08,Collected,Pending,,410.07,11.55,4.11,70.12,30.84
+WST-2611-0301,Plastic,153.75,Riverside Estates,Zone-H,Residential,2026-11-20,Sorted,Under Sorting,8.82,116.47,,36.32,82.85,23.63
+WST-2608-0969,Organic,448.81,Lakeside Eco Park,Zone-K,Mixed,2026-08-16,Processed,Composted,77.94,385.42,12.48,2.97,72.46,29.25
+WST-2602-0327,Paper,154.11,Sunrise Suburbs,Zone-E,Residential,2026-02-05,Collected,Pending,13.24,225.97,4.88,15.91,78.6,17.08
+WST-2601-0627,,389.34,Greenwood Residential,Zone-C,Residential,2026-01-27,Pending,Pending,68.69,411.2,19.61,3.8,65.76,16.13
+WST-2608-1092,Electronic,49.55,Metro Transit Plaza,Zone-L,Mixed,2026-08-17,Sorted,Under Sorting,1.48,523.5,11.03,8.18,80.91,37.03
+WST-2609-0500,Plastic,145.87,Tech Valley Hub,Zone-F,Commercial,2026-09-06,Processed,Recycled,4.4,95.36,23.92,37.63,85.96,33.27
+WST-2604-0959,Paper,116.38,Sunrise Suburbs,Zone-E,Residential,2026-04-06,Sorted,Recycled,9.79,170.6,2.25,14.36,93.08,15.55
+WST-2608-0833,Glass,161.89,Central Business District,Zone-A,Commercial,2026-08-08,In Transit,Pending,3.14,660.19,3.59,0.53,90.83,38.41
+WST-2608-0365,Organic,587.0,Harbor Industrial Park,Zone-B,Industrial,2026-08-04,Processed,Composted,65.23,409.33,19.52,3.49,78.0,35.98
+WST-2603-0496,General Waste,329.26,Oakridge Heights,Zone-J,Residential,2026-03-21,Processed,Disposed,27.25,215.54,47.09,11.97,26.35,25.94
+WST-2604-1351,Plastic,350.22,University Quarter,Zone-D,Mixed,2026-04-11,Processed,Recycled,13.65,97.8,10.78,32.96,63.31,29.59
+WST-2512-0339,Paper,74.0,University Quarter,Zone-D,Mixed,2025-12-28,Processed,Recycled,13.12,166.39,13.48,17.37,92.29,21.09
+WST-2608-0422,Plastic,96.88,University Quarter,Zone-D,Mixed,2026-08-10,Collected,Recycled,11.52,103.55,10.22,37.54,71.02,9.73
+WST-2604-0165,Paper,169.16,Northgate Logistics,Zone-I,Industrial,2026-04-04,Pending,Disposed,12.68,151.14,13.32,17.37,88.87,19.65
+WST-2605-0029,Paper,175.59,Sunrise Suburbs,Zone-E,Residential,2026-05-04,Processed,Recycled,10.69,163.16,4.74,14.83,95.4,27.24
+WST-2607-0517,Metal,204.41,Oakridge Heights,Zone-J,Residential,2026-07-29,Processed,Recycled,2.88,502.31,5.09,1.62,89.22,47.41
+WST-2603-0194,  electronic ,116.21,Metro Transit Plaza,Zone-L,Mixed,2026-03-24,Pending,Under Sorting,1.46,361.07,14.81,8.62,73.74,38.16
+WST-2607-0918,Electronic,12.32,Northgate Logistics,Zone-I,Industrial,2026-07-11,Pending,Disposed,2.76,316.78,49.41,8.09,61.06,15.68
+WST-2609-1318,Plastic,35.9,Northgate Logistics,Zone-I,Industrial,2026-09-26,Collected,Disposed,5.67,84.92,22.09,36.05,86.46,22.72
+WST-2604-1317,,358.05,Greenwood Residential,Zone-C,Residential,2026-04-08,Processed,Composted,61.47,497.85,21.78,3.38,49.67,30.27
+WST-2611-0170,Paper,201.4,Riverside Estates,Zone-H,Residential,2026-11-15,Processed,Recycled,12.94,191.16,7.19,14.27,75.45,12.42
+WST-2606-0168,General Waste,153.92,Metro Transit Plaza,Zone-L,Mixed,2026-06-01,Processed,Disposed,34.33,189.08,43.39,12.98,16.23,28.31
+WST-2604-0653,Metal,158.28,Harbor Industrial Park,Zone-B,Industrial,2026-04-01,Processed,Recycled,3.95,532.8,16.11,1.88,93.06,45.52
+WST-2601-0174,Organic,441.16,Oakridge Heights,Zone-J,Residential,2026-01-18,Processed,Composted,78.71,231.9,11.38,5.73,60.19,15.87
+WST-2605-0519,Paper,116.52,Tech Valley Hub,Zone-F,Commercial,2026-05-03,Sorted,Recycled,8.42,219.34,,14.96,96.5,27.93
+WST-2603-1173,Organic,107.98,Lakeside Eco Park,Zone-K,Mixed,2026-03-06,Processed,Composted,73.56,345.67,11.27,4.46,49.65,9.95
+WST-2609-1019,Plastic,114.46,Metro Transit Plaza,Zone-L,Mixed,2026-09-02,Processed,Recycled,5.03,121.93,4.99,25.15,99.0,20.5
+WST-2605-0492,Organic,199.06,Riverside Estates,Zone-H,Residential,2026-05-31,Processed,Composted,62.25,376.14,18.15,5.24,69.25,44.93
+WST-2603-0074,General Waste,306.52,Lakeside Eco Park,Zone-K,Mixed,2026-03-23,Processed,Disposed,23.16,262.23,52.55,14.86,31.9,24.68
+WST-2608-1211,GENERAL WASTE,371.9,Sunrise Suburbs,Zone-E,Residential,2026-08-06,Processed,Disposed,33.75,205.42,22.22,13.86,15.38,14.53
+WST-2601-0588,Paper,151.42,Sunrise Suburbs,Zone-E,Residential,2026-01-24,Pending,Pending,11.19,211.15,11.7,15.91,92.21,31.84
+WST-2611-0751,Plastic,261.82,Tech Valley Hub,Zone-F,Commercial,2026-11-08,Pending,Pending,6.24,91.4,11.93,32.08,80.32,21.29
+WST-2601-0658,General Waste,80.09,Greenwood Residential,Zone-C,Residential,2026-01-12,Processed,Recycled,41.65,210.33,48.48,10.1,11.85,27.78
+WST-2604-0843,Organic,449.98,Riverside Estates,Zone-H,Residential,2026-04-17,Sorted,Under Sorting,89.17,330.03,0.78,4.43,50.39,31.57
+WST-2610-0235,Organic,189.77,University Quarter,Zone-D,Mixed,2026-10-31,Processed,Composted,68.74,521.66,18.32,5.25,54.0,55.75
+WST-2612-0733,Plastic,-260.81,Central Business District,Zone-A,Commercial,2026-12-02,In Transit,Under Sorting,8.53,59.2,13.08,27.77,80.77,31.14
+WST-2601-0215,Glass,59.42,Sunrise Suburbs,Zone-E,Residential,2026-01-29,Collected,Recycled,2.42,582.85,12.94,0.1,86.57,34.62
+WST-2603-0163,Paper,77.19,Tech Valley Hub,Zone-F,Commercial,2026-03-10,Collected,Recycled,11.97,173.22,8.5,11.8,82.39,19.05
+WST-2608-0133,General Waste,201.75,Oakridge Heights,Zone-J,Residential,2026-08-08,Collected,Disposed,37.57,293.15,39.3,8.44,26.14,35.89
+WST-2612-1207,Electronic,11.11,University Quarter,Zone-D,Mixed,2026-12-18,Pending,Disposed,3.69,388.64,12.75,10.08,79.49,25.3
+WST-2611-0223,General Waste,243.66,Riverside Estates,Zone-H,Residential,2026-11-28,Processed,Disposed,34.9,294.8,40.74,5.47,5.0,13.41
+WST-2603-1186,Glass,23.32,Riverside Estates,Zone-H,Residential,2026-03-11,In Transit,Disposed,3.43,613.38,15.4,0.22,96.39,23.41
+WST-2606-0186,Organic,333.76,Tech Valley Hub,Zone-F,Commercial,2026-06-09,Processed,Composted,59.05,472.93,19.73,4.62,50.52,40.44
+WST-2611-0042,Organic,143.1,Tech Valley Hub,Zone-F,Commercial,2026-11-29,Processed,Composted,66.82,452.67,30.63,6.99,64.83,33.76
+WST-2609-0693,Organic,254.7,Central Business District,Zone-A,Commercial,2026-09-25,Processed,Composted,67.6,345.43,15.9,3.2,59.25,42.18
+WST-2606-0109,General Waste,375.93,Harbor Industrial Park,Zone-B,Industrial,2026-06-10,Processed,Disposed,31.43,282.51,71.21,16.88,10.95,16.73
+WST-2609-0039,General Waste,,Harbor Industrial Park,Zone-B,Industrial,2026-09-28,Processed,Disposed,47.28,241.54,64.24,11.28,14.46,20.06
+WST-2603-0569,General Waste,97.15,Sunrise Suburbs,Zone-E,Residential,2026-03-04,Collected,Disposed,34.1,288.23,46.8,16.42,20.59,23.62
+WST-2603-0938,Electronic,105.92,,Zone-I,Industrial,2026-03-01,Processed,Recycled,1.49,394.05,32.46,12.21,57.96,43.66
+WST-2605-1243,Organic,614.24,Harbor Industrial Park,Zone-B,Industrial,2026-05-12,Collected,Pending,59.34,337.37,5.66,6.1,52.21,26.5
+WST-2601-1395,Paper,315.29,Old Town Market,Zone-G,Commercial,2026-01-13,Processed,Recycled,10.44,145.41,15.12,15.73,83.69,23.03
+WST-2607-0484,General Waste,291.86,Harbor Industrial Park,Zone-B,Industrial,2026-07-28,Pending,Disposed,52.04,251.73,44.27,15.05,28.42,16.18
+WST-2607-0469,Organic,144.72,University Quarter,Zone-D,Mixed,2026-07-22,Processed,Composted,66.36,243.47,12.36,5.79,43.82,33.24
+WST-2602-0891,Paper,422.69,Central Business District,Zone-A,Commercial,2026-02-06,Collected,Recycled,14.32,165.6,12.91,13.01,84.91,9.93
+WST-2604-0025,Plastic,105.38,Harbor Industrial Park,Zone-B,Industrial,2026-04-03,Pending,Pending,1.88,89.76,12.14,35.04,72.45,21.77
+WST-2605-0953,Glass,107.56,Sunrise Suburbs,Zone-E,Residential,2026-05-01,Collected,Under Sorting,3.64,684.95,3.21,0.34,91.53,30.01
+WST-2608-0983,,160.25,Metro Transit Plaza,Zone-L,Mixed,2026-08-28,Pending,Under Sorting,77.53,374.77,26.05,3.8,58.26,20.03
+WST-2610-0069,Organic,67.77,Northgate Logistics,Zone-I,Industrial,2026-10-27,Collected,Under Sorting,76.38,546.84,19.87,4.05,53.28,32.13
+WST-2606-0885,Metal,129.18,Greenwood Residential,Zone-C,Residential,2026-06-06,Processed,Recycled,2.6,404.18,,1.09,84.55,81.56
+WST-2607-1223,Paper,155.92,University Quarter,Zone-D,Mixed,2026-07-30,Sorted,Recycled,,142.05,5.85,14.31,83.43,27.27
+WST-2611-0367,Organic,193.45,Sunrise Suburbs,Zone-E,Residential,2026-11-01,Processed,Composted,59.32,388.15,20.76,4.3,66.36,18.53
+WST-2602-0506,  general waste ,343.18,Old Town Market,Zone-G,Commercial,2026-02-19,Processed,Disposed,33.35,328.51,68.57,13.96,25.04,15.95
+WST-2601-0851,Electronic,70.19,University Quarter,Zone-D,Mixed,2026-01-17,Sorted,Recycled,0.88,311.61,19.12,6.38,75.26,21.93
+WST-2608-1273,Paper,507.56,Harbor Industrial Park,Zone-B,Industrial,2026-08-02,Processed,Recycled,6.02,133.83,12.71,11.99,73.41,26.83
+WST-2604-0384,General Waste,44.73,,Zone-D,Mixed,2026-04-27,Processed,Disposed,34.09,289.39,61.47,9.97,22.31,29.01
+WST-2602-0735,Metal,227.93,Harbor Industrial Park,Zone-B,Industrial,2026-02-09,Sorted,Recycled,4.02,664.55,14.21,0.87,87.23,59.88
+WST-2609-0718,  organic ,538.88,Riverside Estates,Zone-H,Residential,2026-09-22,Processed,Composted,66.24,428.43,11.78,4.49,72.55,27.48
+WST-2609-1292,Paper,,University Quarter,Zone-D,Mixed,2026-09-13,Sorted,Recycled,12.43,145.73,,18.57,83.37,18.76
+WST-2606-0455,  electronic ,28.95,Greenwood Residential,Zone-C,Residential,2026-06-03,Sorted,Pending,2.15,357.92,17.55,11.57,53.84,27.21
+WST-2611-0265,Organic,331.15,Riverside Estates,Zone-H,Residential,2026-11-05,Processed,Composted,71.22,556.4,27.82,6.7,51.76,42.03
+WST-2603-0076,Paper,456.25,Northgate Logistics,Zone-I,Industrial,2026-03-03,Sorted,Recycled,13.27,130.14,0.5,11.78,85.23,22.28
+WST-2607-0915,,260.92,University Quarter,Zone-D,Mixed,2026-07-21,Sorted,Recycled,3.0,434.72,11.1,0.6,87.06,44.14
+WST-2612-0233,General Waste,121.12,Lakeside Eco Park,Zone-K,Mixed,2026-12-06,Processed,Disposed,45.34,197.92,50.42,12.32,5.71,30.69
+WST-2602-0445,Paper,184.85,Metro Transit Plaza,Zone-L,Mixed,2026-02-20,Processed,Recycled,14.31,180.69,4.51,14.42,87.18,16.35
+WST-2601-0396,Paper,157.38,Tech Valley Hub,Zone-F,Commercial,2026-01-04,Processed,Recycled,12.12,157.5,0.5,17.74,84.35,17.64
+WST-2606-0612,Metal,26.42,University Quarter,Zone-D,Mixed,2026-06-27,Processed,Recycled,2.11,610.22,4.47,2.59,85.37,64.62
+WST-2602-0177,General Waste,89.11,Old Town Market,Zone-G,Commercial,2026-02-13,Pending,Disposed,26.48,199.54,37.55,17.0,22.51,28.45
+WST-2604-0019,Paper,324.92,University Quarter,Zone-D,Mixed,2026-04-13,Processed,Recycled,10.42,164.85,9.18,16.18,96.26,22.82
+WST-2601-1269,Organic,61.2,Lakeside Eco Park,Zone-K,Mixed,2026-01-18,Collected,Pending,58.66,362.66,12.61,5.26,79.49,27.75
+WST-2605-1024,Plastic,330.74,Sunrise Suburbs,Zone-E,Residential,2026-05-26,Collected,Recycled,11.08,112.46,16.32,40.01,75.44,14.87
+WST-2608-0342,Glass,38.14,Northgate Logistics,Zone-I,Industrial,2026-08-28,Sorted,Recycled,2.05,660.42,12.79,0.33,85.02,33.61
+WST-2606-0994,Plastic,327.34,Central Business District,Zone-A,Commercial,2026-06-24,Processed,Recycled,0.5,96.62,19.92,32.94,89.74,27.06
+WST-2606-0880,Organic,405.49,,Zone-K,Mixed,2026-06-22,Pending,Disposed,79.4,393.96,19.18,5.37,47.58,47.07
+WST-2606-0596,Organic,399.09,Tech Valley Hub,Zone-F,Commercial,2026-06-12,Processed,Composted,73.48,443.63,24.25,5.6,68.51,45.98
+WST-2604-0062,Paper,468.75,Old Town Market,Zone-G,Commercial,2026-04-18,Processed,Recycled,9.91,88.06,13.92,16.04,79.29,10.15
+WST-2611-1219,General Waste,201.52,Lakeside Eco Park,Zone-K,Mixed,2026-11-28,Collected,Disposed,42.98,265.41,27.11,11.81,23.9,29.63
+WST-2602-0273,Metal,167.99,Riverside Estates,Zone-H,Residential,2026-02-25,Collected,Pending,3.48,488.26,13.62,1.75,99.0,20.33
+WST-2606-1168,Plastic,193.84,Central Business District,Zone-A,Commercial,2026-06-21,Processed,Recycled,10.67,101.03,5.96,29.69,69.47,28.23
+WST-2610-0873,General Waste,561.39,Northgate Logistics,Zone-I,Industrial,2026-10-16,Processed,Disposed,29.28,159.63,47.49,12.97,29.53,27.08
+WST-2609-1084,Organic,318.73,Sunrise Suburbs,Zone-E,Residential,2026-09-10,Collected,Under Sorting,82.05,478.81,19.93,6.76,62.83,32.69
+WST-2603-1362,Organic,203.04,Central Business District,Zone-A,Commercial,2026-03-12,Processed,Composted,82.89,289.01,27.74,4.6,76.15,37.57
+WST-2601-0279,Plastic,314.84,Northgate Logistics,Zone-I,Industrial,2026-01-05,Collected,Recycled,6.6,149.38,15.19,32.69,78.04,20.05
+WST-2602-1121,General Waste,169.4,Riverside Estates,Zone-H,Residential,2026-02-08,Processed,Disposed,38.99,227.8,50.21,11.71,5.0,32.47
+WST-2610-0695,Paper,145.39,Riverside Estates,Zone-H,Residential,2026-10-10,Processed,Recycled,9.29,204.8,14.16,14.99,95.99,28.73
+WST-2609-0369,  general waste ,388.18,Oakridge Heights,Zone-J,Residential,2026-09-05,Sorted,Recycled,32.35,216.69,45.88,11.18,30.0,25.01
+WST-2603-1337,Electronic,97.97,Central Business District,Zone-A,Commercial,2026-03-11,Processed,Recycled,1.6,199.65,24.94,6.79,75.49,14.06
+WST-2604-0037,General Waste,585.27,Northgate Logistics,Zone-I,Industrial,2026-04-03,Collected,Disposed,41.02,251.91,57.12,11.69,26.77,18.95
+WST-2608-0736,General Waste,490.51,Metro Transit Plaza,Zone-L,Mixed,2026-08-21,Collected,Disposed,,313.94,67.57,13.13,9.56,27.97
+WST-2610-1289,  metal ,,Oakridge Heights,Zone-J,Residential,2026-10-13,In Transit,Disposed,3.31,552.91,1.97,1.01,91.08,44.55
+WST-2611-0663,Paper,384.6,Tech Valley Hub,Zone-F,Commercial,2026-11-20,Processed,Recycled,16.73,198.94,7.9,16.61,88.37,17.14
+WST-2611-1277,Paper,206.84,Greenwood Residential,Zone-C,Residential,2026-11-22,Sorted,Recycled,10.68,136.77,2.93,11.29,72.22,31.19
+WST-2601-1308,Electronic,56.21,Oakridge Heights,Zone-J,Residential,2026-01-17,In Transit,Pending,,413.28,23.3,8.06,68.33,16.41
+WST-2609-0978,Paper,34.93,Riverside Estates,Zone-H,Residential,2026-09-08,Collected,Recycled,14.57,185.65,17.48,15.43,86.31,30.39
+WST-2604-0548,Electronic,159.06,Northgate Logistics,Zone-I,Industrial,2026-04-19,Processed,Recycled,0.5,375.44,12.97,5.95,68.93,32.93
+WST-2609-1352,PAPER,64.54,Tech Valley Hub,Zone-F,Commercial,2026-09-21,Pending,Disposed,7.4,198.4,9.54,13.64,81.26,37.74
+WST-2609-0689,Metal,,Old Town Market,Zone-G,Commercial,2026-09-16,Processed,Recycled,2.83,585.07,8.6,1.74,95.77,44.28
+WST-2609-0739,METAL,102.41,Metro Transit Plaza,Zone-L,Mixed,2026-09-04,Collected,Recycled,1.05,647.05,7.78,0.1,95.56,56.36
+WST-2601-0192,  general waste ,142.16,Sunrise Suburbs,Zone-E,Residential,2026-01-25,Processed,Disposed,37.9,269.82,58.93,11.6,26.4,23.41
+WST-2608-0920,Glass,154.53,Old Town Market,Zone-G,Commercial,2026-08-26,Sorted,Recycled,3.62,568.9,7.17,0.16,92.8,16.33
+WST-2603-0457,Glass,277.09,Harbor Industrial Park,Zone-B,Industrial,2026-03-09,Processed,Recycled,1.78,713.22,12.9,0.1,79.53,56.09
+WST-2602-0869,Plastic,223.47,Sunrise Suburbs,Zone-E,Residential,2026-02-02,Sorted,Recycled,4.75,107.95,,33.37,73.85,1.0
+WST-2607-0394,Electronic,9.86,Metro Transit Plaza,Zone-L,Mixed,2026-07-04,Pending,Pending,1.77,336.58,,8.14,60.58,64.29
+WST-2612-0676,Plastic,197.85,Riverside Estates,Zone-H,Residential,2026-12-20,In Transit,Pending,3.27,156.7,12.09,25.49,72.17,1.0
+WST-2608-0761,Organic,528.46,Northgate Logistics,Zone-I,Industrial,2026-08-19,Sorted,Pending,70.58,375.16,5.3,4.79,59.99,41.22
+WST-2605-1042,Paper,388.08,Lakeside Eco Park,Zone-K,Mixed,2026-05-20,Processed,Recycled,11.05,177.0,11.4,15.75,99.0,30.2
+WST-2606-0729,Organic,76.43,Lakeside Eco Park,Zone-K,Mixed,2026-06-24,Sorted,Pending,69.26,388.15,35.93,2.81,56.98,26.44
+WST-2607-0420,Metal,176.61,Tech Valley Hub,Zone-F,Commercial,2026-07-24,Sorted,Recycled,2.44,572.95,7.48,1.35,86.71,60.16
+WST-2602-0376,Organic,515.39,Harbor Industrial Park,Zone-B,Industrial,2026-02-26,Processed,Composted,74.59,365.0,18.68,5.4,62.94,43.11
+WST-2608-0413,Paper,67.15,Northgate Logistics,Zone-I,Industrial,2026-08-14,Processed,Recycled,17.73,192.26,11.45,19.09,73.01,21.93
+WST-2512-0075,Glass,157.97,Metro Transit Plaza,Zone-L,Mixed,2025-12-25,Collected,Recycled,3.38,624.56,5.86,0.49,85.59,38.93
+WST-2607-1358,General Waste,178.25,Old Town Market,Zone-G,Commercial,2026-07-18,Processed,Disposed,26.13,222.5,43.13,10.32,7.17,19.74
+WST-2606-1133,Plastic,306.33,University Quarter,Zone-D,Mixed,2026-06-10,In Transit,Under Sorting,8.79,67.3,6.5,33.69,99.0,12.62
+WST-2608-0501,Paper,328.74,Old Town Market,Zone-G,Commercial,2026-08-12,Processed,Recycled,11.17,148.66,13.92,16.2,80.19,27.31
+WST-2602-0826,Glass,,Central Business District,Zone-A,Commercial,2026-02-23,Pending,Under Sorting,3.74,796.58,6.12,0.27,81.56,29.74
+WST-2611-0196,Plastic,282.46,Sunrise Suburbs,Zone-E,Residential,2026-11-28,Collected,Recycled,7.8,102.32,8.33,37.05,70.56,13.83
+WST-2607-1119,Organic,595.08,,Zone-D,Mixed,2026-07-22,Collected,Disposed,55.83,446.07,14.62,4.03,79.55,23.94
+WST-2602-0617,Metal,68.17,Greenwood Residential,Zone-C,Residential,2026-02-20,Sorted,Recycled,3.09,476.88,2.56,2.59,99.0,54.37
+WST-2604-0115,Organic,244.13,Sunrise Suburbs,Zone-E,Residential,2026-04-17,Processed,Composted,67.65,543.08,12.38,5.7,65.17,40.75
+WST-2609-0418,Paper,417.76,Tech Valley Hub,Zone-F,Commercial,2026-09-12,Pending,Pending,10.59,189.04,10.74,18.08,82.64,26.21
+WST-2610-0602,Plastic,293.37,Sunrise Suburbs,Zone-E,Residential,2026-10-08,Sorted,Recycled,7.15,132.8,19.5,39.47,71.89,13.81
+WST-2610-0970,Paper,,Riverside Estates,Zone-H,Residential,2026-10-04,Collected,Under Sorting,11.71,153.82,19.93,15.51,90.76,17.14
+WST-2512-0922,Organic,445.5,Old Town Market,Zone-G,Commercial,2025-12-26,Pending,Pending,75.49,442.68,12.68,4.63,56.85,29.84
+WST-2609-0605,Organic,666.42,Northgate Logistics,Zone-I,Industrial,2026-09-23,Processed,Composted,80.77,455.51,,4.36,70.12,29.24
+WST-2512-1388,Electronic,100.3,Tech Valley Hub,Zone-F,Commercial,2025-12-26,Collected,Recycled,2.86,328.55,28.03,10.69,77.05,27.91
+WST-2604-0090,General Waste,378.93,Riverside Estates,Zone-H,Residential,2026-04-16,Collected,Disposed,45.05,224.38,31.0,12.33,26.17,10.69
+WST-2607-0849,Organic,267.1,Central Business District,Zone-A,Commercial,2026-07-27,Pending,Pending,63.06,376.92,17.16,3.93,74.43,10.7
+WST-2603-1108,Paper,364.65,,Zone-G,Commercial,2026-03-10,Collected,Recycled,9.48,135.32,10.59,13.92,81.16,17.93
+WST-2608-1387,Electronic,124.15,University Quarter,Zone-D,Mixed,2026-08-31,Processed,Recycled,0.5,418.44,20.27,8.53,69.78,30.51
+WST-2606-0754,Glass,139.14,Northgate Logistics,Zone-I,Industrial,2026-06-29,Pending,Pending,1.23,642.36,12.33,0.54,90.76,69.04
+WST-2607-0499,Glass,35.35,Metro Transit Plaza,Zone-L,Mixed,2026-07-03,Sorted,Recycled,2.55,627.39,11.37,0.28,89.62,23.27
+WST-2609-1141,Plastic,141.4,,Zone-L,Mixed,2026-09-29,Sorted,Pending,5.18,107.12,20.15,33.12,89.48,27.62
+WST-2601-1394,Organic,161.39,Old Town Market,Zone-G,Commercial,2026-01-18,Processed,Composted,61.99,467.43,13.07,4.21,73.84,40.23
+WST-2606-1149,  organic ,482.73,Lakeside Eco Park,Zone-K,Mixed,2026-06-17,Pending,Disposed,80.14,575.26,12.17,3.29,62.0,29.26
+WST-2607-1147,Glass,205.54,Greenwood Residential,Zone-C,Residential,2026-07-30,Processed,Recycled,2.67,610.06,7.37,0.51,88.44,27.59
+WST-2601-0012,Organic,239.02,Riverside Estates,Zone-H,Residential,2026-01-20,Processed,Composted,69.98,518.35,22.26,4.93,81.56,18.92
+WST-2612-0397,Electronic,88.77,Old Town Market,Zone-G,Commercial,2026-12-11,Collected,Pending,2.27,327.02,11.67,9.72,54.89,15.67
+WST-2609-0285,,555.35,Old Town Market,Zone-G,Commercial,2026-09-24,Processed,Recycled,26.74,263.49,56.02,8.99,22.47,19.76
+WST-2607-0691,Metal,128.35,Tech Valley Hub,Zone-F,Commercial,2026-07-15,Collected,Recycled,3.04,518.66,7.13,1.12,91.89,60.82
+WST-2603-1189,Metal,134.76,Lakeside Eco Park,Zone-K,Mixed,2026-03-19,Pending,Under Sorting,2.53,572.02,,1.35,87.45,16.55
+WST-2602-1359,Paper,276.5,,Zone-A,Commercial,2026-02-18,Processed,Recycled,13.37,119.37,14.44,16.23,85.45,32.12
+WST-2608-0690,Organic,212.23,Lakeside Eco Park,Zone-K,Mixed,2026-08-13,Pending,Pending,62.51,377.49,13.35,3.91,46.5,24.83
+WST-2601-0852,Plastic,229.31,Riverside Estates,Zone-H,Residential,2026-01-16,Sorted,Recycled,1.2,111.7,23.36,30.93,90.79,23.93
+WST-2607-0160,Organic,517.08,Tech Valley Hub,Zone-F,Commercial,2026-07-31,Processed,Composted,68.63,353.55,10.17,3.74,51.31,20.43
+WST-2612-0896,Plastic,260.91,Central Business District,Zone-A,Commercial,2026-12-05,Processed,Recycled,4.31,107.4,17.48,32.44,61.46,21.65
+WST-2608-1150,Plastic,197.48,Lakeside Eco Park,Zone-K,Mixed,2026-08-22,Pending,Disposed,5.4,82.29,21.18,26.46,66.57,16.02
+WST-2602-0258,General Waste,448.48,University Quarter,Zone-D,Mixed,2026-02-13,Processed,Disposed,34.75,236.61,61.15,12.74,28.59,19.35
+WST-2611-0336,Organic,493.08,Riverside Estates,Zone-H,Residential,2026-11-29,Pending,Disposed,70.41,351.17,19.21,7.65,80.2,39.9
+WST-2610-1363,General Waste,196.62,Harbor Industrial Park,Zone-B,Industrial,2026-10-17,Pending,Disposed,39.16,234.2,55.89,10.8,16.64,15.14
+WST-2606-0516,Electronic,111.32,Metro Transit Plaza,Zone-L,Mixed,2026-06-08,Collected,Under Sorting,1.31,328.79,4.45,8.67,71.08,30.02
+WST-2610-1016,PLASTIC,125.24,Tech Valley Hub,Zone-F,Commercial,2026-10-04,Pending,Pending,7.65,82.6,8.59,35.94,47.74,13.17
+WST-2512-0769,Organic,174.7,Greenwood Residential,Zone-C,Residential,2025-12-26,Processed,Composted,75.66,478.7,7.68,5.67,62.93,21.14
+WST-2604-1274,Metal,27.01,Metro Transit Plaza,Zone-L,Mixed,2026-04-21,Processed,Recycled,1.53,469.1,9.56,0.99,88.48,14.15
+WST-2603-0762,Paper,423.39,Tech Valley Hub,Zone-F,Commercial,2026-03-19,Sorted,Under Sorting,20.33,167.78,5.88,14.9,91.99,17.37
+WST-2607-1068,Organic,95.78,Metro Transit Plaza,Zone-L,Mixed,2026-07-19,Processed,Composted,76.73,378.18,11.91,3.31,56.12,16.61
+WST-2607-0522,Electronic,71.78,Lakeside Eco Park,Zone-K,Mixed,2026-07-21,In Transit,Pending,2.52,341.09,50.62,9.88,73.15,7.47
+WST-2607-0023,Organic,553.78,Oakridge Heights,Zone-J,Residential,2026-07-30,Processed,Composted,87.9,395.59,9.42,4.39,42.91,15.86
+WST-2607-0357,Paper,103.4,University Quarter,Zone-D,Mixed,2026-07-05,Collected,Pending,3.05,157.68,8.42,14.2,86.77,25.56
+WST-2603-1230,Paper,307.69,Metro Transit Plaza,Zone-L,Mixed,2026-03-30,Collected,Recycled,20.72,192.36,5.16,19.57,81.54,22.27
+WST-2603-0341,Organic,221.01,University Quarter,Zone-D,Mixed,2026-03-29,Processed,Composted,61.18,318.95,20.74,7.86,59.6,13.67
+WST-2609-0432,Paper,316.64,Sunrise Suburbs,Zone-E,Residential,2026-09-13,Processed,Recycled,11.99,141.57,14.5,17.13,84.62,19.56
+WST-2611-0474,Plastic,174.61,Central Business District,Zone-A,Commercial,2026-11-21,Sorted,Recycled,10.24,115.61,14.5,28.73,72.0,16.24
+WST-2607-0218,Metal,160.84,Lakeside Eco Park,Zone-K,Mixed,2026-07-21,Processed,Recycled,1.96,613.12,9.27,0.64,87.67,18.94
+WST-2605-0912,Paper,217.87,Oakridge Heights,Zone-J,Residential,2026-05-24,Processed,Recycled,14.4,181.53,20.44,14.0,72.04,12.55
+WST-2604-1164,Electronic,93.78,Harbor Industrial Park,Zone-B,Industrial,2026-04-26,Pending,Pending,3.28,375.88,5.17,11.15,62.77,36.3
+WST-2602-1012,Plastic,210.22,University Quarter,Zone-D,Mixed,2026-02-22,Sorted,Recycled,4.41,78.33,4.35,34.46,63.94,14.29
+WST-2601-0901,Metal,13.95,Metro Transit Plaza,Zone-L,Mixed,2026-01-06,Processed,Recycled,3.98,402.76,6.9,0.89,88.51,45.47
+WST-2604-0094,Plastic,257.97,University Quarter,Zone-D,Mixed,2026-04-03,Sorted,Recycled,6.95,104.02,18.31,24.51,74.36,1.0
+WST-2605-1009,Paper,110.73,Northgate Logistics,Zone-I,Industrial,2026-05-28,Sorted,Recycled,8.66,139.27,6.59,16.01,89.16,9.27
+WST-2612-0697,Paper,112.0,Old Town Market,Zone-G,Commercial,2026-12-16,Sorted,Recycled,10.36,172.19,8.23,17.22,74.34,14.59
+WST-2609-0997,Organic,165.63,Northgate Logistics,Zone-I,Industrial,2026-09-17,Processed,Composted,73.59,421.21,14.64,3.34,51.98,52.22
+WST-2609-0154,Plastic,107.14,Sunrise Suburbs,Zone-E,Residential,2026-09-20,Processed,Recycled,1.85,83.3,5.26,35.85,73.34,37.0
+WST-2604-1279,Organic,441.41,Lakeside Eco Park,Zone-K,Mixed,2026-04-22,Processed,Composted,62.97,333.32,7.72,4.97,54.13,34.66
+WST-2610-0077,Organic,407.55,Old Town Market,Zone-G,Commercial,2026-10-02,Sorted,Pending,57.85,405.31,10.35,3.43,60.08,47.7
+WST-2512-0790,General Waste,333.17,University Quarter,Zone-D,Mixed,2025-12-26,Collected,Disposed,39.18,224.48,48.43,13.25,22.73,41.08
+WST-2612-0581,Paper,207.44,,Zone-A,Commercial,2026-12-09,Processed,Recycled,16.59,139.78,15.38,19.19,82.93,22.31
+WST-2608-0704,Paper,,Sunrise Suburbs,Zone-E,Residential,2026-08-03,Sorted,Disposed,11.58,123.12,3.47,15.84,89.39,3.4
+WST-2609-1217,Glass,187.09,Riverside Estates,Zone-H,Residential,2026-09-23,Sorted,Recycled,4.45,652.26,0.5,0.17,87.41,26.68
+WST-2608-0488,Paper,78.05,Lakeside Eco Park,Zone-K,Mixed,2026-08-27,Collected,Recycled,9.74,173.89,14.96,13.85,84.96,29.81
+WST-2610-0560,Plastic,193.77,Metro Transit Plaza,Zone-L,Mixed,2026-10-23,Pending,Disposed,5.94,71.71,0.5,33.39,92.48,31.4
+WST-2602-0802,Organic,315.23,Oakridge Heights,Zone-J,Residential,2026-02-02,In Transit,Disposed,72.11,407.3,21.75,5.48,61.71,28.14
+WST-2601-0513,Organic,329.23,Greenwood Residential,Zone-C,Residential,2026-01-21,Collected,Disposed,69.71,473.07,3.35,3.92,78.75,36.43
+WST-2605-0634,General Waste,377.01,Riverside Estates,Zone-H,Residential,2026-05-09,Pending,Disposed,13.77,216.95,52.32,11.41,32.8,45.55
+WST-2612-1294,,67.74,Northgate Logistics,Zone-I,Industrial,2026-12-12,Pending,Pending,79.4,408.99,18.04,5.81,57.33,18.12
+WST-2606-0791,Plastic,111.02,Harbor Industrial Park,Zone-B,Industrial,2026-06-21,Collected,Pending,5.02,65.23,15.55,34.69,84.96,29.17
+WST-2608-0117,,219.17,Metro Transit Plaza,Zone-L,Mixed,2026-08-26,Sorted,Pending,5.35,121.26,0.5,24.94,85.96,18.48
+WST-2601-0741,,482.53,Metro Transit Plaza,Zone-L,Mixed,2026-01-13,Processed,Composted,80.25,331.01,25.39,6.08,74.32,24.43
+WST-2601-0831,Paper,26.09,Greenwood Residential,Zone-C,Residential,2026-01-09,Processed,Recycled,14.38,193.58,10.46,13.87,81.34,27.73
+WST-2610-0120,Plastic,278.8,Lakeside Eco Park,Zone-K,Mixed,2026-10-07,In Transit,Pending,7.21,107.44,26.85,33.09,81.76,6.12
+WST-2610-0657,Organic,394.38,Central Business District,Zone-A,Commercial,2026-10-17,Processed,Composted,66.31,364.22,22.25,5.52,72.87,37.91
+WST-2609-0636,Paper,83.65,University Quarter,Zone-D,Mixed,2026-09-06,Sorted,Recycled,13.82,208.73,11.5,18.39,75.07,43.58
+WST-2605-0370,Glass,95.21,,Zone-A,Commercial,2026-05-21,Processed,Recycled,2.42,775.24,12.57,0.58,87.41,38.94
+WST-2606-0269,Organic,,Riverside Estates,Zone-H,Residential,2026-06-12,Pending,Pending,72.78,437.4,17.38,6.84,48.77,31.7
+WST-2609-0656,Glass,271.71,Northgate Logistics,Zone-I,Industrial,2026-09-28,In Transit,Pending,3.9,611.89,12.55,0.13,84.56,29.65
+WST-2606-0936,General Waste,120.49,Greenwood Residential,Zone-C,Residential,2026-06-11,Pending,Disposed,31.59,278.11,63.11,6.93,16.62,22.42
+WST-2608-0823,Metal,212.6,Sunrise Suburbs,Zone-E,Residential,2026-08-05,Collected,Recycled,4.14,425.83,5.46,1.65,98.17,25.85
+WST-2604-0867,General Waste,48.46,,Zone-E,Residential,2026-04-17,Sorted,Recycled,18.58,193.61,23.78,10.47,36.49,24.83
+WST-2605-0047,General Waste,115.51,Sunrise Suburbs,Zone-E,Residential,2026-05-05,Collected,Disposed,26.81,169.87,12.43,9.37,43.78,30.35
+WST-2601-1263,Paper,336.04,Northgate Logistics,Zone-I,Industrial,2026-01-18,Sorted,Disposed,17.54,175.85,17.05,15.38,89.09,24.7
+WST-2601-0992,General Waste,237.87,,Zone-G,Commercial,2026-01-14,Collected,Disposed,29.87,246.89,49.98,12.2,28.61,18.18
+WST-2605-0877,Plastic,25.6,Metro Transit Plaza,Zone-L,Mixed,2026-05-24,Pending,Disposed,4.92,82.53,17.54,37.51,66.69,7.7
+WST-2610-0774,Plastic,233.64,Harbor Industrial Park,Zone-B,Industrial,2026-10-06,Processed,Recycled,6.83,140.19,,37.09,73.87,16.05
+WST-2604-0005,Metal,177.69,Lakeside Eco Park,Zone-K,Mixed,2026-04-05,Processed,Recycled,2.77,584.5,8.3,1.43,95.16,21.6
+WST-2604-1004,Paper,47.01,Harbor Industrial Park,Zone-B,Industrial,2026-04-27,Processed,Recycled,15.05,121.37,12.15,13.35,84.5,49.27
+WST-2605-1260,Electronic,122.24,Greenwood Residential,Zone-C,Residential,2026-05-01,Pending,Under Sorting,2.64,320.42,30.9,11.07,63.46,43.26
+WST-2607-0264,Paper,140.05,Harbor Industrial Park,Zone-B,Industrial,2026-07-18,Sorted,Recycled,9.85,152.73,10.21,17.79,85.16,11.21
+WST-2607-1203,Organic,,Sunrise Suburbs,Zone-E,Residential,2026-07-06,Collected,Under Sorting,74.74,372.09,25.78,5.14,50.42,26.18
+WST-2609-1326,General Waste,351.1,Greenwood Residential,Zone-C,Residential,2026-09-17,Processed,Disposed,,223.04,30.56,15.05,12.1,24.01
+WST-2604-0444,Paper,270.04,Greenwood Residential,Zone-C,Residential,2026-04-21,Processed,Recycled,8.4,155.02,20.77,15.69,75.5,23.62
+WST-2603-1003,Organic,632.07,Tech Valley Hub,Zone-F,Commercial,2026-03-25,Processed,Composted,69.96,502.14,18.04,2.82,57.25,33.83
+WST-2610-1078,General Waste,342.77,Harbor Industrial Park,Zone-B,Industrial,2026-10-16,Sorted,Recycled,50.48,345.87,58.49,15.62,8.15,11.79
+WST-2601-0838,Plastic,233.77,Tech Valley Hub,Zone-F,Commercial,2026-01-02,Pending,Under Sorting,9.44,35.0,10.9,33.79,71.39,24.91
+WST-2601-1296,Paper,294.25,Oakridge Heights,Zone-J,Residential,2026-01-06,In Transit,Under Sorting,7.09,149.53,8.42,19.6,83.49,11.29
+WST-2604-0305,General Waste,434.36,Tech Valley Hub,Zone-F,Commercial,2026-04-24,Collected,Disposed,36.57,253.88,54.47,8.25,22.58,30.2
+WST-2601-1135,Organic,142.12,Old Town Market,Zone-G,Commercial,2026-01-27,Pending,Under Sorting,,541.5,19.96,3.46,46.73,29.73
+WST-2611-0314,ORGANIC,96.42,Riverside Estates,Zone-H,Residential,2026-11-02,Processed,Composted,68.42,434.16,13.2,5.83,60.05,27.37
+WST-2607-0150,Glass,135.74,Old Town Market,Zone-G,Commercial,2026-07-21,Sorted,Recycled,1.96,624.27,15.36,0.56,85.69,33.16
+WST-2608-0575,Paper,313.26,University Quarter,Zone-D,Mixed,2026-08-21,Processed,Recycled,4.51,127.46,10.56,17.46,80.52,36.13
+WST-2601-0051,Organic,216.1,Riverside Estates,Zone-H,Residential,2026-01-11,Processed,Composted,74.36,473.07,,5.17,67.56,54.39
+WST-2604-1132,Plastic,233.09,Riverside Estates,Zone-H,Residential,2026-04-18,Processed,Recycled,5.53,73.99,12.98,37.79,72.92,21.52
+WST-2605-0727,Metal,207.65,Northgate Logistics,Zone-I,Industrial,2026-05-12,Processed,Recycled,1.52,671.26,8.34,1.57,90.66,51.22
+WST-2607-0834,General Waste,,Old Town Market,Zone-G,Commercial,2026-07-18,Pending,Disposed,46.33,230.35,67.93,12.41,14.1,22.26
+WST-2612-0471,,143.76,Metro Transit Plaza,Zone-L,Mixed,2026-12-15,Processed,Recycled,6.08,213.49,10.88,13.69,79.41,5.0
+WST-2612-0972,General Waste,337.07,Harbor Industrial Park,Zone-B,Industrial,2026-12-01,Processed,Disposed,23.82,294.72,61.55,9.39,5.0,19.25
+WST-2611-0654,Plastic,245.44,Northgate Logistics,Zone-I,Industrial,2026-11-15,Processed,Recycled,,95.47,19.42,36.98,79.67,7.06
+WST-2609-0400,Paper,67.82,University Quarter,Zone-D,Mixed,2026-09-30,Processed,Recycled,14.89,153.59,8.58,16.72,71.97,36.37
+WST-2611-0512,Electronic,74.99,University Quarter,Zone-D,Mixed,2026-11-13,Sorted,Recycled,2.63,295.01,15.85,13.13,79.48,23.31
+WST-2606-0321,Plastic,132.81,Central Business District,Zone-A,Commercial,2026-06-21,Collected,Pending,3.82,95.89,11.81,26.86,68.8,30.55
+WST-2608-0020,Glass,144.18,Metro Transit Plaza,Zone-L,Mixed,2026-08-31,Processed,Recycled,1.68,643.25,13.58,0.1,88.18,30.19
+WST-2601-0685,Metal,122.45,Central Business District,Zone-A,Commercial,2026-01-01,Processed,Recycled,2.78,450.99,0.5,0.56,88.26,31.18
+WST-2512-0036,Organic,315.43,Old Town Market,Zone-G,Commercial,2025-12-25,Sorted,Pending,53.58,348.64,3.99,3.55,69.28,37.77
+WST-2602-0903,Organic,436.88,Harbor Industrial Park,Zone-B,Industrial,2026-02-12,Collected,Pending,68.0,438.33,4.47,5.27,60.88,37.11
+WST-2610-0828,  glass ,242.33,Old Town Market,Zone-G,Commercial,2026-10-24,Collected,Recycled,0.95,650.93,14.38,0.27,87.71,53.46
+WST-2609-1301,  organic ,684.8,Harbor Industrial Park,Zone-B,Industrial,2026-09-26,Processed,Composted,69.8,524.79,22.51,3.91,62.32,36.49
+WST-2602-0408,Electronic,93.58,Lakeside Eco Park,Zone-K,Mixed,2026-02-28,In Transit,Under Sorting,3.41,397.64,15.89,10.78,73.83,21.8
+WST-2606-0921,Glass,305.55,Central Business District,Zone-A,Commercial,2026-06-20,Processed,Recycled,3.79,670.88,12.97,0.1,76.93,41.24
+WST-2611-0538,General Waste,393.99,Sunrise Suburbs,Zone-E,Residential,2026-11-05,Collected,Disposed,39.76,328.7,53.21,12.36,22.46,22.72
+WST-2610-0759,Plastic,342.04,Central Business District,Zone-A,Commercial,2026-10-21,Pending,Pending,4.3,106.97,12.47,35.07,70.25,24.92
+WST-2603-1063,Glass,68.22,Central Business District,Zone-A,Commercial,2026-03-02,Collected,Recycled,3.79,506.31,4.85,0.2,91.39,31.6
+WST-2608-0246,Glass,271.69,Harbor Industrial Park,Zone-B,Industrial,2026-08-24,Sorted,Recycled,0.5,713.25,8.43,0.38,92.24,35.1
+WST-2604-0785,General Waste,443.18,Sunrise Suburbs,Zone-E,Residential,2026-04-14,Pending,Disposed,28.97,219.96,43.55,11.29,19.04,24.67
+WST-2604-0490,General Waste,50.02,University Quarter,Zone-D,Mixed,2026-04-11,Collected,Disposed,,213.8,48.91,13.69,21.88,22.83
+WST-2609-0155,General Waste,396.83,Tech Valley Hub,Zone-F,Commercial,2026-09-06,Pending,Disposed,10.75,256.84,70.83,9.64,24.34,36.25
+WST-2608-0962,Electronic,46.07,Tech Valley Hub,Zone-F,Commercial,2026-08-09,Processed,Recycled,2.25,423.69,27.19,7.81,62.26,31.6
+WST-2608-0854,Paper,178.36,Greenwood Residential,Zone-C,Residential,2026-08-29,Collected,Under Sorting,9.22,176.57,9.66,14.88,99.0,8.15
+WST-2606-0626,  plastic ,245.13,Greenwood Residential,Zone-C,Residential,2026-06-29,Processed,Recycled,5.95,66.56,11.06,34.05,67.93,31.19
+WST-2607-0686,Plastic,280.76,Central Business District,Zone-A,Commercial,2026-07-01,In Transit,Pending,5.6,112.4,12.79,35.95,62.97,1.0
+WST-2602-0570,Electronic,28.83,Lakeside Eco Park,Zone-K,Mixed,2026-02-17,Pending,Pending,1.77,308.5,33.04,13.38,84.81,17.76
+WST-2607-1382,Paper,89.47,University Quarter,Zone-D,Mixed,2026-07-14,Processed,Recycled,10.59,169.56,11.56,18.96,84.97,11.63
+WST-2609-0018,Plastic,147.72,Northgate Logistics,Zone-I,Industrial,2026-09-19,Collected,Recycled,2.33,64.9,25.56,41.76,76.2,14.93
+WST-2612-0128,General Waste,124.24,Lakeside Eco Park,Zone-K,Mixed,2026-12-12,Collected,Disposed,30.76,234.8,42.1,9.26,28.25,28.56
+WST-2606-0928,Paper,488.36,Old Town Market,Zone-G,Commercial,2026-06-12,Sorted,Recycled,11.35,128.15,1.83,15.17,87.9,24.75
+WST-2611-0981,Paper,50.96,Riverside Estates,Zone-H,Residential,2026-11-27,Collected,Pending,9.75,150.79,3.68,14.98,82.13,15.18
+WST-2608-0240,General Waste,288.38,Lakeside Eco Park,Zone-K,Mixed,2026-08-29,Collected,Disposed,33.12,196.53,36.52,15.34,20.59,42.4
+WST-2604-0191,Electronic,118.36,Oakridge Heights,Zone-J,Residential,2026-04-12,Collected,Under Sorting,0.5,440.33,24.31,5.21,63.15,37.26
+WST-2603-1140,General Waste,107.65,Oakridge Heights,Zone-J,Residential,2026-03-19,Processed,Disposed,19.59,248.76,51.06,10.19,24.18,30.17
+WST-2512-0993,  organic ,155.41,Central Business District,Zone-A,Commercial,2025-12-27,Processed,Composted,72.43,558.87,1.42,7.23,61.2,35.83
+WST-2610-0533,Organic,212.0,University Quarter,Zone-D,Mixed,2026-10-18,Processed,Composted,76.66,524.0,20.27,4.46,76.11,43.8
+WST-2612-1210,Paper,176.82,Riverside Estates,Zone-H,Residential,2026-12-04,Collected,Pending,3.82,129.19,0.96,16.76,79.46,17.6
+WST-2604-0607,Plastic,141.42,Riverside Estates,Zone-H,Residential,2026-04-04,Sorted,Under Sorting,4.22,95.43,8.5,34.43,68.35,4.71
+WST-2605-0181,Metal,40.19,Lakeside Eco Park,Zone-K,Mixed,2026-05-23,Sorted,Recycled,2.97,571.81,9.04,1.97,92.44,47.49
+WST-2603-0302,Glass,63.03,Harbor Industrial Park,Zone-B,Industrial,2026-03-29,Sorted,Recycled,4.63,774.95,8.19,0.2,94.81,45.29
+WST-2612-0497,Plastic,291.77,Harbor Industrial Park,Zone-B,Industrial,2026-12-14,Collected,Disposed,1.19,94.25,23.07,34.72,76.0,11.04
+WST-2605-1250,Paper,75.31,Harbor Industrial Park,Zone-B,Industrial,2026-05-17,Processed,Recycled,19.53,172.58,6.03,14.97,79.29,19.25
+WST-2611-1214,Plastic,137.55,Central Business District,Zone-A,Commercial,2026-11-03,Pending,Pending,13.89,99.32,0.5,35.72,70.8,27.32
+WST-2605-1196,Paper,85.26,Old Town Market,Zone-G,Commercial,2026-05-25,Processed,Recycled,7.99,141.45,7.27,14.08,95.62,21.92
+WST-2608-0518,  plastic ,272.44,Riverside Estates,Zone-H,Residential,2026-08-25,In Transit,Disposed,7.15,100.09,19.95,31.61,96.95,14.96
+WST-2609-1070,Plastic,314.65,Central Business District,Zone-A,Commercial,2026-09-16,Pending,Under Sorting,7.94,99.96,10.77,35.47,60.74,29.7
+WST-2609-0477,General Waste,327.27,Sunrise Suburbs,Zone-E,Residential,2026-09-21,Collected,Disposed,37.67,229.41,58.41,6.24,17.13,46.45
+WST-2604-0158,Glass,162.82,Northgate Logistics,Zone-I,Industrial,2026-04-26,Sorted,Recycled,2.72,589.83,9.56,0.28,96.86,42.08
+WST-2612-0017,Glass,175.01,Metro Transit Plaza,Zone-L,Mixed,2026-12-18,Processed,Recycled,5.37,697.6,8.41,0.49,95.84,38.63
+WST-2605-1073,Metal,44.03,Riverside Estates,Zone-H,Residential,2026-05-11,Sorted,Recycled,4.33,409.89,9.92,0.82,91.05,22.06
+WST-2612-0547,Paper,84.44,University Quarter,Zone-D,Mixed,2026-12-05,Sorted,Recycled,10.74,136.01,2.65,15.95,97.91,23.83
+WST-2610-0659,Organic,486.45,Lakeside Eco Park,Zone-K,Mixed,2026-10-29,Processed,Composted,67.23,373.11,20.88,4.42,70.92,29.99
+WST-2606-0045,Metal,201.44,Metro Transit Plaza,Zone-L,Mixed,2026-06-26,Processed,Recycled,,575.17,7.74,1.06,88.1,48.02
+WST-2608-1020,Paper,167.43,Sunrise Suburbs,Zone-E,Residential,2026-08-31,Sorted,Recycled,12.42,96.87,8.49,14.77,82.58,17.04
+WST-2612-1215,Organic,221.02,Sunrise Suburbs,Zone-E,Residential,2026-12-13,Processed,Composted,72.65,406.32,13.49,4.54,51.21,7.44
+WST-2603-0960,Organic,319.5,Harbor Industrial Park,Zone-B,Industrial,2026-03-27,Collected,Under Sorting,57.48,473.61,23.93,3.63,59.52,33.56
+WST-2604-1365,Electronic,8.94,Greenwood Residential,Zone-C,Residential,2026-04-20,Pending,Under Sorting,2.16,411.14,16.88,9.98,72.75,26.42
+WST-2604-0284,PLASTIC,114.87,,Zone-G,Commercial,2026-04-05,Processed,Recycled,5.54,76.87,5.26,35.5,79.86,23.5
+WST-2607-0798,Organic,334.25,Tech Valley Hub,Zone-F,Commercial,2026-07-12,Processed,Composted,63.68,433.59,25.11,4.08,55.72,47.6
+WST-2606-0226,Glass,119.67,University Quarter,Zone-D,Mixed,2026-06-24,Processed,Recycled,5.07,679.75,13.08,0.19,92.6,26.86
+WST-2610-0027,Plastic,51.05,Harbor Industrial Park,Zone-B,Industrial,2026-10-21,In Transit,Under Sorting,7.44,56.62,20.49,36.04,66.9,14.23
+WST-2605-0438,Metal,55.28,Metro Transit Plaza,Zone-L,Mixed,2026-05-12,Processed,Recycled,3.15,518.64,12.38,0.83,85.36,69.68
+WST-2608-0985,Organic,531.63,Lakeside Eco Park,Zone-K,Mixed,2026-08-01,Processed,Composted,70.76,443.19,25.62,5.75,92.77,31.19
+WST-2602-0230,Metal,108.55,Greenwood Residential,Zone-C,Residential,2026-02-19,Processed,Recycled,3.15,543.24,8.65,1.06,97.23,29.89
+WST-2611-0038,Paper,294.66,Central Business District,Zone-A,Commercial,2026-11-18,In Transit,Pending,10.94,161.47,14.15,11.51,74.63,8.66
+WST-2604-0750,Plastic,316.17,Greenwood Residential,Zone-C,Residential,2026-04-02,Pending,Under Sorting,4.14,75.12,26.43,38.08,73.79,22.61
+WST-2609-1046,,118.98,Central Business District,Zone-A,Commercial,2026-09-29,Processed,Recycled,17.14,164.7,7.94,17.08,78.65,31.76
+WST-2611-0470,General Waste,359.53,Riverside Estates,Zone-H,Residential,2026-11-05,Pending,Disposed,50.27,240.83,48.56,15.06,27.95,17.24
+WST-2605-1237,Paper,328.28,Greenwood Residential,Zone-C,Residential,2026-05-12,In Transit,Pending,13.14,142.87,15.7,15.53,77.64,17.88
+WST-2607-0052,General Waste,455.13,University Quarter,Zone-D,Mixed,2026-07-23,Processed,Disposed,21.56,200.56,47.15,12.0,22.46,18.34
+WST-2605-0688,General Waste,98.09,Metro Transit Plaza,Zone-L,Mixed,2026-05-13,Pending,Disposed,32.04,196.26,43.25,9.79,16.72,12.07
+WST-2608-1335,Organic,455.09,Tech Valley Hub,Zone-F,Commercial,2026-08-06,In Transit,Pending,80.14,431.03,7.75,1.55,76.35,38.14
+WST-2608-0640,Glass,96.06,Sunrise Suburbs,Zone-E,Residential,2026-08-29,Processed,Recycled,0.63,643.27,8.12,0.1,84.36,31.19
+WST-2611-1253,Metal,143.31,University Quarter,Zone-D,Mixed,2026-11-19,Sorted,Recycled,3.18,501.11,13.03,0.46,86.32,46.26
+WST-2606-1159,General Waste,534.8,Central Business District,Zone-A,Commercial,2026-06-18,Collected,Disposed,54.12,318.55,41.94,13.17,16.65,26.03
+WST-2610-1209,Paper,320.86,Harbor Industrial Park,Zone-B,Industrial,2026-10-07,Processed,Recycled,11.53,108.78,,14.18,82.32,12.52
+WST-2605-1320,Plastic,150.88,Lakeside Eco Park,Zone-K,Mixed,2026-05-06,Sorted,Recycled,6.62,98.35,27.65,32.28,81.42,18.8
+WST-2611-0801,Metal,181.24,Oakridge Heights,Zone-J,Residential,2026-11-26,Processed,Recycled,4.52,390.5,6.43,0.1,99.0,56.18
+WST-2603-0161,Plastic,167.02,Metro Transit Plaza,Zone-L,Mixed,2026-03-12,Collected,Under Sorting,14.43,85.07,14.5,28.17,95.06,26.96
+WST-2603-0957,Organic,180.45,Riverside Estates,Zone-H,Residential,2026-03-25,Collected,Disposed,78.37,522.91,9.32,4.31,59.16,24.48
+WST-2601-1187,Plastic,391.87,Harbor Industrial Park,Zone-B,Industrial,2026-01-13,Processed,Recycled,5.19,100.65,,27.19,61.62,11.64
+WST-2605-0822,Paper,301.11,Sunrise Suburbs,Zone-E,Residential,2026-05-01,Processed,Recycled,14.1,143.31,11.98,16.88,85.4,43.67
+WST-2602-1229,Plastic,209.35,Riverside Estates,Zone-H,Residential,2026-02-04,Pending,Under Sorting,9.05,98.19,16.37,26.64,84.56,20.3
+WST-2603-0878,Metal,41.44,Metro Transit Plaza,Zone-L,Mixed,2026-03-17,Collected,Recycled,2.8,590.1,11.19,3.0,80.33,35.5
+WST-2611-0914,General Waste,230.44,Greenwood Residential,Zone-C,Residential,2026-11-11,Collected,Disposed,33.89,295.18,48.24,8.51,10.77,17.9
+WST-2603-0153,Plastic,319.39,Tech Valley Hub,Zone-F,Commercial,2026-03-11,Collected,Recycled,4.39,122.03,9.52,36.88,72.62,19.98
+WST-2611-1330,Metal,18.74,University Quarter,Zone-D,Mixed,2026-11-01,Processed,Recycled,,652.53,10.02,1.1,89.81,28.74
+WST-2609-0510,Plastic,59.81,Northgate Logistics,Zone-I,Industrial,2026-09-25,Pending,Pending,8.35,90.88,7.05,34.3,79.7,25.48
+WST-2603-1136,Paper,160.65,Lakeside Eco Park,Zone-K,Mixed,2026-03-06,Sorted,Recycled,18.42,131.63,13.97,14.96,84.07,19.83
+WST-2603-0429,Plastic,186.5,Greenwood Residential,Zone-C,Residential,2026-03-17,Processed,Recycled,8.38,84.22,1.31,35.21,85.25,22.6
+WST-2601-0104,Electronic,57.84,Central Business District,Zone-A,Commercial,2026-01-23,Processed,Recycled,2.96,344.01,22.34,9.28,71.04,48.63
+WST-2512-0587,Paper,411.91,Old Town Market,Zone-G,Commercial,2025-12-22,Pending,Pending,1.31,171.15,9.76,18.47,92.72,11.8
+WST-2608-1286,Plastic,133.16,University Quarter,Zone-D,Mixed,2026-08-04,Pending,Pending,7.42,73.69,17.56,31.07,78.33,14.11
+WST-2609-1144,General Waste,346.76,University Quarter,Zone-D,Mixed,2026-09-26,Collected,Disposed,23.69,253.61,49.19,8.87,14.85,25.1
+WST-2611-0054,Organic,381.03,Riverside Estates,Zone-H,Residential,2026-11-15,Processed,Composted,57.59,410.9,7.96,5.36,87.97,19.06
+WST-2610-0152,Paper,,Old Town Market,Zone-G,Commercial,2026-10-04,Sorted,Recycled,5.61,169.05,12.25,15.05,72.08,30.9
+WST-2604-0404,Electronic,85.61,Riverside Estates,Zone-H,Residential,2026-04-15,Processed,Recycled,0.5,336.54,7.1,10.82,75.16,50.9
+WST-2606-0868,Paper,244.3,Metro Transit Plaza,Zone-L,Mixed,2026-06-04,In Transit,Under Sorting,12.0,146.01,7.21,17.47,93.21,7.18
+WST-2605-0208,Plastic,372.39,Northgate Logistics,Zone-I,Industrial,2026-05-26,In Transit,Pending,8.09,145.1,20.8,26.89,82.47,27.13
+WST-2604-1373,Plastic,67.55,Old Town Market,Zone-G,Commercial,2026-04-19,Sorted,Recycled,10.16,127.25,24.87,33.29,70.48,10.13
+WST-2605-1123,Organic,567.5,Greenwood Residential,Zone-C,Residential,2026-05-22,Processed,Composted,66.16,387.87,17.26,3.87,58.8,38.6
+WST-2606-0009,Plastic,81.47,Lakeside Eco Park,Zone-K,Mixed,2026-06-21,Processed,Recycled,7.34,109.64,13.31,32.1,77.2,4.5
+WST-2604-1015,Organic,231.28,Tech Valley Hub,Zone-F,Commercial,2026-04-22,Processed,Composted,68.48,470.96,26.66,4.24,60.2,22.4
+WST-2601-1300,General Waste,261.19,University Quarter,Zone-D,Mixed,2026-01-22,Processed,Disposed,26.99,247.27,46.61,15.18,28.32,25.3
+WST-2602-1061,Glass,160.71,Sunrise Suburbs,Zone-E,Residential,2026-02-23,Sorted,Recycled,1.09,686.85,0.5,0.23,84.62,39.44
+WST-2601-0453,Metal,200.82,Sunrise Suburbs,Zone-E,Residential,2026-01-08,Processed,Recycled,1.72,531.95,6.16,0.31,90.34,46.75
+WST-2608-0254,General Waste,301.35,Tech Valley Hub,Zone-F,Commercial,2026-08-19,Processed,Disposed,40.76,273.02,44.91,12.72,16.21,23.4
+WST-2611-0897,ORGANIC,479.55,Harbor Industrial Park,Zone-B,Industrial,2026-11-03,In Transit,Disposed,72.63,471.41,16.88,2.13,79.32,36.52
+WST-2512-1299,Glass,138.81,Harbor Industrial Park,Zone-B,Industrial,2025-12-26,Processed,Recycled,2.81,826.41,1.06,1.21,85.76,44.49
+WST-2604-0881,,304.83,Tech Valley Hub,Zone-F,Commercial,2026-04-11,Processed,Recycled,13.29,103.69,8.49,17.87,89.63,31.38
+WST-2610-1369,Plastic,39.44,Greenwood Residential,Zone-C,Residential,2026-10-15,Collected,Disposed,6.27,115.22,13.65,30.84,66.01,19.63
+WST-2607-0624,General Waste,372.88,Old Town Market,Zone-G,Commercial,2026-07-27,Collected,Recycled,36.06,291.02,34.34,12.2,22.13,29.48
+WST-2606-0346,Organic,623.97,Lakeside Eco Park,Zone-K,Mixed,2026-06-08,Collected,Under Sorting,73.58,322.13,8.08,5.51,63.4,28.49
+WST-2610-1245,General Waste,249.1,Old Town Market,Zone-G,Commercial,2026-10-20,Collected,Disposed,46.62,233.08,47.73,7.92,38.77,27.54
+WST-2512-0263,Plastic,114.38,Old Town Market,Zone-G,Commercial,2025-12-25,Processed,Recycled,4.09,80.41,9.36,28.55,87.79,18.63
+WST-2609-0151,General Waste,552.66,Central Business District,Zone-A,Commercial,2026-09-10,Pending,Disposed,57.87,189.99,46.77,16.39,32.72,19.04
+WST-2512-0473,Metal,186.89,Harbor Industrial Park,Zone-B,Industrial,2025-12-25,Processed,Recycled,6.1,417.66,,1.69,91.99,43.54
+WST-2606-0641,Organic,650.09,Central Business District,Zone-A,Commercial,2026-06-18,Processed,Composted,60.74,436.14,16.93,5.96,56.8,40.44
+WST-2611-0245,Electronic,76.84,Lakeside Eco Park,Zone-K,Mixed,2026-11-03,Collected,Recycled,2.25,349.47,25.54,7.35,80.43,14.66
+WST-2610-1366,Electronic,76.91,Greenwood Residential,Zone-C,Residential,2026-10-05,Pending,Under Sorting,2.73,384.03,12.62,9.75,60.97,29.16
+WST-2601-0551,Glass,140.27,Central Business District,Zone-A,Commercial,2026-01-03,Sorted,Recycled,2.55,739.82,4.96,0.63,99.0,35.26
+WST-2608-0929,General Waste,63.3,Northgate Logistics,Zone-I,Industrial,2026-08-19,Processed,Disposed,53.74,245.37,36.69,10.85,19.05,30.35
+WST-2611-0489,General Waste,89.63,Oakridge Heights,Zone-J,Residential,2026-11-07,Processed,Disposed,35.38,341.18,44.11,11.88,39.95,20.5
+WST-2609-1313,Glass,190.08,Sunrise Suburbs,Zone-E,Residential,2026-09-26,Collected,Recycled,3.84,836.79,7.96,0.5,95.31,46.86
+WST-2607-1172,Paper,170.93,Oakridge Heights,Zone-J,Residential,2026-07-21,Sorted,Recycled,11.32,140.13,6.72,9.44,76.91,31.52
+WST-2602-0147,Paper,344.26,University Quarter,Zone-D,Mixed,2026-02-08,Sorted,Recycled,14.13,252.43,1.12,16.15,78.92,27.2
+WST-2603-0403,Organic,94.67,Metro Transit Plaza,Zone-L,Mixed,2026-03-20,Collected,Pending,,453.86,26.19,5.89,73.18,16.36
+WST-2602-0955,General Waste,319.42,Riverside Estates,Zone-H,Residential,2026-02-26,Collected,Disposed,18.31,143.86,48.84,11.89,11.36,36.46
+WST-2611-1361,Plastic,116.33,Oakridge Heights,Zone-J,Residential,2026-11-29,Pending,Disposed,8.79,116.15,19.25,35.98,82.13,20.22
+WST-2612-0660,Plastic,232.09,Central Business District,Zone-A,Commercial,2026-12-06,Pending,Disposed,3.19,115.2,11.63,38.78,66.77,12.58
+WST-2602-0464,Glass,21.05,Sunrise Suburbs,Zone-E,Residential,2026-02-21,Collected,Disposed,2.67,758.13,15.52,0.11,83.6,18.77
+WST-2603-0187,Plastic,267.01,Metro Transit Plaza,Zone-L,Mixed,2026-03-18,Pending,Pending,6.16,107.83,10.55,25.85,71.97,9.26
+WST-2607-1148,Paper,393.4,Oakridge Heights,Zone-J,Residential,2026-07-04,Sorted,Recycled,14.29,158.1,13.38,13.54,77.41,19.74
+WST-2611-1225,General Waste,191.62,Central Business District,Zone-A,Commercial,2026-11-18,Processed,Recycled,41.78,269.08,43.83,14.07,23.84,27.64
+WST-2605-0609,General Waste,119.76,University Quarter,Zone-D,Mixed,2026-05-16,Processed,Disposed,42.12,239.37,37.07,10.48,26.63,14.16
+WST-2601-0144,General Waste,115.28,Lakeside Eco Park,Zone-K,Mixed,2026-01-04,Processed,Disposed,32.47,272.51,39.56,10.64,7.41,2.56
+WST-2611-0752,Metal,16.82,Metro Transit Plaza,Zone-L,Mixed,2026-11-01,Processed,Recycled,2.01,541.31,2.88,2.25,92.93,32.63
+WST-2612-0982,Metal,35.41,Oakridge Heights,Zone-J,Residential,2026-12-07,Sorted,Recycled,1.24,433.13,3.23,2.05,90.01,45.36
+WST-2602-0198,Metal,203.32,University Quarter,Zone-D,Mixed,2026-02-28,Processed,Recycled,2.56,565.7,10.28,1.68,90.13,71.7
+WST-2608-0884,Paper,297.51,Central Business District,Zone-A,Commercial,2026-08-08,Collected,Pending,12.21,205.32,5.89,11.4,91.48,17.17
+WST-2610-0280,Plastic,217.95,University Quarter,Zone-D,Mixed,2026-10-18,Processed,Recycled,1.29,111.96,22.87,30.14,77.91,4.2
+WST-2512-0294,Glass,250.09,Harbor Industrial Park,Zone-B,Industrial,2025-12-30,Collected,Recycled,1.63,673.1,12.08,0.1,85.31,54.12
+WST-2601-1321,Metal,,Riverside Estates,Zone-H,Residential,2026-01-01,Processed,Recycled,,367.51,4.67,0.2,83.0,36.92
+WST-2606-0401,Glass,268.37,Central Business District,Zone-A,Commercial,2026-06-19,Processed,Recycled,3.38,687.26,6.68,0.1,80.4,35.42
+WST-2612-0123,General Waste,60.1,Tech Valley Hub,Zone-F,Commercial,2026-12-05,Processed,Recycled,26.68,290.8,46.69,10.24,27.06,13.08
+WST-2603-1208,Organic,67.62,Tech Valley Hub,Zone-F,Commercial,2026-03-09,Processed,Composted,69.58,308.06,,4.38,48.44,28.34
+WST-2610-0203,Paper,,Harbor Industrial Park,Zone-B,Industrial,2026-10-31,Pending,Under Sorting,13.94,132.67,3.57,18.67,77.61,12.6
+WST-2607-0836,Organic,551.26,Sunrise Suburbs,Zone-E,Residential,2026-07-15,Collected,Under Sorting,61.04,372.16,20.26,3.75,60.78,41.64
+WST-2603-0247,Glass,62.19,Harbor Industrial Park,Zone-B,Industrial,2026-03-25,Processed,Recycled,4.56,560.54,9.88,0.79,77.59,38.16
+WST-2609-1378,,82.87,Old Town Market,Zone-G,Commercial,2026-09-10,Processed,Recycled,0.62,337.36,22.13,13.41,73.51,28.2
+WST-2608-1393,Paper,434.66,Old Town Market,Zone-G,Commercial,2026-08-31,Sorted,Recycled,8.85,215.35,7.24,11.24,75.67,30.35
+WST-2605-1154,General Waste,457.7,Northgate Logistics,Zone-I,Industrial,2026-05-31,Processed,Disposed,,294.87,42.17,5.37,11.84,43.21
+WST-2512-0385,Electronic,67.68,University Quarter,Zone-D,Mixed,2025-12-22,Pending,Pending,2.89,371.03,37.47,8.53,88.85,34.51
+WST-2603-1280,Organic,234.54,Old Town Market,Zone-G,Commercial,2026-03-10,Processed,Composted,65.0,396.11,26.99,5.21,77.76,25.58
+WST-2601-0855,Paper,165.48,University Quarter,Zone-D,Mixed,2026-01-08,In Transit,Under Sorting,11.93,139.58,14.42,14.43,90.23,10.04
+WST-2609-0220,General Waste,332.9,Central Business District,Zone-A,Commercial,2026-09-11,Processed,Disposed,49.5,223.21,49.21,14.4,40.96,20.23
+WST-2607-0642,General Waste,236.76,Lakeside Eco Park,Zone-K,Mixed,2026-07-30,Collected,Disposed,31.38,270.33,45.83,16.04,22.71,21.94
+WST-2608-0002,General Waste,424.14,Oakridge Heights,Zone-J,Residential,2026-08-13,Processed,Disposed,38.68,202.04,52.43,8.12,29.91,25.5
+WST-2605-0113,General Waste,234.41,Metro Transit Plaza,Zone-L,Mixed,2026-05-08,Processed,Disposed,26.07,246.33,54.85,12.85,35.97,38.77
+WST-2604-0699,Glass,65.63,Metro Transit Plaza,Zone-L,Mixed,2026-04-04,Pending,Pending,4.35,611.65,4.65,0.24,94.45,34.41
+WST-2610-1385,Plastic,82.24,Tech Valley Hub,Zone-F,Commercial,2026-10-26,Pending,Pending,5.97,104.21,23.88,32.11,66.28,17.28
+WST-2612-0952,Plastic,384.03,Tech Valley Hub,Zone-F,Commercial,2026-12-16,Pending,Disposed,4.38,116.28,15.94,35.37,76.83,11.7
+WST-2609-1275,Paper,72.77,Sunrise Suburbs,Zone-E,Residential,2026-09-07,Processed,Recycled,13.92,167.93,18.19,16.91,84.14,28.64
+WST-2609-1310,Organic,,Central Business District,Zone-A,Commercial,2026-09-25,Pending,Under Sorting,66.4,500.99,16.79,4.66,44.14,22.1
+WST-2606-0442,Plastic,143.63,Central Business District,Zone-A,Commercial,2026-06-16,Pending,Pending,2.58,94.05,20.08,38.06,84.31,12.1
+WST-2611-1137,Electronic,28.37,Tech Valley Hub,Zone-F,Commercial,2026-11-04,Processed,Recycled,3.34,346.04,31.7,10.57,64.96,30.17
+WST-2609-1257,General Waste,120.79,University Quarter,Zone-D,Mixed,2026-09-30,Sorted,Recycled,20.66,275.73,60.32,11.96,27.41,24.9
+WST-2603-0664,Glass,102.48,Old Town Market,Zone-G,Commercial,2026-03-18,Sorted,Recycled,3.85,753.94,1.7,0.54,81.9,28.92
+WST-2602-1329,  glass ,76.78,Lakeside Eco Park,Zone-K,Mixed,2026-02-21,Sorted,Pending,2.61,632.63,12.82,0.47,91.08,26.21
+WST-2601-1258,General Waste,164.72,Harbor Industrial Park,Zone-B,Industrial,2026-01-07,Collected,Disposed,36.83,225.79,42.62,11.52,15.62,31.12
+WST-2611-1288,Organic,102.63,Northgate Logistics,Zone-I,Industrial,2026-11-07,Processed,Composted,75.41,433.79,19.02,5.21,69.85,23.43
+WST-2610-0318,Electronic,57.87,Oakridge Heights,Zone-J,Residential,2026-10-31,Processed,Recycled,2.46,357.26,22.81,8.91,57.66,16.54
+WST-2602-0649,Plastic,307.9,Oakridge Heights,Zone-J,Residential,2026-02-07,Sorted,Recycled,7.03,107.81,17.93,29.58,87.9,27.33
+WST-2606-0710,Plastic,38.65,Tech Valley Hub,Zone-F,Commercial,2026-06-30,Collected,Recycled,5.45,89.83,6.19,43.68,75.8,22.78
+WST-2602-1283,Organic,446.18,Sunrise Suburbs,Zone-E,Residential,2026-02-20,Processed,Composted,62.13,480.22,18.9,1.5,62.11,33.38
+WST-2611-0973,Glass,157.29,Old Town Market,Zone-G,Commercial,2026-11-30,Processed,Recycled,3.51,744.51,9.8,0.56,90.75,24.86
+WST-2604-0628,Glass,287.11,Tech Valley Hub,Zone-F,Commercial,2026-04-06,Processed,Recycled,4.14,583.66,6.57,0.4,88.73,15.53
+WST-2601-0633,Paper,230.96,Sunrise Suburbs,Zone-E,Residential,2026-01-06,Sorted,Recycled,6.39,189.39,10.58,15.88,96.53,18.06
+WST-2611-1249,Paper,429.37,Tech Valley Hub,Zone-F,Commercial,2026-11-16,Collected,Pending,16.63,195.65,9.44,17.48,86.39,39.25
+WST-2612-0381,Organic,329.26,Old Town Market,Zone-G,Commercial,2026-12-20,Processed,Composted,61.28,360.39,12.17,4.99,68.04,8.9
+WST-2610-1255,Electronic,34.89,Greenwood Residential,Zone-C,Residential,2026-10-22,Processed,Recycled,,314.92,35.43,5.44,67.85,21.57
+WST-2610-1340,Plastic,219.19,Tech Valley Hub,Zone-F,Commercial,2026-10-07,Processed,Recycled,4.43,82.75,6.51,32.22,89.0,19.96
+WST-2602-0796,Plastic,58.14,Harbor Industrial Park,Zone-B,Industrial,2026-02-01,Processed,Recycled,5.56,89.48,7.92,37.56,92.9,13.55
+WST-2607-0646,Electronic,74.39,Metro Transit Plaza,Zone-L,Mixed,2026-07-28,Pending,Under Sorting,1.84,416.78,1.49,10.97,67.33,17.05
+WST-2612-1013,Organic,526.31,Harbor Industrial Park,Zone-B,Industrial,2026-12-01,Pending,Pending,68.59,438.55,6.98,3.99,90.53,42.25
+WST-2608-0557,General Waste,216.25,Sunrise Suburbs,Zone-E,Residential,2026-08-02,Processed,Disposed,30.75,209.57,41.28,16.23,24.77,27.75
+WST-2609-0682,Paper,312.27,Greenwood Residential,Zone-C,Residential,2026-09-25,Collected,Pending,12.78,176.29,6.84,14.24,94.8,27.72
+WST-2608-0578,Paper,46.34,Central Business District,Zone-A,Commercial,2026-08-18,Processed,Recycled,22.26,161.35,7.82,17.53,86.92,34.95
+WST-2605-1110,PAPER,248.89,Metro Transit Plaza,Zone-L,Mixed,2026-05-16,Processed,Recycled,16.37,137.16,7.41,14.51,91.48,23.31
+WST-2602-1267,Plastic,366.91,Northgate Logistics,Zone-I,Industrial,2026-02-24,Processed,Recycled,2.89,82.46,9.1,22.48,67.91,30.82
+WST-2601-1184,Metal,46.56,Sunrise Suburbs,Zone-E,Residential,2026-01-23,Sorted,Recycled,2.37,593.57,0.51,1.24,86.52,37.88
+WST-2606-0525,Organic,549.98,University Quarter,Zone-D,Mixed,2026-06-27,Pending,Pending,66.31,450.92,0.5,7.39,70.8,25.45
+WST-2605-1060,  organic ,683.04,Old Town Market,Zone-G,Commercial,2026-05-29,Processed,Composted,84.3,521.49,14.98,4.44,64.56,33.62
+WST-2602-0541,Paper,335.76,Riverside Estates,Zone-H,Residential,2026-02-08,Processed,Recycled,,170.16,12.64,14.12,83.05,21.82
+WST-2604-1195,General Waste,147.65,Harbor Industrial Park,Zone-B,Industrial,2026-04-26,Processed,Disposed,32.97,323.64,60.12,11.87,15.13,17.76
+WST-2611-0749,Organic,362.55,Lakeside Eco Park,Zone-K,Mixed,2026-11-07,Pending,Disposed,79.42,430.03,14.86,5.21,51.94,17.82
+WST-2608-1343,Plastic,163.1,University Quarter,Zone-D,Mixed,2026-08-21,Processed,Recycled,4.8,93.61,5.67,37.38,79.87,20.09
+WST-2602-0485,Plastic,338.59,Central Business District,Zone-A,Commercial,2026-02-06,Processed,Recycled,8.28,124.26,0.5,35.14,84.95,5.79
+WST-2606-0096,Organic,577.07,Northgate Logistics,Zone-I,Industrial,2026-06-17,In Transit,Under Sorting,61.14,374.15,11.97,5.15,52.53,36.81
+WST-2604-1021,General Waste,266.96,Greenwood Residential,Zone-C,Residential,2026-04-10,Processed,Disposed,34.63,230.25,42.47,4.53,28.14,13.67
+WST-2605-0564,Paper,512.21,Tech Valley Hub,Zone-F,Commercial,2026-05-29,Sorted,Recycled,12.14,86.78,4.58,15.57,91.77,4.53
+WST-2607-1265,Plastic,61.49,Sunrise Suburbs,Zone-E,Residential,2026-07-12,Processed,Recycled,2.62,66.42,13.24,32.5,63.64,19.19
+WST-2608-0743,Organic,249.12,Sunrise Suburbs,Zone-E,Residential,2026-08-23,In Transit,Disposed,56.42,422.09,15.71,4.21,69.33,38.98
+WST-2512-0864,,106.79,Harbor Industrial Park,Zone-B,Industrial,2025-12-23,Sorted,Recycled,2.76,271.05,3.81,7.61,57.57,49.91
+WST-2611-0892,General Waste,279.22,Sunrise Suburbs,Zone-E,Residential,2026-11-13,Collected,Disposed,,289.75,50.73,6.06,15.95,10.99
+WST-2601-1039,Organic,89.75,Lakeside Eco Park,Zone-K,Mixed,2026-01-09,Collected,Pending,56.7,487.36,21.3,3.63,40.06,25.74
+WST-2601-0207,Metal,88.9,Northgate Logistics,Zone-I,Industrial,2026-01-19,Sorted,Recycled,0.5,398.58,16.49,0.76,82.08,59.29
+WST-2611-0393,Organic,275.36,Old Town Market,Zone-G,Commercial,2026-11-21,Processed,Composted,68.0,446.87,,4.9,35.46,35.59
+WST-2607-0795,,85.22,Lakeside Eco Park,Zone-K,Mixed,2026-07-31,Collected,Recycled,2.11,610.83,11.16,2.25,88.69,46.46
+WST-2601-0871,Paper,154.51,Metro Transit Plaza,Zone-L,Mixed,2026-01-11,Processed,Recycled,14.57,211.24,8.16,18.17,76.65,12.27
+WST-2612-0398,Paper,79.52,,Zone-C,Residential,2026-12-09,Sorted,Recycled,13.36,153.91,7.02,11.13,92.75,26.03
+WST-2602-0767,Organic,402.58,Lakeside Eco Park,Zone-K,Mixed,2026-02-23,Processed,Composted,73.9,410.29,23.02,4.29,76.28,36.66
+WST-2609-0102,Paper,315.14,Greenwood Residential,Zone-C,Residential,2026-09-20,Processed,Recycled,7.39,157.79,10.51,15.66,94.07,18.75
+WST-2604-1242,  metal ,102.33,Riverside Estates,Zone-H,Residential,2026-04-06,Sorted,Recycled,3.67,448.77,7.74,0.84,83.59,40.47
+WST-2606-1029,Metal,195.66,Sunrise Suburbs,Zone-E,Residential,2026-06-12,Sorted,Recycled,0.57,604.55,8.18,1.03,83.79,28.28
+WST-2601-0643,Electronic,76.08,Lakeside Eco Park,Zone-K,Mixed,2026-01-14,Sorted,Recycled,0.64,348.27,32.35,4.12,93.2,22.9
+WST-2604-0613,Plastic,259.06,Lakeside Eco Park,Zone-K,Mixed,2026-04-19,Pending,Pending,10.5,121.19,11.17,34.83,70.18,10.07
+WST-2609-0961,Glass,33.65,Central Business District,Zone-A,Commercial,2026-09-24,Sorted,Recycled,3.87,764.97,6.22,0.86,95.9,44.13
+WST-2601-0726,,58.17,Lakeside Eco Park,Zone-K,Mixed,2026-01-23,Processed,Recycled,2.1,383.95,20.22,4.02,54.04,52.62
+WST-2612-0684,GENERAL WASTE,524.74,Old Town Market,Zone-G,Commercial,2026-12-11,Processed,Disposed,23.15,320.43,44.75,11.66,17.38,8.09
+WST-2608-0099,Metal,237.52,Sunrise Suburbs,Zone-E,Residential,2026-08-04,Processed,Recycled,4.22,543.16,7.32,1.55,92.31,43.55
+WST-2601-0805,Plastic,61.38,Lakeside Eco Park,Zone-K,Mixed,2026-01-30,Pending,Pending,2.51,126.49,5.9,26.57,79.33,14.69
+WST-2602-0407,Electronic,104.09,Harbor Industrial Park,Zone-B,Industrial,2026-02-17,Processed,Recycled,1.75,410.61,16.45,11.97,76.92,27.86
+WST-2608-0503,Metal,68.99,University Quarter,Zone-D,Mixed,2026-08-05,Processed,Recycled,0.65,461.1,6.17,0.88,92.37,61.96
+WST-2609-1072,General Waste,314.34,Greenwood Residential,Zone-C,Residential,2026-09-26,Processed,Disposed,36.1,168.76,55.98,11.01,44.97,22.12
+WST-2610-1057,Electronic,96.69,Old Town Market,Zone-G,Commercial,2026-10-07,Processed,Recycled,3.54,286.39,0.5,6.87,76.35,28.32
+WST-2609-0930,  organic ,605.76,Central Business District,Zone-A,Commercial,2026-09-27,In Transit,Pending,68.71,482.86,23.6,4.82,54.23,34.15
+WST-2607-0780,Paper,70.72,Lakeside Eco Park,Zone-K,Mixed,2026-07-26,Processed,Recycled,10.59,192.45,9.35,14.51,93.08,31.93
+WST-2611-0201,Organic,563.88,Harbor Industrial Park,Zone-B,Industrial,2026-11-18,Processed,Composted,73.5,401.78,21.93,5.68,79.5,51.56
+WST-2603-0135,Plastic,118.15,University Quarter,Zone-D,Mixed,2026-03-03,Processed,Recycled,7.69,97.52,16.31,37.5,69.91,25.02
+WST-2607-1052,Paper,274.89,Sunrise Suburbs,Zone-E,Residential,2026-07-08,Pending,Pending,8.83,206.68,30.76,17.89,93.3,26.72
+WST-2612-0041,Paper,169.08,Sunrise Suburbs,Zone-E,Residential,2026-12-13,Sorted,Recycled,13.71,159.32,11.64,16.22,95.57,18.91
+WST-2601-1018,METAL,,Oakridge Heights,Zone-J,Residential,2026-01-04,Sorted,Recycled,3.67,548.49,10.87,2.95,90.49,27.36
+WST-2612-0231,General Waste,240.23,Old Town Market,Zone-G,Commercial,2026-12-02,Collected,Disposed,30.79,284.37,47.45,9.54,19.19,46.21
+WST-2603-0379,Plastic,284.35,Metro Transit Plaza,Zone-L,Mixed,2026-03-02,Processed,Recycled,3.48,79.92,10.08,35.63,91.38,26.42
+WST-2601-0289,Paper,276.58,Harbor Industrial Park,Zone-B,Industrial,2026-01-31,Processed,Recycled,14.75,194.3,10.2,17.05,70.91,29.77
+WST-2602-0419,Metal,75.89,University Quarter,Zone-D,Mixed,2026-02-07,Processed,Recycled,4.36,542.81,6.68,1.81,96.34,36.96
+WST-2605-0392,Metal,75.13,Old Town Market,Zone-G,Commercial,2026-05-30,Processed,Recycled,2.59,562.85,6.82,0.67,99.0,39.37
+WST-2605-0593,Organic,400.02,Metro Transit Plaza,Zone-L,Mixed,2026-05-07,In Transit,Pending,61.08,495.68,12.85,3.19,63.48,33.3
+WST-2607-1163,Paper,228.85,Tech Valley Hub,Zone-F,Commercial,2026-07-06,Sorted,Recycled,9.39,148.47,4.33,12.38,84.08,29.35
+WST-2601-1087,  plastic ,285.36,Greenwood Residential,Zone-C,Residential,2026-01-09,Processed,Recycled,9.28,96.24,8.28,33.35,85.54,3.71
+WST-2512-0648,General Waste,125.43,Sunrise Suburbs,Zone-E,Residential,2025-12-28,Processed,Disposed,20.91,242.74,45.95,12.14,33.15,12.71
+WST-2606-1153,Metal,168.27,Oakridge Heights,Zone-J,Residential,2026-06-04,Processed,Recycled,4.98,535.66,19.66,0.66,85.74,32.07
+WST-2611-0521,Glass,-25.0,Harbor Industrial Park,Zone-B,Industrial,2026-11-10,Processed,Recycled,4.3,335.49,10.91,1.17,78.95,33.1
+WST-2601-0065,Paper,213.82,Old Town Market,Zone-G,Commercial,2026-01-13,Processed,Recycled,11.2,198.39,8.77,13.44,84.54,31.44
+WST-2601-0015,Organic,358.46,University Quarter,Zone-D,Mixed,2026-01-29,Processed,Composted,67.52,544.92,16.98,5.68,58.01,18.97
+WST-2611-1181,Organic,222.95,Harbor Industrial Park,Zone-B,Industrial,2026-11-17,Processed,Composted,61.42,435.37,16.5,3.52,70.82,23.59
+WST-2603-1065,Paper,112.25,Sunrise Suburbs,Zone-E,Residential,2026-03-24,Processed,Recycled,10.74,162.29,3.2,18.53,80.24,19.86
+WST-2606-0493,Electronic,51.83,Oakridge Heights,Zone-J,Residential,2026-06-28,Collected,Under Sorting,0.61,340.32,24.13,12.39,53.56,28.37
+WST-2604-0380,General Waste,487.99,Metro Transit Plaza,Zone-L,Mixed,2026-04-01,Collected,Disposed,31.74,260.21,34.35,7.93,21.15,31.04
+WST-2607-0188,Glass,60.06,Oakridge Heights,Zone-J,Residential,2026-07-03,Processed,Recycled,4.45,676.44,11.65,0.34,85.95,19.12
+WST-2610-0764,Plastic,165.92,Old Town Market,Zone-G,Commercial,2026-10-26,Pending,Under Sorting,5.71,127.05,8.5,33.04,81.32,19.48
+WST-2605-0217,Organic,489.74,,Zone-E,Residential,2026-05-29,Processed,Composted,50.35,475.89,3.55,4.87,53.35,19.24
+WST-2603-0792,Plastic,152.36,Old Town Market,Zone-G,Commercial,2026-03-18,Collected,Pending,7.78,74.16,11.91,33.28,73.52,24.49
+WST-2608-1077,Metal,274.34,Old Town Market,Zone-G,Commercial,2026-08-12,Processed,Recycled,2.97,535.19,12.02,1.68,90.99,56.45
+WST-2606-0879,Organic,62.83,Oakridge Heights,Zone-J,Residential,2026-06-22,Pending,Pending,65.53,396.04,11.9,4.83,54.71,42.49
+WST-2602-0338,Plastic,194.26,Oakridge Heights,Zone-J,Residential,2026-02-15,Processed,Recycled,5.57,88.88,17.29,37.01,76.53,18.64
+WST-2602-0720,Organic,447.57,Oakridge Heights,Zone-J,Residential,2026-02-04,Processed,Composted,64.52,391.18,28.38,3.62,48.13,40.76
+WST-2610-0296,Organic,465.81,Harbor Industrial Park,Zone-B,Industrial,2026-10-09,Processed,Composted,75.85,442.08,24.62,4.45,47.14,42.63
+WST-2611-1017,Plastic,27.7,Central Business District,Zone-A,Commercial,2026-11-13,Collected,Under Sorting,4.21,86.14,14.68,32.1,73.71,9.92
+WST-2604-1276,,67.95,Central Business District,Zone-A,Commercial,2026-04-27,Processed,Composted,78.71,450.08,13.23,2.45,36.76,54.84
+WST-2609-0456,Organic,78.55,Oakridge Heights,Zone-J,Residential,2026-09-26,Processed,Composted,68.45,371.97,14.07,4.14,55.64,36.71
+WST-2612-0812,Organic,443.48,Greenwood Residential,Zone-C,Residential,2026-12-06,In Transit,Pending,56.5,463.41,23.96,4.31,70.84,37.92
+WST-2602-0816,Plastic,114.68,Lakeside Eco Park,Zone-K,Mixed,2026-02-18,Processed,Recycled,5.46,66.73,12.54,35.64,77.17,5.58
+WST-2612-0270,Paper,335.92,Harbor Industrial Park,Zone-B,Industrial,2026-12-15,In Transit,Pending,20.13,164.03,15.14,15.39,84.75,16.74
+WST-2608-0996,Organic,465.27,Greenwood Residential,Zone-C,Residential,2026-08-24,Processed,Composted,61.77,276.89,23.73,6.3,83.91,43.42
+WST-2609-0202,Plastic,256.53,Northgate Logistics,Zone-I,Industrial,2026-09-21,Collected,Pending,4.05,62.32,14.65,30.54,78.86,11.65
+WST-2609-0162,Organic,87.95,Metro Transit Plaza,Zone-L,Mixed,2026-09-16,Processed,Composted,68.86,271.64,8.62,5.33,78.55,44.2
+WST-2606-0730,General Waste,475.83,Harbor Industrial Park,Zone-B,Industrial,2026-06-28,Processed,Disposed,31.64,305.79,42.59,11.58,5.22,26.99
+WST-2609-0402,Paper,142.92,Sunrise Suburbs,Zone-E,Residential,2026-09-23,Processed,Recycled,9.87,172.34,9.72,12.1,96.43,20.78
+WST-2605-0703,Plastic,261.86,Lakeside Eco Park,Zone-K,Mixed,2026-05-09,Sorted,Under Sorting,,69.43,10.05,29.93,72.36,26.25
+WST-2601-1130,Electronic,92.17,Oakridge Heights,Zone-J,Residential,2026-01-18,Collected,Recycled,0.96,276.5,11.8,11.09,70.55,17.25
+WST-2603-0566,Glass,119.58,Oakridge Heights,Zone-J,Residential,2026-03-30,Processed,Recycled,1.52,597.64,9.68,0.85,83.01,37.74
+WST-2605-1022,General Waste,152.81,Riverside Estates,Zone-H,Residential,2026-05-27,Processed,Disposed,45.3,261.52,52.75,5.66,19.14,23.75
+WST-2602-1026,Glass,58.1,Tech Valley Hub,Zone-F,Commercial,2026-02-28,Sorted,Pending,1.81,528.65,14.66,0.64,96.11,40.76
+WST-2610-1105,Plastic,260.66,Riverside Estates,Zone-H,Residential,2026-10-24,Processed,Recycled,4.36,68.23,23.27,38.14,58.68,6.2
+WST-2605-0206,Plastic,90.54,Sunrise Suburbs,Zone-E,Residential,2026-05-10,Processed,Recycled,7.43,112.37,18.26,33.04,59.54,14.36
+WST-2606-0035,Electronic,55.55,Riverside Estates,Zone-H,Residential,2026-06-13,Processed,Recycled,3.0,395.69,29.58,10.89,96.6,25.54
+WST-2603-0776,Plastic,41.33,Sunrise Suburbs,Zone-E,Residential,2026-03-02,Collected,Recycled,5.04,81.43,20.49,25.44,58.14,18.03
+WST-2609-0509,Organic,420.93,Old Town Market,Zone-G,Commercial,2026-09-28,Processed,Composted,63.73,375.02,23.7,4.96,69.88,48.52
+WST-2601-1088,Organic,281.61,Lakeside Eco Park,Zone-K,Mixed,2026-01-27,Processed,Composted,64.4,413.05,18.29,2.95,50.71,28.69
+WST-2605-1391,General Waste,313.38,Central Business District,Zone-A,Commercial,2026-05-21,Pending,Disposed,20.12,340.94,38.5,5.02,18.84,1.53
+WST-2606-0092,Organic,584.76,Riverside Estates,Zone-H,Residential,2026-06-24,Processed,Composted,75.41,426.15,10.53,4.0,71.61,32.03
+WST-2602-1364,Paper,199.59,Northgate Logistics,Zone-I,Industrial,2026-02-21,Processed,Recycled,9.53,200.92,4.07,16.91,99.0,35.08
+WST-2604-0898,Paper,389.53,Oakridge Heights,Zone-J,Residential,2026-04-19,Processed,Recycled,4.83,133.73,0.5,13.71,97.06,40.52
+WST-2611-0565,General Waste,381.52,Metro Transit Plaza,Zone-L,Mixed,2026-11-16,Collected,Disposed,51.14,233.49,45.94,13.56,10.06,23.79
+WST-2604-1370,Organic,672.28,Harbor Industrial Park,Zone-B,Industrial,2026-04-16,Processed,Composted,85.69,479.27,27.95,3.52,44.79,31.84
+WST-2605-0777,General Waste,138.56,Northgate Logistics,Zone-I,Industrial,2026-05-01,Collected,Disposed,29.58,322.55,44.11,10.84,44.28,24.05
+WST-2604-0242,Electronic,56.62,University Quarter,Zone-D,Mixed,2026-04-29,Processed,Recycled,1.49,247.13,18.2,9.8,66.6,24.74
+WST-2607-0014,General Waste,368.81,Harbor Industrial Park,Zone-B,Industrial,2026-07-17,Processed,Disposed,36.68,204.35,43.02,9.16,20.73,36.66
+WST-2611-0316,,187.82,Old Town Market,Zone-G,Commercial,2026-11-09,Pending,Under Sorting,56.16,340.22,19.69,6.98,80.35,11.14
+WST-2601-0601,Plastic,,Metro Transit Plaza,Zone-L,Mixed,2026-01-24,Collected,Disposed,1.19,105.77,0.5,31.99,79.62,21.33
+WST-2601-0388,Paper,235.63,Metro Transit Plaza,Zone-L,Mixed,2026-01-14,Collected,Pending,10.27,179.47,0.82,13.92,92.85,6.36
+WST-2608-1298,Glass,37.07,Lakeside Eco Park,Zone-K,Mixed,2026-08-01,Sorted,Recycled,1.52,853.05,13.45,0.89,88.06,33.49
+WST-2607-0167,Organic,432.41,Central Business District,Zone-A,Commercial,2026-07-13,Processed,Composted,69.98,413.18,27.09,3.42,56.95,32.12
+WST-2602-0841,Paper,,Central Business District,Zone-A,Commercial,2026-02-24,Processed,Recycled,15.11,164.3,7.56,15.03,83.73,33.68
+WST-2612-0021,Organic,175.56,University Quarter,Zone-D,Mixed,2026-12-04,Processed,Composted,61.74,415.45,17.82,4.71,50.99,33.0
+WST-2610-0647,General Waste,326.9,Tech Valley Hub,Zone-F,Commercial,2026-10-18,Pending,Disposed,33.13,210.35,40.38,13.51,21.62,15.54
+WST-2602-1155,Metal,54.58,Northgate Logistics,Zone-I,Industrial,2026-02-02,Pending,Under Sorting,2.48,464.71,6.72,0.1,84.55,17.88
+WST-2606-0832,ELECTRONIC,64.83,Tech Valley Hub,Zone-F,Commercial,2026-06-24,Processed,Recycled,0.5,373.85,30.68,5.02,75.06,41.0
+WST-2611-1268,Organic,202.0,Oakridge Heights,Zone-J,Residential,2026-11-01,Processed,Composted,79.5,422.13,2.71,4.0,79.35,34.84
+WST-2603-0563,Organic,247.35,Metro Transit Plaza,Zone-L,Mixed,2026-03-15,Processed,Composted,86.75,516.2,2.15,4.12,49.58,50.82
+WST-2602-0707,ORGANIC,224.79,Metro Transit Plaza,Zone-L,Mixed,2026-02-20,Processed,Composted,79.73,442.1,0.76,4.48,67.74,28.89
+WST-2603-0687,Metal,75.49,University Quarter,Zone-D,Mixed,2026-03-17,Collected,Pending,3.01,576.49,15.73,0.95,88.73,21.03
+WST-2602-0958,General Waste,362.36,Harbor Industrial Park,Zone-B,Industrial,2026-02-12,Collected,Disposed,44.3,281.51,35.51,7.12,13.43,31.45
+WST-2611-0190,General Waste,232.5,Sunrise Suburbs,Zone-E,Residential,2026-11-24,Collected,Disposed,29.32,213.53,53.61,11.59,27.66,27.32
+WST-2601-0976,  electronic ,118.79,Old Town Market,Zone-G,Commercial,2026-01-04,Sorted,Under Sorting,0.82,252.61,8.51,11.12,67.28,5.55
+WST-2609-0700,  electronic ,95.19,Central Business District,Zone-A,Commercial,2026-09-17,Pending,Pending,1.25,341.73,10.46,8.99,64.11,23.17
+WST-2608-0511,General Waste,622.65,Harbor Industrial Park,Zone-B,Industrial,2026-08-26,Collected,Disposed,30.67,329.49,64.11,12.9,25.41,25.12
+WST-2602-1083,Metal,181.75,Sunrise Suburbs,Zone-E,Residential,2026-02-13,Collected,Recycled,1.99,427.76,11.09,0.65,89.16,34.46
+WST-2605-0475,General Waste,208.23,Oakridge Heights,Zone-J,Residential,2026-05-29,Collected,Disposed,31.65,171.52,35.99,9.82,9.98,29.8
+WST-2607-0857,Electronic,44.73,Riverside Estates,Zone-H,Residential,2026-07-31,Processed,Recycled,1.06,318.82,19.96,11.37,58.15,52.22
+WST-2612-0748,Organic,408.53,Lakeside Eco Park,Zone-K,Mixed,2026-12-14,Processed,Composted,68.46,453.93,3.23,5.1,54.17,46.08
+WST-2607-0253,Paper,122.58,Sunrise Suburbs,Zone-E,Residential,2026-07-23,Sorted,Recycled,13.54,167.83,10.05,15.39,80.39,17.95
+WST-2607-0022,General Waste,673.19,Harbor Industrial Park,Zone-B,Industrial,2026-07-26,Processed,Disposed,31.13,171.83,40.91,11.95,32.85,18.71
+WST-2603-1338,,48.57,Oakridge Heights,Zone-J,Residential,2026-03-06,Processed,Recycled,0.5,353.52,16.32,8.38,65.32,17.02
+WST-2611-0460,General Waste,103.37,Tech Valley Hub,Zone-F,Commercial,2026-11-28,Collected,Disposed,25.76,263.8,26.3,4.62,34.35,35.04
+WST-2512-1185,Organic,278.42,Riverside Estates,Zone-H,Residential,2025-12-30,Pending,Disposed,71.34,373.54,21.11,4.25,58.2,23.26
+WST-2604-0277,General Waste,158.46,University Quarter,Zone-D,Mixed,2026-04-10,Processed,Disposed,25.65,241.4,63.12,10.64,13.99,21.08
+WST-2604-0956,Plastic,213.46,Tech Valley Hub,Zone-F,Commercial,2026-04-10,Processed,Recycled,8.01,82.95,3.91,34.45,67.99,26.97
+WST-2608-1216,Paper,313.62,Greenwood Residential,Zone-C,Residential,2026-08-26,Processed,Recycled,5.55,111.85,1.76,16.35,83.22,19.67
+WST-2601-0386,Organic,390.69,University Quarter,Zone-D,Mixed,2026-01-11,Pending,Pending,61.98,488.82,24.72,5.35,52.47,47.49
+WST-2611-0806,Organic,514.71,Central Business District,Zone-A,Commercial,2026-11-21,Collected,Disposed,79.66,501.68,14.85,1.59,68.69,48.18
+WST-2606-0344,Plastic,45.1,Central Business District,Zone-A,Commercial,2026-06-10,Collected,Under Sorting,7.64,118.99,7.45,29.92,82.6,17.43
+WST-2608-0770,  glass ,110.82,Central Business District,Zone-A,Commercial,2026-08-13,Processed,Recycled,4.15,833.53,12.64,0.1,99.0,48.79
+WST-2606-1333,Electronic,79.18,Metro Transit Plaza,Zone-L,Mixed,2026-06-27,Collected,Recycled,3.49,455.83,14.84,12.69,71.64,40.53
+WST-2606-0131,Glass,169.76,Old Town Market,Zone-G,Commercial,2026-06-28,Processed,Recycled,2.34,354.88,2.76,0.74,84.01,40.33
+WST-2609-0872,Glass,81.32,University Quarter,Zone-D,Mixed,2026-09-27,Processed,Recycled,2.91,686.17,11.55,0.2,83.76,41.69
+WST-2603-1124,Organic,-25.0,Oakridge Heights,Zone-J,Residential,2026-03-16,Pending,Pending,51.46,476.45,10.21,4.17,42.76,22.11
+WST-2605-1397,Organic,67.05,Greenwood Residential,Zone-C,Residential,2026-05-14,Processed,Composted,64.69,300.73,26.31,3.27,66.04,16.36
+WST-2604-0088,,84.87,Northgate Logistics,Zone-I,Industrial,2026-04-24,Processed,Disposed,47.71,220.8,74.92,10.99,25.67,42.17
+WST-2610-0331,Organic,454.27,Lakeside Eco Park,Zone-K,Mixed,2026-10-28,In Transit,Pending,73.68,477.25,24.93,3.72,62.47,30.11
+WST-2603-1239,Organic,638.88,Harbor Industrial Park,Zone-B,Industrial,2026-03-28,Collected,Pending,76.32,366.03,15.83,3.25,41.56,30.33
+WST-2607-0467,Glass,51.3,Riverside Estates,Zone-H,Residential,2026-07-15,Processed,Recycled,1.94,751.94,9.86,0.1,86.03,35.01
+WST-2610-0122,Metal,219.43,Greenwood Residential,Zone-C,Residential,2026-10-12,Processed,Recycled,3.06,582.5,,1.03,88.01,47.99
+WST-2512-1045,Plastic,119.54,,Zone-K,Mixed,2025-12-21,Collected,Pending,8.37,81.9,19.1,35.39,91.09,13.8
+WST-2611-1096,Paper,344.38,Metro Transit Plaza,Zone-L,Mixed,2026-11-22,Collected,Pending,9.67,178.67,13.92,20.05,96.26,23.69
+WST-2603-1131,Electronic,55.41,Harbor Industrial Park,Zone-B,Industrial,2026-03-16,Processed,Recycled,1.72,296.78,9.91,11.33,78.47,22.41
+WST-2606-1295,Organic,628.28,Lakeside Eco Park,Zone-K,Mixed,2026-06-29,Processed,Composted,46.83,616.42,19.95,4.66,67.34,16.26
+WST-2610-0861,Plastic,358.29,Tech Valley Hub,Zone-F,Commercial,2026-10-29,Processed,Recycled,11.51,90.9,4.16,30.62,61.49,23.23
+WST-2603-1127,Organic,489.8,Tech Valley Hub,Zone-F,Commercial,2026-03-15,Processed,Composted,68.84,386.78,17.35,4.7,51.29,35.65
