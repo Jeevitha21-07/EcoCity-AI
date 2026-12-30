@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.prod
+.env.local
+.env.*.local
+!.env.example
+!.env.prod.example
+*.pem
+*.key
+
+# Local database & generated uploads
+*.db
+*.sqlite3
+backend/uploads/
+backend/processed/
+etl/output/*.csv
+etl/output/*.parquet
+
+# ML temp (keep committed demo models optional; ignore large scratch)
+*.tmp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

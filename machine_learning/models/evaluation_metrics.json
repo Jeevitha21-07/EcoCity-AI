@@ -1,0 +1,757 @@
+{
+  "trained_at": "2026-12-27T21:42:59.004736Z",
+  "random_state": 42,
+  "data_notice": "Models are trained on documented synthetic datasets seeded for reproducibility (SEED=42).",
+  "classification": {
+    "model_name": "Random Forest Classifier",
+    "algorithm": "sklearn.ensemble.RandomForestClassifier",
+    "artifact": "waste_classifier.joblib",
+    "dataset_source": "dataset/waste_management_clean.csv (synthetic)",
+    "total_samples": 1390,
+    "train_samples": 1112,
+    "test_samples": 278,
+    "features": [
+      "moisture_pct",
+      "density_kg_m3",
+      "contamination_pct",
+      "calorific_value_mj",
+      "recyclable_potential_score",
+      "unit_weight_kg",
+      "quantity_kg",
+      "location_type"
+    ],
+    "classes": [
+      "Electronic",
+      "General Waste",
+      "Glass",
+      "Metal",
+      "Organic",
+      "Paper",
+      "Plastic"
+    ],
+    "accuracy": 0.9496,
+    "macro_f1": 0.9448,
+    "weighted_f1": 0.9484,
+    "classification_report": {
+      "Electronic": {
+        "precision": 0.9565,
+        "recall": 0.9565,
+        "f1_score": 0.9565,
+        "support": 23
+      },
+      "General Waste": {
+        "precision": 1.0,
+        "recall": 0.8039,
+        "f1_score": 0.8913,
+        "support": 51
+      },
+      "Glass": {
+        "precision": 0.913,
+        "recall": 0.9545,
+        "f1_score": 0.9333,
+        "support": 22
+      },
+      "Metal": {
+        "precision": 0.8966,
+        "recall": 0.9286,
+        "f1_score": 0.9123,
+        "support": 28
+      },
+      "Organic": {
+        "precision": 0.9701,
+        "recall": 1.0,
+        "f1_score": 0.9848,
+        "support": 65
+      },
+      "Paper": {
+        "precision": 0.9184,
+        "recall": 1.0,
+        "f1_score": 0.9574,
+        "support": 45
+      },
+      "Plastic": {
+        "precision": 0.9565,
+        "recall": 1.0,
+        "f1_score": 0.9778,
+        "support": 44
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Electronic",
+        "General Waste",
+        "Glass",
+        "Metal",
+        "Organic",
+        "Paper",
+        "Plastic"
+      ],
+      "matrix": [
+        [
+          22,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          41,
+          0,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          21,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          26,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          65,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          45,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          44
+        ]
+      ]
+    },
+    "feature_importance": [
+      {
+        "feature": "calorific_value_mj",
+        "importance": 0.2645
+      },
+      {
+        "feature": "moisture_pct",
+        "importance": 0.2375
+      },
+      {
+        "feature": "density_kg_m3",
+        "importance": 0.1924
+      },
+      {
+        "feature": "recyclable_potential_score",
+        "importance": 0.1386
+      },
+      {
+        "feature": "contamination_pct",
+        "importance": 0.0872
+      },
+      {
+        "feature": "quantity_kg",
+        "importance": 0.0387
+      },
+      {
+        "feature": "unit_weight_kg",
+        "importance": 0.0331
+      },
+      {
+        "feature": "location_type_Mixed",
+        "importance": 0.0024
+      },
+      {
+        "feature": "location_type_Commercial",
+        "importance": 0.0019
+      },
+      {
+        "feature": "location_type_Industrial",
+        "importance": 0.0019
+      }
+    ]
+  },
+  "regression": {
+    "model_name": "Random Forest Regressor",
+    "algorithm": "sklearn.ensemble.RandomForestRegressor",
+    "artifact": "waste_regressor.joblib",
+    "dataset_source": "dataset/zone_waste_monthly.csv (synthetic)",
+    "total_samples": 432,
+    "train_samples": 345,
+    "test_samples": 87,
+    "features": [
+      "month",
+      "population",
+      "commercial_ratio",
+      "collection_frequency",
+      "avg_temp_c",
+      "rainfall_mm",
+      "festival_season",
+      "recycling_awareness_idx",
+      "location_type"
+    ],
+    "mae": 154.71,
+    "rmse": 188.87,
+    "r2_score": 0.9895,
+    "actual_vs_predicted": [
+      {
+        "label": "Zone-E (2026-12)",
+        "zone": "Zone-E",
+        "period": "2026-12",
+        "actual_kg": 3397.52,
+        "predicted_kg": 3438.65,
+        "error_kg": 41.13
+      },
+      {
+        "label": "Zone-D (2024-07)",
+        "zone": "Zone-D",
+        "period": "2024-07",
+        "actual_kg": 3407.21,
+        "predicted_kg": 3556.03,
+        "error_kg": 148.82
+      },
+      {
+        "label": "Zone-A (2025-04)",
+        "zone": "Zone-A",
+        "period": "2025-04",
+        "actual_kg": 7320.18,
+        "predicted_kg": 7270.71,
+        "error_kg": -49.47
+      },
+      {
+        "label": "Zone-G (2024-03)",
+        "zone": "Zone-G",
+        "period": "2024-03",
+        "actual_kg": 5317.28,
+        "predicted_kg": 5602.52,
+        "error_kg": 285.24
+      },
+      {
+        "label": "Zone-I (2026-09)",
+        "zone": "Zone-I",
+        "period": "2026-09",
+        "actual_kg": 5017.69,
+        "predicted_kg": 4776.21,
+        "error_kg": -241.48
+      },
+      {
+        "label": "Zone-L (2025-11)",
+        "zone": "Zone-L",
+        "period": "2025-11",
+        "actual_kg": 4958.63,
+        "predicted_kg": 5073.35,
+        "error_kg": 114.72
+      },
+      {
+        "label": "Zone-G (2026-11)",
+        "zone": "Zone-G",
+        "period": "2026-11",
+        "actual_kg": 6697.24,
+        "predicted_kg": 6485.27,
+        "error_kg": -211.97
+      },
+      {
+        "label": "Zone-K (2025-01)",
+        "zone": "Zone-K",
+        "period": "2025-01",
+        "actual_kg": 1865.3,
+        "predicted_kg": 1835.0,
+        "error_kg": -30.3
+      },
+      {
+        "label": "Zone-D (2025-05)",
+        "zone": "Zone-D",
+        "period": "2025-05",
+        "actual_kg": 3708.85,
+        "predicted_kg": 3575.21,
+        "error_kg": -133.64
+      },
+      {
+        "label": "Zone-E (2025-01)",
+        "zone": "Zone-E",
+        "period": "2025-01",
+        "actual_kg": 2923.33,
+        "predicted_kg": 2596.98,
+        "error_kg": -326.35
+      },
+      {
+        "label": "Zone-J (2025-01)",
+        "zone": "Zone-J",
+        "period": "2025-01",
+        "actual_kg": 1992.28,
+        "predicted_kg": 1774.43,
+        "error_kg": -217.85
+      },
+      {
+        "label": "Zone-K (2024-06)",
+        "zone": "Zone-K",
+        "period": "2024-06",
+        "actual_kg": 1850.39,
+        "predicted_kg": 2008.0,
+        "error_kg": 157.61
+      },
+      {
+        "label": "Zone-H (2025-05)",
+        "zone": "Zone-H",
+        "period": "2025-05",
+        "actual_kg": 2011.28,
+        "predicted_kg": 1947.9,
+        "error_kg": -63.38
+      },
+      {
+        "label": "Zone-K (2026-04)",
+        "zone": "Zone-K",
+        "period": "2026-04",
+        "actual_kg": 2244.79,
+        "predicted_kg": 1912.62,
+        "error_kg": -332.17
+      },
+      {
+        "label": "Zone-D (2024-04)",
+        "zone": "Zone-D",
+        "period": "2024-04",
+        "actual_kg": 3516.19,
+        "predicted_kg": 3405.61,
+        "error_kg": -110.58
+      },
+      {
+        "label": "Zone-F (2025-03)",
+        "zone": "Zone-F",
+        "period": "2025-03",
+        "actual_kg": 6391.47,
+        "predicted_kg": 6529.52,
+        "error_kg": 138.05
+      },
+      {
+        "label": "Zone-K (2026-08)",
+        "zone": "Zone-K",
+        "period": "2026-08",
+        "actual_kg": 2076.55,
+        "predicted_kg": 2104.13,
+        "error_kg": 27.58
+      },
+      {
+        "label": "Zone-A (2024-07)",
+        "zone": "Zone-A",
+        "period": "2024-07",
+        "actual_kg": 7238.88,
+        "predicted_kg": 7047.78,
+        "error_kg": -191.1
+      },
+      {
+        "label": "Zone-J (2024-01)",
+        "zone": "Zone-J",
+        "period": "2024-01",
+        "actual_kg": 1585.51,
+        "predicted_kg": 1649.16,
+        "error_kg": 63.65
+      },
+      {
+        "label": "Zone-E (2025-12)",
+        "zone": "Zone-E",
+        "period": "2025-12",
+        "actual_kg": 2837.32,
+        "predicted_kg": 3316.41,
+        "error_kg": 479.09
+      },
+      {
+        "label": "Zone-K (2025-12)",
+        "zone": "Zone-K",
+        "period": "2025-12",
+        "actual_kg": 2666.72,
+        "predicted_kg": 2444.48,
+        "error_kg": -222.24
+      },
+      {
+        "label": "Zone-J (2025-07)",
+        "zone": "Zone-J",
+        "period": "2025-07",
+        "actual_kg": 1959.61,
+        "predicted_kg": 1966.45,
+        "error_kg": 6.84
+      },
+      {
+        "label": "Zone-G (2026-12)",
+        "zone": "Zone-G",
+        "period": "2026-12",
+        "actual_kg": 6544.79,
+        "predicted_kg": 6458.9,
+        "error_kg": -85.89
+      },
+      {
+        "label": "Zone-H (2024-05)",
+        "zone": "Zone-H",
+        "period": "2024-05",
+        "actual_kg": 2013.53,
+        "predicted_kg": 1948.78,
+        "error_kg": -64.75
+      },
+      {
+        "label": "Zone-B (2026-04)",
+        "zone": "Zone-B",
+        "period": "2026-04",
+        "actual_kg": 5421.54,
+        "predicted_kg": 5553.75,
+        "error_kg": 132.21
+      },
+      {
+        "label": "Zone-L (2026-04)",
+        "zone": "Zone-L",
+        "period": "2026-04",
+        "actual_kg": 4607.8,
+        "predicted_kg": 4500.85,
+        "error_kg": -106.95
+      },
+      {
+        "label": "Zone-B (2025-02)",
+        "zone": "Zone-B",
+        "period": "2025-02",
+        "actual_kg": 4987.83,
+        "predicted_kg": 5278.03,
+        "error_kg": 290.2
+      },
+      {
+        "label": "Zone-H (2026-09)",
+        "zone": "Zone-H",
+        "period": "2026-09",
+        "actual_kg": 2041.87,
+        "predicted_kg": 2063.65,
+        "error_kg": 21.78
+      },
+      {
+        "label": "Zone-K (2025-09)",
+        "zone": "Zone-K",
+        "period": "2025-09",
+        "actual_kg": 1770.95,
+        "predicted_kg": 2011.24,
+        "error_kg": 240.29
+      },
+      {
+        "label": "Zone-G (2026-03)",
+        "zone": "Zone-G",
+        "period": "2026-03",
+        "actual_kg": 5735.89,
+        "predicted_kg": 5977.39,
+        "error_kg": 241.5
+      },
+      {
+        "label": "Zone-G (2024-11)",
+        "zone": "Zone-G",
+        "period": "2024-11",
+        "actual_kg": 6061.14,
+        "predicted_kg": 6123.73,
+        "error_kg": 62.59
+      },
+      {
+        "label": "Zone-D (2026-10)",
+        "zone": "Zone-D",
+        "period": "2026-10",
+        "actual_kg": 4260.91,
+        "predicted_kg": 4235.51,
+        "error_kg": -25.4
+      },
+      {
+        "label": "Zone-E (2026-02)",
+        "zone": "Zone-E",
+        "period": "2026-02",
+        "actual_kg": 2908.77,
+        "predicted_kg": 2829.67,
+        "error_kg": -79.1
+      },
+      {
+        "label": "Zone-J (2024-08)",
+        "zone": "Zone-J",
+        "period": "2024-08",
+        "actual_kg": 1780.34,
+        "predicted_kg": 1857.78,
+        "error_kg": 77.44
+      },
+      {
+        "label": "Zone-H (2026-12)",
+        "zone": "Zone-H",
+        "period": "2026-12",
+        "actual_kg": 2984.1,
+        "predicted_kg": 2684.98,
+        "error_kg": -299.12
+      },
+      {
+        "label": "Zone-F (2024-07)",
+        "zone": "Zone-F",
+        "period": "2024-07",
+        "actual_kg": 6511.7,
+        "predicted_kg": 6292.94,
+        "error_kg": -218.76
+      },
+      {
+        "label": "Zone-C (2026-08)",
+        "zone": "Zone-C",
+        "period": "2026-08",
+        "actual_kg": 3875.08,
+        "predicted_kg": 3822.89,
+        "error_kg": -52.19
+      },
+      {
+        "label": "Zone-I (2024-12)",
+        "zone": "Zone-I",
+        "period": "2024-12",
+        "actual_kg": 4855.77,
+        "predicted_kg": 5089.38,
+        "error_kg": 233.61
+      },
+      {
+        "label": "Zone-K (2026-03)",
+        "zone": "Zone-K",
+        "period": "2026-03",
+        "actual_kg": 2096.81,
+        "predicted_kg": 1903.27,
+        "error_kg": -193.54
+      },
+      {
+        "label": "Zone-I (2026-12)",
+        "zone": "Zone-I",
+        "period": "2026-12",
+        "actual_kg": 5534.52,
+        "predicted_kg": 5185.42,
+        "error_kg": -349.1
+      }
+    ]
+  },
+  "clustering": {
+    "model_name": "K-Means Zone Clustering",
+    "algorithm": "sklearn.cluster.KMeans (k=3)",
+    "artifact": "zone_cluster_kmeans.joblib",
+    "dataset_source": "dataset/zone_waste_monthly.csv (synthetic)",
+    "n_zones": 12,
+    "n_clusters": 3,
+    "silhouette_score": 0.4118,
+    "features": [
+      "avg_monthly_waste_kg",
+      "population",
+      "commercial_ratio",
+      "collection_frequency"
+    ],
+    "cluster_summary": [
+      {
+        "cluster_label": "High Waste Zone",
+        "color": "#dc2626",
+        "zone_count": 4,
+        "avg_monthly_waste_kg": 6148.8,
+        "avg_recycling_rate_pct": 54.57,
+        "zones": [
+          "Zone-A",
+          "Zone-F",
+          "Zone-G",
+          "Zone-L"
+        ]
+      },
+      {
+        "cluster_label": "Medium Waste Zone",
+        "color": "#f59e0b",
+        "zone_count": 3,
+        "avg_monthly_waste_kg": 4633.56,
+        "avg_recycling_rate_pct": 53.47,
+        "zones": [
+          "Zone-B",
+          "Zone-I",
+          "Zone-D"
+        ]
+      },
+      {
+        "cluster_label": "Low Waste Zone",
+        "color": "#16a34a",
+        "zone_count": 5,
+        "avg_monthly_waste_kg": 2566.54,
+        "avg_recycling_rate_pct": 61.95,
+        "zones": [
+          "Zone-C",
+          "Zone-E",
+          "Zone-H",
+          "Zone-K",
+          "Zone-J"
+        ]
+      }
+    ],
+    "zones": [
+      {
+        "zone": "Zone-A",
+        "location": "Central Business District",
+        "location_type": "Commercial",
+        "avg_monthly_waste_kg": 7463.63,
+        "total_annual_waste_tons": 89.56,
+        "avg_recycling_rate_pct": 54.1,
+        "population": 147610,
+        "commercial_ratio": 0.68,
+        "collection_frequency": 22,
+        "cluster_label": "High Waste Zone",
+        "cluster_color": "#dc2626"
+      },
+      {
+        "zone": "Zone-F",
+        "location": "Tech Valley Hub",
+        "location_type": "Commercial",
+        "avg_monthly_waste_kg": 6690.09,
+        "total_annual_waste_tons": 80.28,
+        "avg_recycling_rate_pct": 53.08,
+        "population": 130304,
+        "commercial_ratio": 0.64,
+        "collection_frequency": 20,
+        "cluster_label": "High Waste Zone",
+        "cluster_color": "#dc2626"
+      },
+      {
+        "zone": "Zone-G",
+        "location": "Old Town Market",
+        "location_type": "Commercial",
+        "avg_monthly_waste_kg": 5900.45,
+        "total_annual_waste_tons": 70.81,
+        "avg_recycling_rate_pct": 55.24,
+        "population": 106890,
+        "commercial_ratio": 0.58,
+        "collection_frequency": 21,
+        "cluster_label": "High Waste Zone",
+        "cluster_color": "#dc2626"
+      },
+      {
+        "zone": "Zone-B",
+        "location": "Harbor Industrial Park",
+        "location_type": "Industrial",
+        "avg_monthly_waste_kg": 5388.29,
+        "total_annual_waste_tons": 64.66,
+        "avg_recycling_rate_pct": 50.97,
+        "population": 79404,
+        "commercial_ratio": 0.82,
+        "collection_frequency": 18,
+        "cluster_label": "Medium Waste Zone",
+        "cluster_color": "#f59e0b"
+      },
+      {
+        "zone": "Zone-I",
+        "location": "Northgate Logistics",
+        "location_type": "Industrial",
+        "avg_monthly_waste_kg": 4796.48,
+        "total_annual_waste_tons": 57.56,
+        "avg_recycling_rate_pct": 50.49,
+        "population": 70242,
+        "commercial_ratio": 0.78,
+        "collection_frequency": 15,
+        "cluster_label": "Medium Waste Zone",
+        "cluster_color": "#f59e0b"
+      },
+      {
+        "zone": "Zone-L",
+        "location": "Metro Transit Plaza",
+        "location_type": "Mixed",
+        "avg_monthly_waste_kg": 4541.04,
+        "total_annual_waste_tons": 54.49,
+        "avg_recycling_rate_pct": 55.86,
+        "population": 121142,
+        "commercial_ratio": 0.52,
+        "collection_frequency": 19,
+        "cluster_label": "High Waste Zone",
+        "cluster_color": "#dc2626"
+      },
+      {
+        "zone": "Zone-D",
+        "location": "University Quarter",
+        "location_type": "Mixed",
+        "avg_monthly_waste_kg": 3715.91,
+        "total_annual_waste_tons": 44.59,
+        "avg_recycling_rate_pct": 58.95,
+        "population": 97728,
+        "commercial_ratio": 0.45,
+        "collection_frequency": 16,
+        "cluster_label": "Medium Waste Zone",
+        "cluster_color": "#f59e0b"
+      },
+      {
+        "zone": "Zone-C",
+        "location": "Greenwood Residential",
+        "location_type": "Residential",
+        "avg_monthly_waste_kg": 3696.79,
+        "total_annual_waste_tons": 44.36,
+        "avg_recycling_rate_pct": 62.4,
+        "population": 114016,
+        "commercial_ratio": 0.22,
+        "collection_frequency": 14,
+        "cluster_label": "Low Waste Zone",
+        "cluster_color": "#16a34a"
+      },
+      {
+        "zone": "Zone-E",
+        "location": "Sunrise Suburbs",
+        "location_type": "Residential",
+        "avg_monthly_waste_kg": 2926.12,
+        "total_annual_waste_tons": 35.11,
+        "avg_recycling_rate_pct": 62.0,
+        "population": 85512,
+        "commercial_ratio": 0.18,
+        "collection_frequency": 12,
+        "cluster_label": "Low Waste Zone",
+        "cluster_color": "#16a34a"
+      },
+      {
+        "zone": "Zone-H",
+        "location": "Riverside Estates",
+        "location_type": "Residential",
+        "avg_monthly_waste_kg": 2183.94,
+        "total_annual_waste_tons": 26.21,
+        "avg_recycling_rate_pct": 62.65,
+        "population": 63116,
+        "commercial_ratio": 0.15,
+        "collection_frequency": 10,
+        "cluster_label": "Low Waste Zone",
+        "cluster_color": "#16a34a"
+      },
+      {
+        "zone": "Zone-K",
+        "location": "Lakeside Eco Park",
+        "location_type": "Mixed",
+        "avg_monthly_waste_kg": 2078.12,
+        "total_annual_waste_tons": 24.94,
+        "avg_recycling_rate_pct": 60.69,
+        "population": 48864,
+        "commercial_ratio": 0.25,
+        "collection_frequency": 11,
+        "cluster_label": "Low Waste Zone",
+        "cluster_color": "#16a34a"
+      },
+      {
+        "zone": "Zone-J",
+        "location": "Oakridge Heights",
+        "location_type": "Residential",
+        "avg_monthly_waste_kg": 1947.74,
+        "total_annual_waste_tons": 23.37,
+        "avg_recycling_rate_pct": 62.01,
+        "population": 54972,
+        "commercial_ratio": 0.14,
+        "collection_frequency": 9,
+        "cluster_label": "Low Waste Zone",
+        "cluster_color": "#16a34a"
+      }
+    ]
+  }
+}
